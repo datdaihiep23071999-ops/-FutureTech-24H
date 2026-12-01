@@ -5,7 +5,7 @@ ROOT=pathlib.Path(__file__).resolve().parent
 UTC=dt.timezone.utc
 def fetch(category,url):
     try:
-        r=requests.get(url,timeout=25,headers={'User-Agent':'FutureTech24H/1.0'}); r.raise_for_status()
+        r=requests.get(url,timeout=25,headers={'User-Agent':'Tomorrow24H/1.0'}); r.raise_for_status()
         feed=feedparser.parse(r.content); rows=[]
         for e in feed.entries:
             stamp=e.get('published_parsed') or e.get('updated_parsed')

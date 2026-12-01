@@ -1,1 +1,1 @@
-Renderer generates a provisional FutureTech wordmark. Optional music requires assets/music.wav and music-license.json (title, source_url, license_url, credit, rights_status=EDITOR_CHECKED_LICENSE); default off.
+Renderer generates a provisional Tomorrow24H wordmark. Optional music requires assets/music.wav and music-license.json (title, source_url, license_url, credit, rights_status=EDITOR_CHECKED_LICENSE); default off.

@@ -1,4 +1,4 @@
-name: FutureTech news leads
+name: Tomorrow24H news leads
 on:
   workflow_dispatch:
 permissions:

@@ -16,7 +16,7 @@ def duration(p): return float(probe(p)['format']['duration'])
 def fetch(url,p,minimum=1024):
     if p.exists() and p.stat().st_size>=minimum: return
     temp=p.with_suffix(p.suffix+'.part')
-    with requests.get(url,stream=True,timeout=(30,90),headers={'User-Agent':'FutureTech24H/1.0'}) as r:
+    with requests.get(url,stream=True,timeout=(30,90),headers={'User-Agent':'Tomorrow24H/1.0'}) as r:
         r.raise_for_status()
         with temp.open('wb') as f:
             for b in r.iter_content(1024*1024): f.write(b)
@@ -52,10 +52,10 @@ def srt(cues,path):
 def wordmark():
     logo=WORK/'logo.png'; im=Image.new('RGBA',(540,120),(5,18,37,225)); d=ImageDraw.Draw(im)
     d.rounded_rectangle((2,2,537,117),radius=18,outline='#00c8ff',width=4)
-    d.text((22,23),'FutureTech 24H',font=ImageFont.truetype(FONT,48),fill='white'); im.save(logo); return logo
+    d.text((22,23),'Tomorrow24H',font=ImageFont.truetype(FONT,48),fill='white'); im.save(logo); return logo
 def thumbnail(d):
     im=Image.new('RGB',(1280,720),'#071426'); draw=ImageDraw.Draw(im)
-    draw.rectangle((0,0,1280,115),fill='#102a48'); draw.text((42,25),'FutureTech 24H',font=ImageFont.truetype(FONT,54),fill='#00d7ff')
+    draw.rectangle((0,0,1280,115),fill='#102a48'); draw.text((42,25),'Tomorrow24H',font=ImageFont.truetype(FONT,54),fill='#00d7ff')
     draw.text((910,42),d['edition'],font=ImageFont.truetype(FONT,28),fill='white')
     for i,headline in enumerate(d['thumbnail_headlines']):
         y=140+i*185; draw.rounded_rectangle((36,y,1244,y+165),radius=18,fill=['#133752','#302857','#104a47'][i]); draw.text((65,y+35),str(i+1),font=ImageFont.truetype(FONT,64),fill='#00d7ff')
@@ -101,14 +101,14 @@ def render(d,tts):
     if d.get('enable_music',False):
         license_info=json.loads((ROOT/'assets/music-license.json').read_text()); check(music.exists() and license_info.get('rights_status')=='EDITOR_CHECKED_LICENSE' and all(license_info.get(k) for k in ('title','source_url','license_url','credit')),'Music rights not checked')
         args+=['-stream_loop','-1','-i',music]; vf+=';[3:a]volume=0.4[bed];[2:a][bed]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]'; maps=['-map','[v]','-map','[a]']
-    final=OUT/f'FutureTech_24H_{d["edition"]}_FullHD.mp4'
+    final=OUT/f'Tomorrow24H_{d["edition"]}_FullHD.mp4'
     ff(*args,'-filter_complex',vf,*maps,'-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-r',30,'-c:a','aac','-b:a','192k','-t',offset,'-movflags','+faststart',final)
     p=probe(final); vs=next(s for s in p['streams'] if s['codec_type']=='video'); check(vs['width']==1920 and vs['height']==1080 and vs['r_frame_rate']=='30/1' and vs['codec_name']=='h264','Final video QC failed'); check(abs(float(p['format']['duration'])-offset)<.25 and sum(s['codec_type']=='audio' for s in p['streams'])==1,'Final duration/audio QC failed')
     ff('-i',final,'-f','null','-')
-    thumbnail(d); (OUT/'YouTube.txt').write_text(d['youtube_title']+'\n\n'+d['youtube_description']+'\n\nSources:\n'+'\n'.join(s['title']+'\n'+'\n'.join(s['source_urls']) for s in d['stories']),encoding='utf-8')
+    thumbnail(d); (OUT/'Publish.txt').write_text(d['youtube_title']+'\n\n'+d['youtube_description']+'\n\nSources:\n'+'\n'.join(s['title']+'\n'+'\n'.join(s['source_urls']) for s in d['stories']),encoding='utf-8')
     (OUT/'Sources_and_Rights.json').write_text(json.dumps({'status':'PRIVATE_REVIEW_ONLY','public_release_approved':False,'technical_checks_passed':True,'human_accuracy_and_rights_review_required':True,'motion_sample_is_not_proof_of_authenticity':True,'duration_seconds':offset,'planned_real_video_fraction':1.0,'edition':d['edition'],'stories':d['stories'],'used_footage':used,'music':license_info},indent=2),encoding='utf-8')
 def smoke(tts):
-    sec,cues=synth(tts,'This is a technical voice test for FutureTech twenty four H. This is not a news report.',OUT/'smoke.wav'); srt(cues,OUT/'smoke.srt')
+    sec,cues=synth(tts,'This is a technical voice test for Tomorrow twenty four H. This is not a news report.',OUT/'smoke.wav'); srt(cues,OUT/'smoke.srt')
     logo=wordmark(); sub=OUT/'smoke.srt'
     filt=f"[0:v][1:v]overlay=W-w-36:28,subtitles='{sub}'[v]"
     ff('-f','lavfi','-i','testsrc2=size=1920x1080:rate=30','-i',logo,'-i',OUT/'smoke.wav','-filter_complex',filt,'-map','[v]','-map','2:a:0','-t',sec,'-c:v','libx264','-preset','ultrafast','-pix_fmt','yuv420p','-c:a','aac',OUT/'smoke_NOT_FOR_PUBLICATION.mp4')

@@ -1,4 +1,4 @@
-name: FutureTech 24H - Kokoro Full HD
+name: Tomorrow24H - Kokoro Full HD
 on:
   push:
     branches: [main]
@@ -62,5 +62,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           EDITION: ${{ inputs.edition }}
         run: |
-          TAG="futuretech-$EDITION-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
-          gh release create "$TAG" --draft --target "$GITHUB_SHA" --title "FutureTech 24H $EDITION - review" --notes "Private review only; check factual accuracy, licenses, footage and audio before publishing. No YouTube upload." output/*
+          TAG="tomorrow24h-$EDITION-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          gh release create "$TAG" --draft --target "$GITHUB_SHA" --title "Tomorrow24H $EDITION - review" --notes "Private review only; check factual accuracy, licenses, footage and audio before publishing. No automated upload to Rumble or YouTube." output/*

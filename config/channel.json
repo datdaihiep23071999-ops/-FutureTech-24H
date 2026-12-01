@@ -1,5 +1,5 @@
 {
-  "name": "FutureTech 24H",
+  "name": "Tomorrow24H",
   "language": "en-us",
   "voice": "am_onyx",
   "speed": 0.97,
@@ -34,5 +34,6 @@
   "fallback_hours": 72,
   "minimum_real_footage_fraction": 0.95,
   "timezone": "Asia/Ho_Chi_Minh",
-  "music_gain": 0.4
+  "music_gain": 0.4,
+  "channel_url": "https://rumble.com/user/Tomorrow24H"
 }
