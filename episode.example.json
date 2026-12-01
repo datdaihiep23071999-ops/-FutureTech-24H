@@ -1,0 +1,52 @@
+{
+  "edition": "YYYY-MM-DD",
+  "cutoff": "YYYY-MM-DDT05:30:00Z",
+  "status": "DRAFT_NOT_REVIEWED",
+  "intro": {
+    "narration": "Welcome to FutureTech 24H.",
+    "visuals": []
+  },
+  "stories": [
+    {
+      "category": "ai",
+      "event_id": "stable-event-id",
+      "title": "Verified headline",
+      "event_at": "YYYY-MM-DDT00:00:00Z",
+      "published_at": "YYYY-MM-DDT00:00:00Z",
+      "event_stage": "announced",
+      "source_urls": [
+        "https://example.invalid/primary",
+        "https://example.invalid/secondary"
+      ],
+      "freshness_note": "Explain older event if applicable",
+      "narration": "Original English reporting and analysis.",
+      "impact": "Explain what changes, limitations, and why it matters.",
+      "visuals": [
+        {
+          "id": "unique-source-id",
+          "url": "https://example.invalid/video.mp4",
+          "source_page": "https://example.invalid/source",
+          "license_url": "https://example.invalid/license",
+          "credit": "Rights holder",
+          "filmed_at": "YYYY-MM-DDT00:00:00Z",
+          "scope": "context",
+          "rights_status": "PENDING",
+          "kind": "real_video",
+          "seconds": 60,
+          "start": 0
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": "Closing commentary.",
+    "visuals": []
+  },
+  "thumbnail_headlines": [
+    "Headline one",
+    "Headline two",
+    "Headline three"
+  ],
+  "youtube_title": "Title under 100 characters",
+  "youtube_description": "Original description with source links."
+}

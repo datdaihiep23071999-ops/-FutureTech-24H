@@ -1,5 +1,18 @@
 # FutureTech 24H
 
-Independent US-English AI and future technology news studio. 3–5 AI, 2–4 showcases/launches, 2–4 future technologies; target 10 stories, 12–16 minutes. Kokoro CPU `am_onyx`, FFmpeg 1080p30. Adapted from [24H Brief](https://github.com/datdaihiep23071999-ops/24h-brief-daily).
+Independent US-English daily technology video studio, based on the editorial and production approach of [24H Brief](https://github.com/datdaihiep23071999-ops/24h-brief-daily).
 
-Run Actions discovery for unverified RSS leads. Review original reporting and two independent sources, event dates and commercial footage rights before committing `episodes/YYYY-MM-DD.json`. Render to draft Release only. No YouTube upload. First run the Kokoro smoke test. No recurring schedule or paid API configured. See EDITORIAL.md. Never mistake technical checks for copyright clearance.
+- Target 10 stories, 3–5 AI, 2–4 tech showcases/launches/demos, 2–4 future technology.
+- Rolling 24 hours, labeled fallback up to 72 hours, 30-day history.
+- Kokoro ONNX CPU am_onyx, Full HD 1920x1080 30fps, original narration, synchronized subtitles, muted source audio. Default no music; optional rights-checked music gain 0.4.
+- Human factual and licensing review is required. No automated YouTube publication.
+- No paid API or recurring schedule configured. GitHub quotas and policies apply.
+
+## Run
+1. Actions > FutureTech news leads > Run workflow. Download news-candidates: RSS leads only.
+2. Check primary and independent sources, prepare original US English analysis and sufficient unique licensed native Full HD footage using EDITORIAL.md and episode.example.json. Commit reviewed episodes/YYYY-MM-DD.json.
+3. Actions > FutureTech 24H - Kokoro Full HD > Run workflow with mode=render and edition=YYYY-MM-DD.
+4. Download MP4, subtitles, thumbnail, YouTube metadata and source report from draft Releases. Review before publication. No YouTube upload.
+5. For technical test, select mode=smoke. Initial installation triggers one smoke on push. Smoke output is not news and must not be published.
+
+GitHub installs FFmpeg, espeak-ng, libsndfile, fonts and Python dependencies in each runner; Kokoro models cached. Local checks: python -m unittest discover -s tests -v. Editorial tests do not establish source truth or copyright clearance.

@@ -1,0 +1,38 @@
+{
+  "ai": [
+    "https://openai.com/news/",
+    "https://www.anthropic.com/news",
+    "https://deepmind.google/discover/blog/",
+    "https://blogs.nvidia.com/",
+    "https://ai.meta.com/blog/"
+  ],
+  "showcase": [
+    "https://www.ces.tech/",
+    "https://www.mwcbarcelona.com/",
+    "https://www.computextaipei.com.tw/",
+    "https://www.ifa-berlin.com/",
+    "https://www.gitex.com/"
+  ],
+  "future": [
+    "https://news.mit.edu/",
+    "https://spectrum.ieee.org/",
+    "https://www.nasa.gov/",
+    "https://arxiv.org/",
+    "https://www.energy.gov/"
+  ],
+  "rss": {
+    "ai": [
+      "https://openai.com/news/rss.xml",
+      "https://blogs.nvidia.com/feed/",
+      "https://news.google.com/rss/search?q=AI+model+OR+AI+agent+OR+AI+chip+when:3d&hl=en-US&gl=US&ceid=US:en"
+    ],
+    "showcase": [
+      "https://news.google.com/rss/search?q=technology+exhibition+OR+product+launch+OR+prototype+demo+when:3d&hl=en-US&gl=US&ceid=US:en"
+    ],
+    "future": [
+      "https://news.mit.edu/rss/feed",
+      "https://www.nasa.gov/news-release/feed/",
+      "https://news.google.com/rss/search?q=robotics+OR+quantum+computing+OR+fusion+OR+solid+state+battery+when:3d&hl=en-US&gl=US&ceid=US:en"
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+"""Reviewed edition -> Full HD MP4, actual TTS chunk timing, draft review assets."""
+import argparse, json, pathlib, re, subprocess, math, shutil
+import numpy as np
+import soundfile as sf
+import requests
+from PIL import Image, ImageDraw, ImageFont
+from validate import ROOT, CFG, load, check
+WORK=ROOT/'.work'; OUT=ROOT/'output'; MODELS=ROOT/'models'
+FONT='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+RATE=24000; FPS=30
+BASE='https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/'
+def run(*args): subprocess.run([str(a) for a in args],check=True)
+def ff(*args): run('ffmpeg','-hide_banner','-loglevel','error','-y',*args)
+def probe(p): return json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(p)]))
+def duration(p): return float(probe(p)['format']['duration'])
+def fetch(url,p,minimum=1024):
+    if p.exists() and p.stat().st_size>=minimum: return
+    temp=p.with_suffix(p.suffix+'.part')
+    with requests.get(url,stream=True,timeout=(30,90),headers={'User-Agent':'FutureTech24H/1.0'}) as r:
+        r.raise_for_status()
+        with temp.open('wb') as f:
+            for b in r.iter_content(1024*1024): f.write(b)
+    check(temp.stat().st_size>=minimum,f'Incomplete file {url}'); temp.replace(p)
+def setup_tts():
+    from kokoro_onnx import Kokoro
+    MODELS.mkdir(exist_ok=True)
+    for file in ('kokoro-v1.0.onnx','voices-v1.0.bin'): fetch(BASE+file,MODELS/file,20_000_000)
+    return Kokoro(str(MODELS/'kokoro-v1.0.onnx'),str(MODELS/'voices-v1.0.bin'))
+def chunks(text):
+    for sent in re.split(r'(?<=[.!?])\s+',text.strip()):
+        buf=[]
+        for word in sent.split():
+            if buf and len(' '.join(buf+[word]))>84:
+                yield ' '.join(buf); buf=[]
+            buf.append(word)
+        if buf: yield ' '.join(buf)
+def ts(n):
+    ms=round(n*1000); return f'{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02},{ms%1000:03}'
+def synth(tts,text,path):
+    samples=[]; cues=[]; pos=0
+    for line in chunks(text):
+        a,sr=tts.create(line,voice=CFG['voice'],speed=CFG['speed'],lang='en-us'); check(sr==RATE,'Unexpected sample rate')
+        a=np.asarray(a,dtype=np.float32).reshape(-1); check(len(a)>0 and np.isfinite(a).all(),'Bad TTS audio')
+        cues.append((pos/RATE,(pos+len(a))/RATE,line)); samples.extend([a,np.zeros(1920,dtype=np.float32)]); pos+=len(a)+1920
+    check(bool(samples),'No narration'); audio=np.concatenate(samples)
+    check(np.max(np.abs(audio))>0.001,'Silent narration')
+    frames=math.ceil(len(audio)*FPS/RATE); total=frames*RATE//FPS
+    audio=np.pad(audio,(0,total-len(audio))); sf.write(path,np.clip(audio,-.98,.98),RATE)
+    return frames/FPS,cues
+def srt(cues,path):
+    path.write_text(''.join(f'{i}\n{ts(a)} --> {ts(b)}\n{line}\n\n' for i,(a,b,line) in enumerate(cues,1)),encoding='utf-8')
+def wordmark():
+    logo=WORK/'logo.png'; im=Image.new('RGBA',(540,120),(5,18,37,225)); d=ImageDraw.Draw(im)
+    d.rounded_rectangle((2,2,537,117),radius=18,outline='#00c8ff',width=4)
+    d.text((22,23),'FutureTech 24H',font=ImageFont.truetype(FONT,48),fill='white'); im.save(logo); return logo
+def thumbnail(d):
+    im=Image.new('RGB',(1280,720),'#071426'); draw=ImageDraw.Draw(im)
+    draw.rectangle((0,0,1280,115),fill='#102a48'); draw.text((42,25),'FutureTech 24H',font=ImageFont.truetype(FONT,54),fill='#00d7ff')
+    draw.text((910,42),d['edition'],font=ImageFont.truetype(FONT,28),fill='white')
+    for i,headline in enumerate(d['thumbnail_headlines']):
+        y=140+i*185; draw.rounded_rectangle((36,y,1244,y+165),radius=18,fill=['#133752','#302857','#104a47'][i]); draw.text((65,y+35),str(i+1),font=ImageFont.truetype(FONT,64),fill='#00d7ff')
+        size=46
+        while size>20 and draw.textlength(headline,font=ImageFont.truetype(FONT,size))>1080: size-=2
+        draw.text((158,y+53),headline,font=ImageFont.truetype(FONT,size),fill='white')
+    im.save(OUT/'thumbnail.jpg',quality=94)
+def footage_segment(v,index,seconds):
+    raw=WORK/f'raw-{index:03}.mp4'; fetch(v['url'],raw,10000); p=probe(raw)
+    vs=next((s for s in p['streams'] if s['codec_type']=='video'),None); check(vs is not None,'No video stream')
+    check(vs['width']>=1920 and vs['height']>=1080,'Footage not native Full HD')
+    start=float(v.get('start',0)); check(float(p['format']['duration'])>=start+seconds-.02,'Source too short; no looping allowed')
+    out=WORK/f'clip-{index:03}.mp4'
+    filt='scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,setsar=1'
+    if v['scope']=='context':
+        filt+=f",drawtext=fontfile={FONT}:text='CONTEXT FOOTAGE':fontsize=25:fontcolor=white:borderw=2:x=40:y=32"
+    ff('-ss',start,'-i',raw,'-an','-vf',filt,'-frames:v',round(seconds*FPS),'-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p',out)
+    check(abs(duration(out)-seconds)<.08,'Clip duration mismatch')
+    def frame(t): return subprocess.check_output(['ffmpeg','-v','error','-ss',str(t),'-i',str(out),'-vf','scale=96:54,format=gray','-frames:v','1','-f','rawvideo','-'])
+    a=np.frombuffer(frame(seconds*.2),dtype=np.uint8).astype(float); b=np.frombuffer(frame(seconds*.7),dtype=np.uint8).astype(float)
+    check(len(a)==len(b)==5184 and a.mean()>4 and b.mean()>4 and np.abs(a-b).mean()>.15,'Static or blank sample; manual review required')
+    return out
+def concat(paths,out):
+    p=out.with_suffix('.concat'); p.write_text(''.join(f"file '{x.resolve()}'\n" for x in paths)); ff('-f','concat','-safe','0','-i',p,'-c','copy',out)
+def render(d,tts):
+    logo=wordmark(); chapters=[d['intro'],*d['stories'],d['outro']]; clips=[]; cues=[]; offset=0; audios=[]; used=[]
+    for i,c in enumerate(chapters):
+        wav=WORK/f'voice-{i:02}.wav'; sec,local=synth(tts,c['narration'],wav); audios.append(sf.read(wav,dtype='float32')[0]); cues.extend((a+offset,b+offset,t) for a,b,t in local); offset+=sec; c['_seconds']=sec
+    check(CFG['min_duration']<=offset<=CFG['max_duration'],f'Runtime {offset:.1f}s outside 12–16 minutes; revise script')
+    for i,c in enumerate(chapters):
+        remaining=round(c['_seconds']*FPS); segment_paths=[]
+        for v in c['visuals']:
+            frames=min(remaining,math.floor(float(v['seconds'])*FPS))
+            if frames<=0: break
+            if frames<3: raise ValueError('Too short final clip; adjust plan')
+            seg=footage_segment(v,len(used),frames/FPS); segment_paths.append(seg); used.append({**v,'used_seconds':frames/FPS,'chapter':i}); remaining-=frames
+        check(remaining==0,'Not enough distinct moving footage for narration; add licensed clips')
+        joined=WORK/f'chapter-{i:02}.mp4'; concat(segment_paths,joined); clips.append(joined)
+    silent=WORK/'silent.mp4'; concat(clips,silent); sub=OUT/'English_Subtitles.srt'; srt(cues,sub)
+    audio=WORK/'voice.wav'; voice=np.concatenate(audios); sf.write(audio,np.clip(voice,-.98,.98),RATE)
+    vf=f"[0:v][1:v]overlay=W-w-36:28,subtitles='{sub}':force_style='FontName=DejaVu Sans,FontSize=22,PrimaryColour=&H00FFFFFF,OutlineColour=&H00001020,BorderStyle=1,Outline=2,Shadow=0,Alignment=2,MarginV=32'[v]"
+    args=['-i',silent,'-i',logo,'-i',audio]; maps=['-map','[v]','-map','2:a:0']; music=ROOT/'assets/music.wav'; license_info=None
+    if d.get('enable_music',False):
+        license_info=json.loads((ROOT/'assets/music-license.json').read_text()); check(music.exists() and license_info.get('rights_status')=='EDITOR_CHECKED_LICENSE' and all(license_info.get(k) for k in ('title','source_url','license_url','credit')),'Music rights not checked')
+        args+=['-stream_loop','-1','-i',music]; vf+=';[3:a]volume=0.4[bed];[2:a][bed]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]'; maps=['-map','[v]','-map','[a]']
+    final=OUT/f'FutureTech_24H_{d["edition"]}_FullHD.mp4'
+    ff(*args,'-filter_complex',vf,*maps,'-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-r',30,'-c:a','aac','-b:a','192k','-t',offset,'-movflags','+faststart',final)
+    p=probe(final); vs=next(s for s in p['streams'] if s['codec_type']=='video'); check(vs['width']==1920 and vs['height']==1080 and vs['r_frame_rate']=='30/1' and vs['codec_name']=='h264','Final video QC failed'); check(abs(float(p['format']['duration'])-offset)<.25 and sum(s['codec_type']=='audio' for s in p['streams'])==1,'Final duration/audio QC failed')
+    ff('-i',final,'-f','null','-')
+    thumbnail(d); (OUT/'YouTube.txt').write_text(d['youtube_title']+'\n\n'+d['youtube_description']+'\n\nSources:\n'+'\n'.join(s['title']+'\n'+'\n'.join(s['source_urls']) for s in d['stories']),encoding='utf-8')
+    (OUT/'Sources_and_Rights.json').write_text(json.dumps({'status':'PRIVATE_REVIEW_ONLY','public_release_approved':False,'technical_checks_passed':True,'human_accuracy_and_rights_review_required':True,'motion_sample_is_not_proof_of_authenticity':True,'duration_seconds':offset,'planned_real_video_fraction':1.0,'edition':d['edition'],'stories':d['stories'],'used_footage':used,'music':license_info},indent=2),encoding='utf-8')
+def smoke(tts):
+    sec,cues=synth(tts,'This is a technical voice test for FutureTech twenty four H. This is not a news report.',OUT/'smoke.wav'); srt(cues,OUT/'smoke.srt')
+    logo=wordmark(); sub=OUT/'smoke.srt'
+    filt=f"[0:v][1:v]overlay=W-w-36:28,subtitles='{sub}'[v]"
+    ff('-f','lavfi','-i','testsrc2=size=1920x1080:rate=30','-i',logo,'-i',OUT/'smoke.wav','-filter_complex',filt,'-map','[v]','-map','2:a:0','-t',sec,'-c:v','libx264','-preset','ultrafast','-pix_fmt','yuv420p','-c:a','aac',OUT/'smoke_NOT_FOR_PUBLICATION.mp4')
+    p=probe(OUT/'smoke_NOT_FOR_PUBLICATION.mp4'); v=next(s for s in p['streams'] if s['codec_type']=='video')
+    check(v['width']==1920 and v['height']==1080 and v['r_frame_rate']=='30/1' and abs(float(p['format']['duration'])-sec)<.25,'Smoke QC failed')
+    print('KOKORO_FULLHD_SMOKE_PASSED',sec,flush=True)
+def main():
+    ap=argparse.ArgumentParser(); ap.add_argument('episode',nargs='?'); ap.add_argument('--smoke',action='store_true'); a=ap.parse_args()
+    check(a.smoke or a.episode,'Specify reviewed episode or --smoke'); d=None if a.smoke else load(a.episode)
+    for p in (WORK,OUT):
+        if p.exists(): shutil.rmtree(p)
+        p.mkdir()
+    tts=setup_tts(); smoke(tts) if a.smoke else render(d,tts)
+if __name__=='__main__': main()

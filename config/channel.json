@@ -1,0 +1,38 @@
+{
+  "name": "FutureTech 24H",
+  "language": "en-us",
+  "voice": "am_onyx",
+  "speed": 0.97,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "min_duration": 720,
+  "max_duration": 960,
+  "min_stories": 8,
+  "max_stories": 12,
+  "target_stories": 10,
+  "categories": {
+    "ai": [
+      3,
+      5
+    ],
+    "showcase": [
+      2,
+      4
+    ],
+    "future": [
+      2,
+      4
+    ]
+  },
+  "target_mix": {
+    "ai": 4,
+    "showcase": 3,
+    "future": 3
+  },
+  "fresh_hours": 24,
+  "fallback_hours": 72,
+  "minimum_real_footage_fraction": 0.95,
+  "timezone": "Asia/Ho_Chi_Minh",
+  "music_gain": 0.4
+}

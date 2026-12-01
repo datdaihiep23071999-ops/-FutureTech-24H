@@ -1,0 +1,66 @@
+name: FutureTech 24H - Kokoro Full HD
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/render.yml'
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: 'YYYY-MM-DD (reviewed episode JSON)'
+        required: false
+        type: string
+      mode:
+        description: 'Smoke test or full private review'
+        type: choice
+        options: [smoke, render]
+        default: smoke
+permissions:
+  contents: write
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Install CPU TTS and video tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng libsndfile1 fonts-dejavu-core
+          pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-model-files-v1.1-f32
+      - name: Validate code and editorial tests
+        run: |
+          python -m py_compile render.py discover.py validate.py
+          python -m unittest discover -s tests -v
+      - name: Test Kokoro voice and FFmpeg
+        if: github.event_name == 'push' || inputs.mode == 'smoke'
+        run: python render.py --smoke
+      - name: Produce reviewed edition
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'render'
+        env:
+          EDITION: ${{ inputs.edition }}
+        run: |
+          [[ "$EDITION" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || exit 1
+          python render.py "episodes/$EDITION.json"
+      - name: Save smoke output
+        if: github.event_name == 'push' || inputs.mode == 'smoke'
+        uses: actions/upload-artifact@v4
+        with:
+          name: kokoro-smoke-not-for-publication
+          path: output/
+      - name: Save reviewed edition as draft release
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'render'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EDITION: ${{ inputs.edition }}
+        run: |
+          TAG="futuretech-$EDITION-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          gh release create "$TAG" --draft --target "$GITHUB_SHA" --title "FutureTech 24H $EDITION - review" --notes "Private review only; check factual accuracy, licenses, footage and audio before publishing. No YouTube upload." output/*
