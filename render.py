@@ -108,13 +108,13 @@ def render(d,tts):
     thumbnail(d); (OUT/'Publish.txt').write_text(d['youtube_title']+'\n\n'+d['youtube_description']+'\n\nSources:\n'+'\n'.join(s['title']+'\n'+'\n'.join(s['source_urls']) for s in d['stories']),encoding='utf-8')
     (OUT/'Sources_and_Rights.json').write_text(json.dumps({'status':'PRIVATE_REVIEW_ONLY','public_release_approved':False,'technical_checks_passed':True,'human_accuracy_and_rights_review_required':True,'motion_sample_is_not_proof_of_authenticity':True,'duration_seconds':offset,'planned_real_video_fraction':1.0,'edition':d['edition'],'stories':d['stories'],'used_footage':used,'music':license_info},indent=2),encoding='utf-8')
 def smoke(tts):
-    sec,cues=synth(tts,'This is a technical voice test for Tomorrow twenty four H. This is not a news report.',OUT/'smoke.wav'); srt(cues,OUT/'smoke.srt')
+    sec,cues=synth(tts,'Welcome to Tomorrow twenty four H. From artificial intelligence to emerging technology, we explore the innovations shaping tomorrow. This is a voice test, not a news report.',OUT/'smoke.wav'); srt(cues,OUT/'smoke.srt')
     logo=wordmark(); sub=OUT/'smoke.srt'
     filt=f"[0:v][1:v]overlay=W-w-36:28,subtitles='{sub}'[v]"
     ff('-f','lavfi','-i','testsrc2=size=1920x1080:rate=30','-i',logo,'-i',OUT/'smoke.wav','-filter_complex',filt,'-map','[v]','-map','2:a:0','-t',sec,'-c:v','libx264','-preset','ultrafast','-pix_fmt','yuv420p','-c:a','aac',OUT/'smoke_NOT_FOR_PUBLICATION.mp4')
     p=probe(OUT/'smoke_NOT_FOR_PUBLICATION.mp4'); v=next(s for s in p['streams'] if s['codec_type']=='video')
     check(v['width']==1920 and v['height']==1080 and v['r_frame_rate']=='30/1' and abs(float(p['format']['duration'])-sec)<.25,'Smoke QC failed')
-    print('KOKORO_FULLHD_SMOKE_PASSED',sec,flush=True)
+    print('KOKORO_FULLHD_SMOKE_PASSED',CFG['voice'],sec,flush=True)
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument('episode',nargs='?'); ap.add_argument('--smoke',action='store_true'); a=ap.parse_args()
     check(a.smoke or a.episode,'Specify reviewed episode or --smoke'); d=None if a.smoke else load(a.episode)

@@ -6,7 +6,7 @@ Independent US-English daily technology video studio, based on the editorial and
 
 - Target 10 stories, 3–5 AI, 2–4 tech showcases/launches/demos, 2–4 future technology.
 - Rolling 24 hours, labeled fallback up to 72 hours, 30-day history.
-- Kokoro ONNX CPU am_onyx, Full HD 1920x1080 30fps, original narration, synchronized subtitles, muted source audio. Default no music; optional rights-checked music gain 0.4.
+- Kokoro ONNX CPU af_heart (American English female), Full HD 1920x1080 30fps, original narration, synchronized subtitles, muted source audio. Default no music; optional rights-checked music gain 0.4.
 - Human factual and licensing review is required. No automated upload to Rumble or YouTube.
 - No paid API or recurring schedule configured. GitHub quotas and policies apply.
 
@@ -15,6 +15,6 @@ Independent US-English daily technology video studio, based on the editorial and
 2. Check primary and independent sources, prepare original US English analysis and sufficient unique licensed native Full HD footage using EDITORIAL.md and episode.example.json. Commit reviewed episodes/YYYY-MM-DD.json.
 3. Actions > Tomorrow24H - Kokoro Full HD > Run workflow with mode=render and edition=YYYY-MM-DD.
 4. Download MP4, subtitles, thumbnail, publishing metadata and source report from draft Releases. Review before publication. No automated upload to Rumble or YouTube.
-5. For technical test, select mode=smoke. Initial installation triggers one smoke on push. Smoke output is not news and must not be published.
+5. For technical test, select mode=smoke. Installation or a change to the voice configuration triggers a smoke test on push. Smoke output is not news and must not be published.
 
 GitHub installs FFmpeg, espeak-ng, libsndfile, fonts and Python dependencies in each runner; Kokoro models cached. Local checks: python -m unittest discover -s tests -v. Editorial tests do not establish source truth or copyright clearance.
