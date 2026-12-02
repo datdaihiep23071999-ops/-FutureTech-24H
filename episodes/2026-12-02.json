@@ -207,19 +207,37 @@
       "impact": "Robot skills could lower integration effort, but physical reliability remains essential.",
       "visuals": [
         {
-          "id": "EU-I-241082",
-          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-241082",
-          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-241082",
+          "id": "EU-I-281924",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-281924",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-281924",
           "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
-          "credit": "European Union audiovisual service, Artificial intelligence and robots stockshots; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
-          "filmed_at": "2023-05-15T00:00:00Z",
-          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "credit": "European Union Audiovisual Service: Demonstrations at the German Research Centre for Artificial Intelligence (DFKI), Bremen; edited excerpt, original sound muted. Individual reuse conditions and third-party rights pending.",
+          "filmed_at": "2025-12-05T00:00:00Z",
+          "date_basis": "Official source page date; exact filming dates require shotlist review.",
           "scope": "context",
           "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
           "kind": "real_video",
           "seconds": 75,
           "start": 0,
-          "source_title": "Artificial intelligence and robots stockshots"
+          "source_title": "Demonstrations at the German Research Centre for Artificial Intelligence (DFKI), Bremen",
+          "fallbacks": [
+            {
+              "id": "EU-I-184369",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-184369",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-184369",
+              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+              "credit": "European Union Audiovisual Service: Artificial Intelligence, EU-funded projects (including manufacturing and research applications); edited excerpt, original sound muted. Individual reuse conditions and third-party rights pending.",
+              "filmed_at": "2019-06-04T00:00:00Z",
+              "date_basis": "Official source page date; exact filming dates require shotlist review.",
+              "scope": "context",
+              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+              "kind": "real_video",
+              "seconds": 75,
+              "start": 0,
+              "source_title": "Artificial Intelligence, EU-funded projects (including manufacturing and research applications)"
+            }
+          ],
+          "replaces_unresolved_source": "EU-I-241082"
         }
       ],
       "showcase_type": "conference"
@@ -313,14 +331,31 @@
           "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-259269",
           "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
           "credit": "European Union audiovisual service, Leonardo supercomputer and quantum computing demo, Italy; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
-          "filmed_at": "2024-07-01T00:00:00Z",
+          "filmed_at": "2024-07-10T00:00:00Z",
           "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
           "scope": "context",
           "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
           "kind": "real_video",
           "seconds": 75,
           "start": 0,
-          "source_title": "Leonardo supercomputer and quantum computing demo, Italy"
+          "source_title": "Leonardo supercomputer and quantum computing demo, Italy",
+          "fallbacks": [
+            {
+              "id": "EU-I-268210",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-268210",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-268210",
+              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+              "credit": "European Union Audiovisual Service: European artificial intelligence start ups, Spain — quantum computing software; edited excerpt, original sound muted. Individual reuse conditions and third-party rights pending.",
+              "filmed_at": "2025-02-12T00:00:00Z",
+              "date_basis": "Official source page date; exact filming dates require shotlist review.",
+              "scope": "context",
+              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+              "kind": "real_video",
+              "seconds": 75,
+              "start": 0,
+              "source_title": "European artificial intelligence start ups, Spain — quantum computing software"
+            }
+          ]
         }
       ]
     },
@@ -353,7 +388,24 @@
           "kind": "real_video",
           "seconds": 75,
           "start": 0,
-          "source_title": "European automotive industry stockshots"
+          "source_title": "European automotive industry stockshots",
+          "fallbacks": [
+            {
+              "id": "EU-I-213209",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-213209",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-213209",
+              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+              "credit": "European Union Audiovisual Service: Safety Market Surveillance: testing autonomous road vehicles in real-world conditions; edited excerpt, original sound muted. Individual reuse conditions and third-party rights pending.",
+              "filmed_at": "2026-03-13T00:00:00Z",
+              "date_basis": "Official source page date; exact filming dates require shotlist review.",
+              "scope": "context",
+              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+              "kind": "real_video",
+              "seconds": 75,
+              "start": 0,
+              "source_title": "Safety Market Surveillance: testing autonomous road vehicles in real-world conditions"
+            }
+          ]
         }
       ]
     }
@@ -374,7 +426,24 @@
         "kind": "real_video",
         "seconds": 45,
         "start": 0,
-        "source_title": "LUMI supercomputer, Finland"
+        "source_title": "LUMI supercomputer, Finland",
+        "fallbacks": [
+          {
+            "id": "EU-I-202009",
+            "url": "https://audiovisual.ec.europa.eu/en/media/video/I-202009",
+            "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-202009",
+            "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+            "credit": "European Union Audiovisual Service: Supercomputers at CINECA, Bologna; edited excerpt, original sound muted. Individual reuse conditions and third-party rights pending.",
+            "filmed_at": "2021-02-08T00:00:00Z",
+            "date_basis": "Official source page date; exact filming dates require shotlist review.",
+            "scope": "context",
+            "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+            "kind": "real_video",
+            "seconds": 45,
+            "start": 0,
+            "source_title": "Supercomputers at CINECA, Bologna"
+          }
+        ]
       }
     ]
   },

@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'episodes/2026-12-02.json'
+      - 'resolve_pilot.py'
       - '.github/workflows/pilot-dec02.yml'
   workflow_dispatch:
 permissions:
@@ -36,6 +37,13 @@ jobs:
           path: output/
       - name: Preflight genuine footage links and HD availability
         run: python resolve_pilot.py episodes/2026-12-02.json
+      - name: Save footage preflight report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: footage-preflight-rights-pending
+          path: footage-preflight.json
+          if-no-files-found: warn
       - name: Render private pilot, rights review pending
         run: python render.py episodes/2026-12-02.json
       - name: Draft release for review only
