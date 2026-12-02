@@ -6,6 +6,7 @@ import requests
 from PIL import Image, ImageDraw, ImageFont
 from validate import ROOT, CFG, load, check
 from music import mix
+from motion import choose_ranges, sample_metrics, SAMPLE_FPS
 WORK=ROOT/'.work'; OUT=ROOT/'output'; MODELS=ROOT/'models'
 FONT='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 RATE=24000; FPS=30
@@ -65,19 +66,40 @@ def thumbnail(d):
         draw.text((158,y+53),headline,font=ImageFont.truetype(FONT,size),fill='white')
     im.save(OUT/'thumbnail.jpg',quality=94)
 def footage_segment(v,index,seconds):
+    print('FOOTAGE_START',v['id'],'requested_seconds',seconds,flush=True)
     raw=WORK/f'raw-{index:03}.mp4'; fetch(v['url'],raw,10000); p=probe(raw)
-    vs=next((s for s in p['streams'] if s['codec_type']=='video'),None); check(vs is not None,'No video stream')
-    check(vs['width']>=1920 and vs['height']>=1080,'Footage not native Full HD')
-    start=float(v.get('start',0)); check(float(p['format']['duration'])>=start+seconds-.02,'Source too short; no looping allowed')
-    out=WORK/f'clip-{index:03}.mp4'
+    vs=next((s for s in p['streams'] if s['codec_type']=='video'),None); check(vs is not None,'No video stream '+v['id'])
+    check(vs['width']>=1920 and vs['height']>=1080,'Footage not native Full HD '+v['id'])
+    source_duration=float(p['format']['duration'])
+    check(source_duration>=seconds+.5,'Source too short; no looping allowed '+v['id'])
+    # Sample the unbranded original first. Do not let logo or captions count as motion.
+    sampled=subprocess.check_output(['ffmpeg','-v','error','-threads','2','-i',str(raw),'-an','-vf',f'fps={SAMPLE_FPS},scale=96:54:flags=fast_bilinear,format=gray','-f','rawvideo','-'],timeout=600)
+    frames=np.frombuffer(sampled,dtype=np.uint8).reshape(-1,96*54)
+    try: ranges=choose_ranges(frames,seconds,float(v.get('start',0)))
+    except ValueError as e: raise ValueError(f'{v["id"]}: {e}') from e
+    print('FOOTAGE_SELECTED',v['id'],json.dumps(ranges),flush=True)
     filt='scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,setsar=1'
-    if v['scope']=='context':
-        filt+=f",drawtext=fontfile={FONT}:text='CONTEXT FOOTAGE':fontsize=25:fontcolor=white:borderw=2:x=40:y=32"
-    ff('-ss',start,'-i',raw,'-an','-vf',filt,'-frames:v',round(seconds*FPS),'-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p',out)
-    check(abs(duration(out)-seconds)<.08,'Clip duration mismatch')
-    def frame(t): return subprocess.check_output(['ffmpeg','-v','error','-ss',str(t),'-i',str(out),'-vf','scale=96:54,format=gray','-frames:v','1','-f','rawvideo','-'])
-    a=np.frombuffer(frame(seconds*.2),dtype=np.uint8).astype(float); b=np.frombuffer(frame(seconds*.7),dtype=np.uint8).astype(float)
-    check(len(a)==len(b)==5184 and a.mean()>4 and b.mean()>4 and np.abs(a-b).mean()>.15,'Static or blank sample; manual review required')
+    if v['scope']=='context': filt+=f",drawtext=fontfile={FONT}:text='CONTEXT FOOTAGE':fontsize=25:fontcolor=white:borderw=2:x=40:y=32"
+    pieces=[]; remaining=round(seconds*FPS)
+    for j,r in enumerate(ranges):
+        count=remaining if j==len(ranges)-1 else round(r['seconds']*FPS)
+        check(count>0,'Invalid selected duration '+v['id'])
+        path=WORK/f'clip-{index:03}-{j:03}.mp4'
+        ff('-ss',r['start'],'-i',raw,'-an','-vf',filt,'-frames:v',count,'-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p',path)
+        check(abs(duration(path)-count/FPS)<.08,'Clip duration mismatch '+v['id'])
+        pieces.append(path);remaining-=count
+    check(remaining==0,'Selected frame count mismatch '+v['id'])
+    out=WORK/f'clip-{index:03}.mp4'
+    if len(pieces)==1: pieces[0].replace(out)
+    else: concat(pieces,out)
+    check(abs(duration(out)-seconds)<.08,'Combined clip duration mismatch '+v['id'])
+    # Check the encoded result as well, using multiple short-interval samples.
+    sampled=subprocess.check_output(['ffmpeg','-v','error','-i',str(out),'-an','-vf',f'fps={SAMPLE_FPS},scale=96:54:flags=fast_bilinear,format=gray','-f','rawvideo','-'],timeout=300)
+    bright,delta=sample_metrics(np.frombuffer(sampled,dtype=np.uint8))
+    moving=float((delta>.15).mean()); light=float(bright.mean())
+    check(light>=.95 and moving>=.70 and float(np.median(delta))>.15,f'Encoded motion screening failed {v["id"]}: light={light:.3f}, moving={moving:.3f}')
+    v['selected_ranges']=ranges;v['encoded_motion_sample_fraction']=moving;v['encoded_brightness_fraction']=light
+    print('FOOTAGE_PASS',v['id'],f'motion={moving:.3f}',flush=True)
     return out
 def concat(paths,out):
     p=out.with_suffix('.concat'); p.write_text(''.join(f"file '{x.resolve()}'\n" for x in paths)); ff('-f','concat','-safe','0','-i',p,'-c','copy',out)
@@ -85,6 +107,7 @@ def render(d,tts):
     logo=wordmark(); chapters=[d['intro'],*d['stories'],d['outro']]; clips=[]; cues=[]; offset=0; audios=[]; used=[]
     for i,c in enumerate(chapters):
         wav=WORK/f'voice-{i:02}.wav'; sec,local=synth(tts,c['narration'],wav); audios.append(sf.read(wav,dtype='float32')[0]); cues.extend((a+offset,b+offset,t) for a,b,t in local); offset+=sec; c['_seconds']=sec
+    print('NARRATION_TOTAL_SECONDS',offset,flush=True)
     check(CFG['min_duration']<=offset<=CFG['max_duration'],f'Runtime {offset:.1f}s outside 8–10 minutes; revise script')
     for i,c in enumerate(chapters):
         remaining=round(c['_seconds']*FPS); segment_paths=[]

@@ -5,6 +5,8 @@ on:
     paths:
       - 'episodes/2026-12-02.json'
       - 'resolve_pilot.py'
+      - 'render.py'
+      - 'motion.py'
       - '.github/workflows/pilot-dec02.yml'
   workflow_dispatch:
 permissions:
@@ -27,7 +29,7 @@ jobs:
           path: models
           key: kokoro-model-files-v1.1-f32
       - run: |
-          python -m py_compile render.py music.py validate.py resolve_pilot.py
+          python -m py_compile render.py music.py motion.py validate.py resolve_pilot.py
           python -m unittest discover -s tests -v
       - name: Test distinct Kokoro voice and original music
         run: python render.py --smoke
