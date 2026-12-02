@@ -6,7 +6,7 @@ Independent US-English daily technology video studio, based on the editorial and
 
 - Target 10 stories, 3–5 AI, 2–4 tech showcases/launches/demos, 2–4 future technology.
 - Rolling 24 hours, labeled fallback up to 72 hours, 30-day history.
-- Kokoro ONNX CPU af_heart (American English female), Full HD 1920x1080 30fps, original narration, synchronized subtitles, muted source audio. Default no music; optional rights-checked music gain 0.4.
+- Kokoro ONNX CPU af_heart (American English female), Full HD 1920x1080 30fps, original narration, synchronized subtitles, muted source audio. Original synthesized technology underscore enabled by default, active-voice RMS ratio 0.4.
 - Human factual and licensing review is required. No automated upload to Rumble or YouTube.
 - No paid API or recurring schedule configured. GitHub quotas and policies apply.
 

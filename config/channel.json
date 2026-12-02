@@ -6,8 +6,8 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "min_duration": 720,
-  "max_duration": 960,
+  "min_duration": 480,
+  "max_duration": 600,
   "min_stories": 8,
   "max_stories": 12,
   "target_stories": 10,
@@ -35,5 +35,7 @@
   "minimum_real_footage_fraction": 0.95,
   "timezone": "Asia/Ho_Chi_Minh",
   "music_gain": 0.4,
-  "channel_url": "https://rumble.com/user/Tomorrow24H"
+  "channel_url": "https://rumble.com/user/Tomorrow24H",
+  "music_enabled": true,
+  "music_style": "Original electronic technology news underscore, no third-party recording"
 }

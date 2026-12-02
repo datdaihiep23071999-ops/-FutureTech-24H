@@ -5,6 +5,7 @@ import soundfile as sf
 import requests
 from PIL import Image, ImageDraw, ImageFont
 from validate import ROOT, CFG, load, check
+from music import mix
 WORK=ROOT/'.work'; OUT=ROOT/'output'; MODELS=ROOT/'models'
 FONT='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 RATE=24000; FPS=30
@@ -84,7 +85,7 @@ def render(d,tts):
     logo=wordmark(); chapters=[d['intro'],*d['stories'],d['outro']]; clips=[]; cues=[]; offset=0; audios=[]; used=[]
     for i,c in enumerate(chapters):
         wav=WORK/f'voice-{i:02}.wav'; sec,local=synth(tts,c['narration'],wav); audios.append(sf.read(wav,dtype='float32')[0]); cues.extend((a+offset,b+offset,t) for a,b,t in local); offset+=sec; c['_seconds']=sec
-    check(CFG['min_duration']<=offset<=CFG['max_duration'],f'Runtime {offset:.1f}s outside 12–16 minutes; revise script')
+    check(CFG['min_duration']<=offset<=CFG['max_duration'],f'Runtime {offset:.1f}s outside 8–10 minutes; revise script')
     for i,c in enumerate(chapters):
         remaining=round(c['_seconds']*FPS); segment_paths=[]
         for v in c['visuals']:
@@ -97,18 +98,20 @@ def render(d,tts):
     silent=WORK/'silent.mp4'; concat(clips,silent); sub=OUT/'English_Subtitles.srt'; srt(cues,sub)
     audio=WORK/'voice.wav'; voice=np.concatenate(audios); sf.write(audio,np.clip(voice,-.98,.98),RATE)
     vf=f"[0:v][1:v]overlay=W-w-36:28,subtitles='{sub}':force_style='FontName=DejaVu Sans,FontSize=22,PrimaryColour=&H00FFFFFF,OutlineColour=&H00001020,BorderStyle=1,Outline=2,Shadow=0,Alignment=2,MarginV=32'[v]"
-    args=['-i',silent,'-i',logo,'-i',audio]; maps=['-map','[v]','-map','2:a:0']; music=ROOT/'assets/music.wav'; license_info=None
-    if d.get('enable_music',False):
-        license_info=json.loads((ROOT/'assets/music-license.json').read_text()); check(music.exists() and license_info.get('rights_status')=='EDITOR_CHECKED_LICENSE' and all(license_info.get(k) for k in ('title','source_url','license_url','credit')),'Music rights not checked')
-        args+=['-stream_loop','-1','-i',music]; vf+=';[3:a]volume=0.4[bed];[2:a][bed]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]'; maps=['-map','[v]','-map','[a]']
+    args=['-i',silent,'-i',logo,'-i',audio]; maps=['-map','[v]','-map','2:a:0']; license_info=None
+    if d.get('enable_music',CFG.get('music_enabled',True)):
+        mixed,bed=mix(voice,RATE,CFG['music_gain'])
+        sf.write(audio,mixed,RATE); sf.write(OUT/'Original_Tomorrow24H_Music.wav',bed,RATE)
+        license_info={'title':'Tomorrow24H original electronic underscore','source':'music.py - synthesized from original note pattern; no external samples','voice_relative_rms':CFG['music_gain'],'rights_status':'ORIGINAL_GENERATED_NO_EXTERNAL_RECORDINGS'}
     final=OUT/f'Tomorrow24H_{d["edition"]}_FullHD.mp4'
     ff(*args,'-filter_complex',vf,*maps,'-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-r',30,'-c:a','aac','-b:a','192k','-t',offset,'-movflags','+faststart',final)
     p=probe(final); vs=next(s for s in p['streams'] if s['codec_type']=='video'); check(vs['width']==1920 and vs['height']==1080 and vs['r_frame_rate']=='30/1' and vs['codec_name']=='h264','Final video QC failed'); check(abs(float(p['format']['duration'])-offset)<.25 and sum(s['codec_type']=='audio' for s in p['streams'])==1,'Final duration/audio QC failed')
     ff('-i',final,'-f','null','-')
     thumbnail(d); (OUT/'Publish.txt').write_text(d['youtube_title']+'\n\n'+d['youtube_description']+'\n\nSources:\n'+'\n'.join(s['title']+'\n'+'\n'.join(s['source_urls']) for s in d['stories']),encoding='utf-8')
-    (OUT/'Sources_and_Rights.json').write_text(json.dumps({'status':'PRIVATE_REVIEW_ONLY','public_release_approved':False,'technical_checks_passed':True,'human_accuracy_and_rights_review_required':True,'motion_sample_is_not_proof_of_authenticity':True,'duration_seconds':offset,'planned_real_video_fraction':1.0,'edition':d['edition'],'stories':d['stories'],'used_footage':used,'music':license_info},indent=2),encoding='utf-8')
+    (OUT/'Sources_and_Rights.json').write_text(json.dumps({'status':'PRIVATE_REVIEW_ONLY','public_release_approved':False,'technical_checks_passed':True,'human_accuracy_and_rights_review_required':True,'motion_sample_is_not_proof_of_authenticity':True,'duration_seconds':offset,'planned_real_video_fraction':1.0,'rights_review_pending':d['status']=='PRIVATE_PILOT_RIGHTS_REVIEW_PENDING','edition':d['edition'],'stories':d['stories'],'used_footage':used,'music':license_info},indent=2),encoding='utf-8')
 def smoke(tts):
     sec,cues=synth(tts,'Welcome to Tomorrow twenty four H. From artificial intelligence to emerging technology, we explore the innovations shaping tomorrow. This is a voice test, not a news report.',OUT/'smoke.wav'); srt(cues,OUT/'smoke.srt')
+    voice=sf.read(OUT/'smoke.wav',dtype='float32')[0]; mixed,bed=mix(voice,RATE,CFG['music_gain']); sf.write(OUT/'smoke.wav',mixed,RATE)
     logo=wordmark(); sub=OUT/'smoke.srt'
     filt=f"[0:v][1:v]overlay=W-w-36:28,subtitles='{sub}'[v]"
     ff('-f','lavfi','-i','testsrc2=size=1920x1080:rate=30','-i',logo,'-i',OUT/'smoke.wav','-filter_complex',filt,'-map','[v]','-map','2:a:0','-t',sec,'-c:v','libx264','-preset','ultrafast','-pix_fmt','yuv420p','-c:a','aac',OUT/'smoke_NOT_FOR_PUBLICATION.mp4')

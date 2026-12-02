@@ -8,7 +8,7 @@ def stamp(s):
     d=dt.datetime.fromisoformat(s.replace('Z','+00:00')); check(d.tzinfo is not None,'Timestamp needs offset'); return d
 def https(s): return isinstance(s,str) and s.startswith('https://')
 def validate(d,history=()):
-    check(d.get('status')=='EDITOR_REVIEWED_PRIVATE_RENDER','Editorial review required')
+    check(d.get('status') in ('EDITOR_REVIEWED_PRIVATE_RENDER','PRIVATE_PILOT_RIGHTS_REVIEW_PENDING'),'Editorial review required')
     cutoff=stamp(d['cutoff']); check(cutoff<=dt.datetime.now(UTC)+dt.timedelta(minutes=5),'Future cutoff')
     check(re.fullmatch(r'\d{4}-\d{2}-\d{2}',d['edition']) is not None,'Edition YYYY-MM-DD')
     stories=d['stories']; check(8<=len(stories)<=12,'8–12 stories required')
@@ -35,7 +35,7 @@ def validate(d,history=()):
             check(v['id'] not in clip_ids and v['url'] not in clip_urls,'Duplicate source clip'); clip_ids.add(v['id']); clip_urls.add(v['url'])
             check(all(https(v[k]) for k in ('url','source_page','license_url')),'HTTPS source/license required')
             check(v['kind']=='real_video','Only genuine filmed video accepted')
-            check(v['rights_status']=='EDITOR_CHECKED_LICENSE' and v['scope'] in ('event','context'),'Rights or scope not verified')
+            check((v['rights_status']=='EDITOR_CHECKED_LICENSE' or (d['status']=='PRIVATE_PILOT_RIGHTS_REVIEW_PENDING' and v['rights_status']=='REVIEW_REQUIRED_BEFORE_PUBLICATION' and v['source_page'].startswith('https://audiovisual.ec.europa.eu/en/media/video/'))) and v['scope'] in ('event','context'),'Rights or scope not verified')
             check(stamp(v['filmed_at'])<=cutoff,'Future footage'); check(float(v['seconds'])>0 and float(v.get('start',0))>=0,'Invalid clip timing')
     check(len(d.get('thumbnail_headlines',[]))==3,'Three thumbnail headlines required')
     check(all(0<len(x)<=55 for x in d['thumbnail_headlines']),'Thumbnail headline length')

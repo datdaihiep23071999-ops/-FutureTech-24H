@@ -1,0 +1,388 @@
+{
+  "edition": "2026-12-02",
+  "cutoff": "2026-12-02T11:09:00Z",
+  "status": "PRIVATE_PILOT_RIGHTS_REVIEW_PENDING",
+  "enable_music": true,
+  "intro": {
+    "narration": "Welcome to Tomorrow twenty four H, your daily look at artificial intelligence, technology showcases and the engineering shaping our future. Today, we examine new open AI models, robot software, and advances in quantum computing. Here is what actually changed, and what still needs to be proven.",
+    "visuals": [
+      {
+        "id": "EU-I-264288",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-264288",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-264288",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union audiovisual service, Artificial intelligence factories archives; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+        "filmed_at": "2015-04-13T00:00:00Z",
+        "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "Artificial intelligence factories archives"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "ai",
+      "event_id": "2026-12-01-aws-ergo",
+      "title": "Amazon unveils Ergo and new inference hardware",
+      "event_stage": "announced",
+      "event_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-01T00:00:00Z",
+      "date_precision": "day; midnight is a date placeholder, not a verified event time",
+      "source_urls": [
+        "https://www.aboutamazon.com/aws-reinvent-news-updates",
+        "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
+      ],
+      "freshness_note": "Report date 2026-12-01; exact publication time not asserted. December 1 items may be within the 72-hour fallback.",
+      "narration": "Amazon used its re Invent conference in Las Vegas on December first to introduce Ergo, an AI model with accessible weights, alongside new inference hardware. The strategy is to compete not just on what an AI system can do, but on the cost of running it repeatedly. Inference means using a trained model to produce an answer or perform a task. For businesses deploying millions of requests, the difference in operating cost can be substantial. The important question is whether those savings hold up on real workloads, with comparable accuracy and latency. An impressive demonstration does not establish performance across every application. Watch for independent benchmarks and actual deployment costs before deciding which platform offers the best value.",
+      "impact": "Inference economics could matter as much as benchmark rankings.",
+      "visuals": [
+        {
+          "id": "EU-I-267545",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267545",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267545",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Mare Nostrum supercomputer, Spain; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2023-01-01T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 75,
+          "start": 0,
+          "source_title": "Mare Nostrum supercomputer, Spain"
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-01-ai2-dr-tulu2",
+      "title": "Ai2 releases an open research agent",
+      "event_stage": "released",
+      "event_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-01T00:00:00Z",
+      "date_precision": "day; midnight is a date placeholder, not a verified event time",
+      "source_urls": [
+        "https://allenai.org/blog/dr-tulu2",
+        "https://dailyaibrief.com/news/ai2-dr-tulu-2-open-deep-research-agent-55N3nIcX"
+      ],
+      "freshness_note": "Report date 2026-12-01; exact publication time not asserted. December 1 items may be within the 72-hour fallback.",
+      "narration": "The Allen Institute for AI has released DR Tulu Two, an open research agent built around a four billion parameter model. Instead of relying entirely on knowledge stored during training, this system is designed to investigate questions by retrieving and examining documents. Its accompanying training framework uses simulated research environments, which can help developers study how agents learn to search. That is a different challenge from answering a short question in a chatbot. A useful research agent must identify trustworthy evidence, follow multiple lines of inquiry, and recognize when evidence is missing. Open research makes these methods easier to examine, but benchmark performance is not a guarantee against hallucinations. Real tests should measure whether the conclusions remain traceable to reliable sources.",
+      "impact": "Transparent research tooling can improve evaluation of agent behavior.",
+      "visuals": [
+        {
+          "id": "EU-I-267643",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267643",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267643",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, European AI startups, France and Belgium; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2024-12-11T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 75,
+          "start": 0,
+          "source_title": "European AI startups, France and Belgium"
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-01-soket-eka",
+      "title": "India's Soket opens EKA-1 model weights",
+      "event_stage": "released",
+      "event_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-01T00:00:00Z",
+      "date_precision": "day; midnight is a date placeholder, not a verified event time",
+      "source_urls": [
+        "https://soket.ai/news/eka-1-launch-and-seed-round",
+        "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+      ],
+      "freshness_note": "Report date 2026-12-01; exact publication time not asserted. December 1 items may be within the 72-hour fallback.",
+      "narration": "India's Soket AI announced a twenty seven million dollar seed round and the release of EKA One model weights on December first. The model has roughly twenty six billion parameters. For countries and organizations seeking more control over their AI infrastructure, access to model weights can be strategically important. It may allow systems to be adapted for local languages or operated on infrastructure chosen by the customer. It does not automatically mean the model is competitive with every leading alternative, or that every part of its training process is open. The company has larger ambitions, but future targets are not finished products. For now, the useful evidence will be reproducible evaluations, documentation and real deployments that demonstrate value outside the launch announcement.",
+      "impact": "Local model development expands infrastructure and language choices.",
+      "visuals": [
+        {
+          "id": "EU-I-267908",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267908",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267908",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, European AI startups, Portugal; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2025-01-30T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 75,
+          "start": 0,
+          "source_title": "European AI startups, Portugal"
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-01-skild-openshell",
+      "title": "Skild tests a safety layer for agent-controlled robots",
+      "event_stage": "trial",
+      "event_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-01T00:00:00Z",
+      "date_precision": "day; midnight is a date placeholder, not a verified event time",
+      "source_urls": [
+        "https://www.skild.ai/blogs/openshell",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx"
+      ],
+      "freshness_note": "Report date 2026-12-01; exact publication time not asserted. December 1 items may be within the 72-hour fallback.",
+      "narration": "Skild AI says it is testing a safety harness based on NVIDIA's OpenShell with a mobile robot serving as an office concierge. The idea addresses a major challenge for physical AI. An agent that generates software commands should not be able to perform every action the underlying machine supports. A separate control layer can limit access to tools and resources, helping contain unexpected behavior. However, digital access restrictions do not replace physical safeguards, emergency stops or rigorous testing around people. A successful office trial is not evidence of safety in every factory or household. The longer term opportunity is to make robot capabilities more flexible while retaining predictable operating boundaries. This remains a test rather than a universal safety certification.",
+      "impact": "Physical AI requires both software governance and mechanical safeguards.",
+      "visuals": [
+        {
+          "id": "EU-I-259317",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-259317",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-259317",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Robotics and Artificial Intelligence, Brussels; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2024-09-12T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 75,
+          "start": 0,
+          "source_title": "Robotics and Artificial Intelligence, Brussels"
+        }
+      ]
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-01-gtc-nemotron",
+      "title": "NVIDIA previews the next Nemotron family at GTC",
+      "event_stage": "announced",
+      "event_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-01T00:00:00Z",
+      "date_precision": "day; midnight is a date placeholder, not a verified event time",
+      "source_urls": [
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/",
+        "https://trustthebench.com/news/nvidia-nemotron-4-open-models"
+      ],
+      "freshness_note": "Report date 2026-12-01; exact publication time not asserted. December 1 items may be within the 72-hour fallback.",
+      "narration": "At its developer conference in Washington, NVIDIA outlined the next generation of its Nemotron open model family. The first Nemotron Four Super release is expected in early twenty twenty seven, not available today. NVIDIA also described specialized models and tools for enterprise decisions, robotics and biology. The event highlights the growing connection between chips, model design and software infrastructure. A company that supplies all three can optimize them together, but customers still need to examine licensing, portability and independent results. An announced roadmap is not the same as a shipping product. Developers should compare the models that are actually available now with their existing systems, then evaluate future releases when the necessary weights and technical documentation become accessible.",
+      "impact": "The hardware and software ecosystem is becoming more tightly integrated.",
+      "visuals": [
+        {
+          "id": "EU-I-290390",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-290390",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-290390",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Chips Act 2.0, European semiconductor stockshots; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2026-07-01T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 75,
+          "start": 0,
+          "source_title": "Chips Act 2.0, European semiconductor stockshots"
+        }
+      ],
+      "showcase_type": "conference"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-11-30-limx-skills",
+      "title": "LimX introduces a robot skill marketplace",
+      "event_stage": "announced",
+      "event_at": "2026-11-30T00:00:00Z",
+      "published_at": "2026-12-01T00:00:00Z",
+      "date_precision": "day; midnight is a date placeholder, not a verified event time",
+      "source_urls": [
+        "https://ai.42how.com/en/article/limx-oli-robot-skill-store",
+        "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarswc2917375.shtml"
+      ],
+      "freshness_note": "Report date 2026-11-30; exact publication time not asserted. December 1 items may be within the 72-hour fallback.",
+      "narration": "At LimX Day on November thirtieth, the Chinese robotics company introduced its Skill Store and Skill Studio. Reports published December first describe a marketplace for robot capabilities and tools for customizing tasks. Think of the concept as a way of packaging useful behaviors so developers do not have to start every robot project from scratch. Unlike an ordinary phone app, a robot skill must interact with a changing physical environment. A movement that works in one room may fail with different objects, lighting or floor conditions. The real measure of this approach is not how quickly a skill downloads, but whether it works safely and reliably across repeatable tests. The showcase is a promising direction, not proof that all everyday tasks are solved.",
+      "impact": "Robot skills could lower integration effort, but physical reliability remains essential.",
+      "visuals": [
+        {
+          "id": "EU-I-241082",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-241082",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-241082",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Artificial intelligence and robots stockshots; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2023-05-15T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 75,
+          "start": 0,
+          "source_title": "Artificial intelligence and robots stockshots"
+        }
+      ],
+      "showcase_type": "conference"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-02-softwave",
+      "title": "SoftWave's Korea software exhibition opens its scheduled program",
+      "event_stage": "announced",
+      "event_at": "2026-12-02T00:00:00Z",
+      "published_at": "2026-12-02T00:00:00Z",
+      "date_precision": "day; midnight is a date placeholder, not a verified event time",
+      "source_urls": [
+        "https://k-softwave.com/eng/program.cm",
+        "https://www.coex.co.kr/en/exhibitions/softwave-2026/?list_type=LIST&search_end_date=2026.12.03&search_start_date=2026.11.03&var_page=1"
+      ],
+      "freshness_note": "Report date 2026-12-02; exact publication time not asserted. December 1 items may be within the 72-hour fallback.",
+      "narration": "In South Korea, the AI and SoftWave software exhibition is scheduled from December second through December fourth at COEX. The program lists artificial intelligence, software and digital industry topics. The opening day gives technology buyers and developers a place to examine how emerging tools might fit into real businesses. Our focus is on the announced exhibition program, rather than claiming a particular product was demonstrated without confirmation. The distinction matters because a product listing does not establish that a system works at commercial scale. The most useful developments from exhibitions are those accompanied by clear technical details, availability dates and demonstrations that can be evaluated independently. We will treat those details as separate news when they are verified.",
+      "impact": "Exhibitions can reveal practical software applications beyond headline model launches.",
+      "visuals": [
+        {
+          "id": "EU-I-267817",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267817",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267817",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Exhibition on artificial intelligence, Belgium; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2025-01-17T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 75,
+          "start": 0,
+          "source_title": "Exhibition on artificial intelligence, Belgium"
+        }
+      ],
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-01-mit-quantum-decoder",
+      "title": "MIT reports a faster approach to quantum error correction",
+      "event_stage": "research",
+      "event_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-01T00:00:00Z",
+      "date_precision": "day; midnight is a date placeholder, not a verified event time",
+      "source_urls": [
+        "https://news.mit.edu/index.php/2026/new-study-improves-error-correction-quantum-systems-1201",
+        "https://xenospectrum.com/en/sogrand-quantum-tanner-decoding/"
+      ],
+      "freshness_note": "Report date 2026-12-01; exact publication time not asserted. December 1 items may be within the 72-hour fallback.",
+      "narration": "Researchers at MIT have reported an approach to improving quantum error correction by adapting a decoding technique originally developed for communications. Quantum computers are extremely sensitive to errors. Correcting those errors requires interpreting measurements and deciding which corrections are appropriate, without destroying the information the calculation is meant to preserve. A faster decoder could help reduce the delay between detecting an error and responding to it. But a promising algorithm is only one part of building a useful fault tolerant quantum computer. Hardware, integration, operating speed and the ability to maintain accuracy at scale all matter. The research points toward a more efficient engineering approach, not an announcement that general purpose quantum computing has already arrived.",
+      "impact": "Reducing decoding overhead may help scalable quantum systems.",
+      "visuals": [
+        {
+          "id": "EU-I-283595",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-283595",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-283595",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Quantum computer, Germany; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2026-01-15T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 75,
+          "start": 0,
+          "source_title": "Quantum computer, Germany"
+        }
+      ]
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-01-infleqtion-neutral-atom",
+      "title": "Infleqtion plans a quantum-GPU installation",
+      "event_stage": "planned",
+      "event_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-01T00:00:00Z",
+      "date_precision": "day; midnight is a date placeholder, not a verified event time",
+      "source_urls": [
+        "https://infleqtion.com/newsroom/announcements/infleqtion-neutral-atom-quantum-computer-at-nvidia-nvaqc/",
+        "https://ca.investing.com/news/stock-market-news/infleqtion-gains-14-on-expanded-nvidia-quantumgpu-research-collaboration-4988010"
+      ],
+      "freshness_note": "Report date 2026-12-01; exact publication time not asserted. December 1 items may be within the 72-hour fallback.",
+      "narration": "Infleqtion has announced plans to install a neutral atom quantum computer at NVIDIA's accelerated quantum research center. The installation is intended to support research combining quantum processors with accelerated classical computing. Neutral atom systems use individual atoms as the basis for quantum information processing. Classical computers remain important for controlling experiments, processing measurements and solving the parts of a problem better handled with conventional techniques. A hybrid research facility gives engineers a place to study how these systems interact. The important milestone is the planned integration, not a claim of commercial quantum advantage. Researchers will still need to establish which problems benefit, how much overhead the integration introduces, and whether the results can be reproduced.",
+      "impact": "Hybrid research can reveal when quantum processors actually complement classical systems.",
+      "visuals": [
+        {
+          "id": "EU-I-259269",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-259269",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-259269",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Leonardo supercomputer and quantum computing demo, Italy; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2024-07-01T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 75,
+          "start": 0,
+          "source_title": "Leonardo supercomputer and quantum computing demo, Italy"
+        }
+      ]
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-01-taiwan-tcity",
+      "title": "Taiwan opens a connected vehicle testing zone",
+      "event_stage": "deployed",
+      "event_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-01T00:00:00Z",
+      "date_precision": "day; midnight is a date placeholder, not a verified event time",
+      "source_urls": [
+        "https://www.taiwannews.com.tw/news/6483358",
+        "https://www.cna.com.tw/news/afe/202612010313.aspx"
+      ],
+      "freshness_note": "Report date 2026-12-01; exact publication time not asserted. December 1 items may be within the 72-hour fallback.",
+      "narration": "Taiwan opened a new connected vehicle testing zone in Changhua County on December first. The T City facility is designed to let engineers evaluate vehicles in simulated road environments. Testing infrastructure may sound less dramatic than a new self driving car, but it is essential for understanding how vehicles respond to changing conditions. Connected vehicles can exchange information with surrounding infrastructure, creating opportunities to improve coordination and awareness. They also introduce difficult questions about reliability, communication delays and system security. A dedicated site makes it possible to repeat scenarios before moving to less controlled conditions. Opening the facility is an infrastructure milestone. It does not mean that driverless cars have been approved for unrestricted operation on public roads.",
+      "impact": "Controlled testing improves evaluation before public-road deployment.",
+      "visuals": [
+        {
+          "id": "EU-I-268131",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-268131",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-268131",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, European automotive industry stockshots; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2024-01-01T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 75,
+          "start": 0,
+          "source_title": "European automotive industry stockshots"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": "That is your Tomorrow twenty four H update for December second. Today's announcements show how closely artificial intelligence, computing infrastructure and real world engineering are becoming connected. We will continue to separate demonstrated progress from future promises. Thanks for watching, and join us for the next technology briefing.",
+    "visuals": [
+      {
+        "id": "EU-I-264115",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-264115",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-264115",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union audiovisual service, LUMI supercomputer, Finland; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+        "filmed_at": "2024-06-10T00:00:00Z",
+        "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "LUMI supercomputer, Finland"
+      }
+    ]
+  },
+  "thumbnail_headlines": [
+    "Amazon Ergo",
+    "Robot Skill Stores",
+    "Quantum Breakthrough"
+  ],
+  "youtube_title": "Amazon Ergo, Robot Skill Stores and Quantum Advances - Tomorrow24H December 2",
+  "youtube_description": "Independent technology briefing for December 2, 2026. Original analysis of AI models, technology showcases and emerging engineering. Includes contextual archive footage, not footage of the exact reported events. Review source licenses and credits before publication."
+}
