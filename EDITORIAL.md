@@ -5,4 +5,4 @@ Daily editor prompt: Research actual updates in the last 24 hours, select 4 AI, 
 
 Original synthesized background music enabled at 0.4 relative to active narration RMS. Private pilot with pending individual EU footage rights is NOT approved for publication. Context footage must never be passed off as event footage. Disclose it in the opening narration and subtitles, description and source report.
 
-Use the supplied circular Tomorrow24H badge throughout the video at 120x120 pixels, moving clockwise around safe frame edges; keep the lower subtitle zone unobstructed.
+Use the supplied circular Tomorrow24H badge throughout the video at 120x120 pixels, stationary at a randomly selected safe corner for 20 seconds, then instantly change to a different corner. All four corners appear in each 80-second block in a shuffled order. Never slide or animate between corners; keep the lower subtitle zone unobstructed.

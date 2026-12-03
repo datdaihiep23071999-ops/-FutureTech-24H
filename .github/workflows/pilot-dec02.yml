@@ -1,14 +1,5 @@
 name: Tomorrow24H Dec02 first private review
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'episodes/2026-12-02.json'
-      - 'resolve_pilot.py'
-      - 'render.py'
-      - 'motion.py'
-      - 'assets/Tomorrow24H_logo.webp'
-      - '.github/workflows/pilot-dec02.yml'
   workflow_dispatch:
 permissions:
   contents: write

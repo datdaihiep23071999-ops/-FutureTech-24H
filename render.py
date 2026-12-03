@@ -6,6 +6,7 @@ import requests
 from PIL import Image, ImageDraw, ImageFont
 from validate import ROOT, CFG, load, check
 from music import mix
+from logo_positions import corner_overlay, corner_schedule, INTERVAL
 from motion import choose_ranges, sample_metrics, SAMPLE_FPS
 WORK=ROOT/'.work'; OUT=ROOT/'output'; MODELS=ROOT/'models'
 FONT='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
@@ -61,12 +62,6 @@ def wordmark():
     ImageDraw.Draw(mask).ellipse((1,1,478,478),fill=255)
     im.putalpha(mask.resize((120,120),Image.Resampling.LANCZOS))
     im.save(logo); return logo
-def moving_overlay():
-    # One clockwise lap every 80s, safe margins and clearance for subtitles.
-    p='mod(t,80)'
-    x=f"36+(W-w-72)*(clip({p}/20,0,1)-clip(({p}-40)/20,0,1))"
-    y=f"28+(H-h-180)*(clip(({p}-20)/20,0,1)-clip(({p}-60)/20,0,1))"
-    return f"overlay=x='{x}':y='{y}':eval=frame"
 def thumbnail(d):
     im=Image.new('RGB',(1280,720),'#071426'); draw=ImageDraw.Draw(im)
     draw.rectangle((0,0,1280,115),fill='#102a48'); draw.text((42,25),'Tomorrow24H',font=ImageFont.truetype(FONT,54),fill='#00d7ff')
@@ -131,7 +126,7 @@ def render(d,tts):
         joined=WORK/f'chapter-{i:02}.mp4'; concat(segment_paths,joined); clips.append(joined)
     silent=WORK/'silent.mp4'; concat(clips,silent); sub=OUT/'English_Subtitles.srt'; srt(cues,sub)
     audio=WORK/'voice.wav'; voice=np.concatenate(audios); sf.write(audio,np.clip(voice,-.98,.98),RATE)
-    vf=f"[0:v][1:v]{moving_overlay()},subtitles='{sub}':force_style='FontName=DejaVu Sans,FontSize=22,PrimaryColour=&H00FFFFFF,OutlineColour=&H00001020,BorderStyle=1,Outline=2,Shadow=0,Alignment=2,MarginV=32'[v]"
+    vf=f"[0:v][1:v]{corner_overlay(d['edition'])},subtitles='{sub}':force_style='FontName=DejaVu Sans,FontSize=22,PrimaryColour=&H00FFFFFF,OutlineColour=&H00001020,BorderStyle=1,Outline=2,Shadow=0,Alignment=2,MarginV=32'[v]"
     args=['-i',silent,'-i',logo,'-i',audio]; maps=['-map','[v]','-map','2:a:0']; license_info=None
     if d.get('enable_music',CFG.get('music_enabled',True)):
         mixed,bed=mix(voice,RATE,CFG['music_gain'])
@@ -142,12 +137,12 @@ def render(d,tts):
     p=probe(final); vs=next(s for s in p['streams'] if s['codec_type']=='video'); check(vs['width']==1920 and vs['height']==1080 and vs['r_frame_rate']=='30/1' and vs['codec_name']=='h264','Final video QC failed'); check(abs(float(p['format']['duration'])-offset)<.25 and sum(s['codec_type']=='audio' for s in p['streams'])==1,'Final duration/audio QC failed')
     ff('-i',final,'-f','null','-')
     thumbnail(d); (OUT/'Publish.txt').write_text(d['youtube_title']+'\n\n'+d['youtube_description']+'\n\nSources:\n'+'\n'.join(s['title']+'\n'+'\n'.join(s['source_urls']) for s in d['stories']),encoding='utf-8')
-    (OUT/'Sources_and_Rights.json').write_text(json.dumps({'status':'PRIVATE_REVIEW_ONLY','public_release_approved':False,'technical_checks_passed':True,'human_accuracy_and_rights_review_required':True,'motion_sample_is_not_proof_of_authenticity':True,'duration_seconds':offset,'planned_real_video_fraction':1.0,'logo':'user-supplied round badge, 120px, clockwise 80-second perimeter cycle','context_disclosure':'Spoken opening and subtitles plus source manifest and description; no persistent upper-left label','rights_review_pending':d['status']=='PRIVATE_PILOT_RIGHTS_REVIEW_PENDING','edition':d['edition'],'stories':d['stories'],'used_footage':used,'music':license_info},indent=2),encoding='utf-8')
+    (OUT/'Sources_and_Rights.json').write_text(json.dumps({'status':'PRIVATE_REVIEW_ONLY','public_release_approved':False,'technical_checks_passed':True,'human_accuracy_and_rights_review_required':True,'motion_sample_is_not_proof_of_authenticity':True,'duration_seconds':offset,'planned_real_video_fraction':1.0,'logo':'user-supplied round badge, 120px, stationary random corners, instant changes','logo_interval_seconds':INTERVAL,'logo_corner_schedule':corner_schedule(d['edition']),'context_disclosure':'Spoken opening and subtitles plus source manifest and description; no persistent upper-left label','rights_review_pending':d['status']=='PRIVATE_PILOT_RIGHTS_REVIEW_PENDING','edition':d['edition'],'stories':d['stories'],'used_footage':used,'music':license_info},indent=2),encoding='utf-8')
 def smoke(tts):
     sec,cues=synth(tts,'Welcome to Tomorrow twenty four H. From artificial intelligence to emerging technology, we explore the innovations shaping tomorrow. This is a voice test, not a news report.',OUT/'smoke.wav'); srt(cues,OUT/'smoke.srt')
     voice=sf.read(OUT/'smoke.wav',dtype='float32')[0]; mixed,bed=mix(voice,RATE,CFG['music_gain']); sf.write(OUT/'smoke.wav',mixed,RATE)
     logo=wordmark(); sub=OUT/'smoke.srt'
-    filt=f"[0:v][1:v]{moving_overlay()},subtitles='{sub}'[v]"
+    filt=f"[0:v][1:v]{corner_overlay('smoke')},subtitles='{sub}'[v]"
     ff('-f','lavfi','-i','testsrc2=size=1920x1080:rate=30','-i',logo,'-i',OUT/'smoke.wav','-filter_complex',filt,'-map','[v]','-map','2:a:0','-t',sec,'-c:v','libx264','-preset','ultrafast','-pix_fmt','yuv420p','-c:a','aac',OUT/'smoke_NOT_FOR_PUBLICATION.mp4')
     p=probe(OUT/'smoke_NOT_FOR_PUBLICATION.mp4'); v=next(s for s in p['streams'] if s['codec_type']=='video')
     check(v['width']==1920 and v['height']==1080 and v['r_frame_rate']=='30/1' and abs(float(p['format']['duration'])-sec)<.25,'Smoke QC failed')

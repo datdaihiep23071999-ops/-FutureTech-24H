@@ -26,7 +26,7 @@ jobs:
           path: models
           key: kokoro-model-files-v1.1-f32
       - run: |
-          python -m py_compile render.py music.py motion.py validate.py resolve_pilot.py
+          python -m py_compile render.py music.py motion.py logo_positions.py validate.py resolve_pilot.py
           python -m unittest discover -s tests -v
       - name: Test distinct Kokoro voice and original music
         run: python render.py --smoke
@@ -49,4 +49,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "tomorrow24h-2026-12-03-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" --draft --target "$GITHUB_SHA" --title "Tomorrow24H December 3 2026 - PRIVATE REVIEW" --notes "All visual clips are contextual archives, not exact event footage. Individual rights, dates, relevance and motion require review before any public use. No automatic Rumble upload." output/*
+          gh release create "tomorrow24h-2026-12-03-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" --draft --target "$GITHUB_SHA" --title "Tomorrow24H December 3 2026 - RANDOM CORNER LOGO PRIVATE REVIEW" --notes "All visual clips are contextual archives, not exact event footage. Individual rights, dates, relevance and motion require review before any public use. No automatic Rumble upload." output/*

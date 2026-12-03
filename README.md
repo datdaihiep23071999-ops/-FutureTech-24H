@@ -19,4 +19,4 @@ Independent US-English daily technology video studio, based on the editorial and
 
 GitHub installs FFmpeg, espeak-ng, libsndfile, fonts and Python dependencies in each runner; Kokoro models cached. Local checks: python -m unittest discover -s tests -v. Editorial tests do not establish source truth or copyright clearance.
 
-Branding: official circular Tomorrow24H logo (assets/Tomorrow24H_logo.webp), 120px, clockwise perimeter animation with an 80-second cycle. No permanent context banner. Archive context is disclosed in opening narration/subtitles and publishing metadata.
+Branding: official circular Tomorrow24H logo (assets/Tomorrow24H_logo.webp), 120px, stationary in one randomly selected corner for 20 seconds, then cuts directly to another corner; all four appear per 80-second block, no consecutive repeated corner. No permanent context banner. Archive context is disclosed in opening narration/subtitles and publishing metadata.
