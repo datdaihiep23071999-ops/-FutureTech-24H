@@ -7,34 +7,35 @@
     "narration": "Welcome to Tomorrow twenty four H for December third. Today, voice AI gets faster, companies explore private AI infrastructure, and Japanese exhibitions bring robotics and industrial vision into focus. We also examine space computing and new medical and battery research. The video illustrations are archival footage, not recordings of today's specific events.",
     "visuals": [
       {
-        "id": "EU-I-202009",
-        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-202009",
-        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-202009",
+        "id": "EU-I-298772",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-298772",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-298772",
         "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
-        "credit": "European Union Audiovisual Service; Supercomputer at CINECA data centre, Bologna; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
-        "filmed_at": "2021-02-08T00:00:00Z",
-        "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+        "credit": "European Union Audiovisual Service; Technical briefing on Europe's industrial AI opportunity; edited muted excerpt. Individual reuse and third-party rights pending.",
+        "filmed_at": "2026-11-30T00:00:00Z",
+        "date_basis": "Source publication date; exact filming date subject to shotlist review.",
         "scope": "context",
         "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
         "kind": "real_video",
         "seconds": 45,
         "start": 0,
-        "source_title": "Supercomputer at CINECA data centre, Bologna",
+        "source_title": "Technical briefing on Europe's industrial AI opportunity",
+        "replaces_unresolved_source": "EU-I-202009",
         "fallbacks": [
           {
-            "id": "EU-I-260002",
-            "url": "https://audiovisual.ec.europa.eu/en/media/video/I-260002",
-            "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-260002",
+            "id": "EU-I-298774",
+            "url": "https://audiovisual.ec.europa.eu/en/media/video/I-298774",
+            "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-298774",
             "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
-            "credit": "European Union Audiovisual Service; Dresden semiconductor factory groundbreaking, technology industry context; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
-            "filmed_at": "2024-08-01T00:00:00Z",
-            "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+            "credit": "European Union Audiovisual Service; European industrial AI blueprint press statement; edited muted excerpt. Individual reuse and third-party rights pending.",
+            "filmed_at": "2026-11-30T00:00:00Z",
+            "date_basis": "Source publication date; exact filming date subject to shotlist review.",
             "scope": "context",
             "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
             "kind": "real_video",
             "seconds": 45,
             "start": 0,
-            "source_title": "Dresden semiconductor factory groundbreaking, technology industry context"
+            "source_title": "European industrial AI blueprint press statement"
           }
         ]
       }
@@ -58,34 +59,50 @@
       "impact": "Persistent assistants could change how people delegate recurring work.",
       "visuals": [
         {
-          "id": "EU-I-198303",
-          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-198303",
-          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-198303",
+          "id": "EU-I-262759",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-262759",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-262759",
           "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
-          "credit": "European Union Audiovisual Service; Artificial intelligence in everyday life, digital assistants and connected devices; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
-          "filmed_at": "2020-10-01T00:00:00Z",
-          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "credit": "European Union Audiovisual Service; European industrial AI blueprint handover; AI deployment context; edited muted excerpt. Individual reuse and third-party rights pending.",
+          "filmed_at": "2026-11-30T00:00:00Z",
+          "date_basis": "Source publication date; exact filming date subject to shotlist review.",
           "scope": "context",
           "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
           "kind": "real_video",
           "seconds": 80,
           "start": 0,
-          "source_title": "Artificial intelligence in everyday life, digital assistants and connected devices",
+          "source_title": "European industrial AI blueprint handover; AI deployment context",
+          "replaces_unresolved_source": "EU-I-198303",
           "fallbacks": [
             {
-              "id": "EU-I-184369",
-              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-184369",
-              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-184369",
+              "id": "EU-I-262760",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-262760",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-262760",
               "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
-              "credit": "European Union Audiovisual Service; EU-funded artificial intelligence projects across sectors; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
-              "filmed_at": "2019-06-04T00:00:00Z",
-              "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+              "credit": "European Union Audiovisual Service; European industrial AI opportunity press statement; edited muted excerpt. Individual reuse and third-party rights pending.",
+              "filmed_at": "2026-11-30T00:00:00Z",
+              "date_basis": "Source publication date; exact filming date subject to shotlist review.",
               "scope": "context",
               "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
               "kind": "real_video",
               "seconds": 80,
               "start": 0,
-              "source_title": "EU-funded artificial intelligence projects across sectors"
+              "source_title": "European industrial AI opportunity press statement"
+            },
+            {
+              "id": "EU-I-293312",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-293312",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-293312",
+              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+              "credit": "European Union Audiovisual Service; How you'll know when it's AI; transparency context; edited muted excerpt. Individual reuse and third-party rights pending.",
+              "filmed_at": "2026-08-02T00:00:00Z",
+              "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+              "scope": "context",
+              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+              "kind": "real_video",
+              "seconds": 80,
+              "start": 0,
+              "source_title": "How you'll know when it's AI; transparency context"
             }
           ]
         }
@@ -108,19 +125,52 @@
       "impact": "Dedicated infrastructure can support data-location requirements, at a cost.",
       "visuals": [
         {
-          "id": "EU-I-206104",
-          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-206104",
-          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-206104",
+          "id": "EU-I-290784",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-290784",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-290784",
           "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
-          "credit": "European Union Audiovisual Service; European Commission data server stockshots, Luxembourg; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
-          "filmed_at": "2020-01-01T00:00:00Z",
-          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "credit": "European Union Audiovisual Service; European Commissioner visit to Portugal; data centre and cable infrastructure context; edited muted excerpt. Individual reuse and third-party rights pending.",
+          "filmed_at": "2026-06-01T00:00:00Z",
+          "date_basis": "Source publication date; exact filming date subject to shotlist review.",
           "scope": "context",
           "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
           "kind": "real_video",
           "seconds": 80,
           "start": 0,
-          "source_title": "European Commission data server stockshots, Luxembourg"
+          "source_title": "European Commissioner visit to Portugal; data centre and cable infrastructure context",
+          "replaces_unresolved_source": "EU-I-206104",
+          "fallbacks": [
+            {
+              "id": "EU-I-281914",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-281914",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-281914",
+              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+              "credit": "European Union Audiovisual Service; AI Gigafactories signing and press briefing; edited muted excerpt. Individual reuse and third-party rights pending.",
+              "filmed_at": "2025-12-04T00:00:00Z",
+              "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+              "scope": "context",
+              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+              "kind": "real_video",
+              "seconds": 80,
+              "start": 0,
+              "source_title": "AI Gigafactories signing and press briefing"
+            },
+            {
+              "id": "EU-I-289799",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-289799",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-289799",
+              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+              "credit": "European Union Audiovisual Service; European Commission briefing; data centre energy context; edited muted excerpt. Individual reuse and third-party rights pending.",
+              "filmed_at": "2026-05-20T00:00:00Z",
+              "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+              "scope": "context",
+              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+              "kind": "real_video",
+              "seconds": 80,
+              "start": 0,
+              "source_title": "European Commission briefing; data centre energy context"
+            }
+          ]
         }
       ]
     },
@@ -206,19 +256,19 @@
           "source_title": "European Commission cybersecurity and AI action plan press conference",
           "fallbacks": [
             {
-              "id": "EU-I-230143",
-              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-230143",
-              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-230143",
+              "id": "EU-I-272323",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-272323",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-272323",
               "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
-              "credit": "European Union Audiovisual Service; EU Cyber-resilience act press conference; security policy context; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
-              "filmed_at": "2022-09-01T00:00:00Z",
-              "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+              "credit": "European Union Audiovisual Service; Cyber defence exercise in Estonia; security workforce context; edited muted excerpt. Individual reuse and third-party rights pending.",
+              "filmed_at": "2025-05-06T00:00:00Z",
+              "date_basis": "Source publication date; exact filming date subject to shotlist review.",
               "scope": "context",
               "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
               "kind": "real_video",
               "seconds": 80,
               "start": 0,
-              "source_title": "EU Cyber-resilience act press conference; security policy context"
+              "source_title": "Cyber defence exercise in Estonia; security workforce context"
             }
           ]
         }
@@ -241,19 +291,52 @@
       "impact": "Robotics exhibitions expose the gap between demonstrations and production readiness.",
       "visuals": [
         {
-          "id": "EU-I-234237",
-          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-234237",
-          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-234237",
+          "id": "EU-I-285779",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-285779",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-285779",
           "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
-          "credit": "European Union Audiovisual Service; JRC research on self-driving delivery robots, Ispra; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
-          "filmed_at": "2022-01-01T00:00:00Z",
-          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "credit": "European Union Audiovisual Service; University of Technology in Gdansk; engineering training project; edited muted excerpt. Individual reuse and third-party rights pending. General engineering context; not the Osaka exhibition or a claim of a robot demonstration.",
+          "filmed_at": "2026-02-03T00:00:00Z",
+          "date_basis": "Source publication date; exact filming date subject to shotlist review.",
           "scope": "context",
           "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
           "kind": "real_video",
           "seconds": 80,
           "start": 0,
-          "source_title": "JRC research on self-driving delivery robots, Ispra"
+          "source_title": "University of Technology in Gdansk; engineering training project",
+          "replaces_unresolved_source": "EU-I-234237",
+          "fallbacks": [
+            {
+              "id": "EU-I-274598",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-274598",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-274598",
+              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+              "credit": "European Union Audiovisual Service; Textile sorting plant in Belgium; industrial automation context; edited muted excerpt. Individual reuse and third-party rights pending.",
+              "filmed_at": "2025-06-20T00:00:00Z",
+              "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+              "scope": "context",
+              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+              "kind": "real_video",
+              "seconds": 80,
+              "start": 0,
+              "source_title": "Textile sorting plant in Belgium; industrial automation context"
+            },
+            {
+              "id": "EU-I-254061",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-254061",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-254061",
+              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+              "credit": "European Union Audiovisual Service; GrowBot robotics research; plant-inspired climbing robot; edited muted excerpt. Individual reuse and third-party rights pending.",
+              "filmed_at": "2024-02-29T00:00:00Z",
+              "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+              "scope": "context",
+              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+              "kind": "real_video",
+              "seconds": 80,
+              "start": 0,
+              "source_title": "GrowBot robotics research; plant-inspired climbing robot"
+            }
+          ]
         }
       ],
       "showcase_type": "exhibition"
