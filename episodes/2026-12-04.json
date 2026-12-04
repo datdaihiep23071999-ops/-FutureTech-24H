@@ -411,35 +411,39 @@
       "impact": "Smarter battery management could complement improvements in battery materials.",
       "visuals": [
         {
-          "id": "EU-I-251767",
-          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-251767",
-          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-251767",
+          "id": "EU-I-167511",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-167511",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-167511",
           "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
-          "credit": "European Union Audiovisual Service; Battery energy storage installation, Vilnius; application context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
-          "filmed_at": "2024-01-14T00:00:00Z",
-          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "credit": "European Union Audiovisual Service; Forsee Power smart battery systems, France; contextual battery production footage, not UT Austin research. Rights review pending.",
+          "filmed_at": "2019-01-01T00:00:00Z",
+          "date_basis": "Archive publication year approximation; exact date and shotlist pending.",
           "scope": "context",
           "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
           "kind": "real_video",
           "seconds": 80,
           "start": 0,
-          "source_title": "Battery energy storage installation, Vilnius; application context",
+          "source_title": "EIB-financed producer of smart battery systems",
           "fallbacks": [
             {
-              "id": "EU-I-235783",
-              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-235783",
-              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-235783",
+              "id": "EU-I-286028",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
               "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
-              "credit": "European Union Audiovisual Service; Installation of an electric car charger; charging context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
-              "filmed_at": "2023-01-13T00:00:00Z",
-              "date_basis": "Archive reference date, not verified shot-level filming date.",
+              "credit": "European Union Audiovisual Service; Port of Antwerp hybrid vessels, including lithium-titanium-oxide battery-powered tugboat; contextual footage only, not UT Austin laboratory or the new battery chemistry. Different source window from Dec 3 (start >=150s). Individual rights pending.",
+              "filmed_at": "2026-03-01T00:00:00Z",
+              "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
               "scope": "context",
               "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
               "kind": "real_video",
               "seconds": 80,
-              "start": 0,
-              "source_title": "Installation of an electric car charger; charging context"
+              "start": 150,
+              "source_title": "Port of Antwerp: Port House and hybrid vessels"
             }
+          ],
+          "replaces_unresolved_sources": [
+            "EU-I-251767",
+            "EU-I-235783"
           ]
         }
       ]
