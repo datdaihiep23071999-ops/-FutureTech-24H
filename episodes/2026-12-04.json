@@ -37,7 +37,7 @@
         "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
       ],
       "freshness_note": "Event or reporting date 2026-12-03; prior-day updates explicitly dated in narration.",
-      "narration": "Our first story is a warning about the security of the digital world. On December third, major technology companies and United States security officials called for faster adoption of encryption designed to withstand future advances in computing. Artificial intelligence could accelerate mathematical research and security analysis, adding urgency to preparations already underway for quantum computers. This does not mean that today's internet encryption has suddenly been broken. Organizations face a practical challenge: identifying systems that depend on older cryptography, replacing software and equipment, and testing compatibility without interrupting essential services. A transition of this scale can take years. The important takeaway is that migration planning matters now, even while the timing and capabilities of future threats remain uncertain.",
+      "narration": "On December third, major technology companies and United States security officials called for faster adoption of encryption designed to withstand future advances in computing. Artificial intelligence could accelerate mathematical research and security analysis, adding urgency to preparations already underway for quantum computers. This does not mean that today's internet encryption has suddenly been broken. Organizations face a practical challenge: identifying systems that depend on older cryptography, replacing software and equipment, and testing compatibility without interrupting essential services. A transition of this scale can take years. The important takeaway is that migration planning matters now, even while the timing and capabilities of future threats remain uncertain.",
       "impact": "Accelerates long-term security migration without implying a present cryptographic collapse.",
       "visuals": [
         {
@@ -87,7 +87,7 @@
         "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/"
       ],
       "freshness_note": "Event or reporting date 2026-12-02; prior-day updates explicitly dated in narration.",
-      "narration": "OpenAI has reversed its earlier plan to end model access for the coding platform formerly known as Cursor. In an update on December second, followed by reporting on December third, OpenAI said a new agreement with SpaceX would keep its models available in Grok Build and extend access to Astra for more developers and businesses. This is a reminder that the AI industry includes both competition and cooperation. Coding platforms can offer developers access to several models rather than relying on a single supplier. For customers, continuity can reduce disruption to established workflows. The financial terms and duration of the agreement have not been disclosed. Developers should evaluate actual availability, pricing and performance instead of assuming every model will be included under identical conditions.",
+      "narration": "OpenAI has reversed its earlier plan to end model access for the coding platform formerly known as Cursor. In an update on December second, followed by reporting on December third, OpenAI said a new agreement with SpaceX would keep its models available in Grok Build and extend access to Astra for more developers and businesses. Coding platforms can offer developers access to several models rather than relying on a single supplier. For customers, continuity can reduce disruption to established workflows. The financial terms and duration of the agreement have not been disclosed. Developers should evaluate actual availability, pricing and performance instead of assuming every model will be included under identical conditions.",
       "impact": "Model-provider agreements affect continuity and choice for software teams.",
       "visuals": [
         {
@@ -121,7 +121,7 @@
         "https://www.sanctity.ai/signal/intuit-nightfalcon-open-source-e131"
       ],
       "freshness_note": "Event or reporting date 2026-12-03; prior-day updates explicitly dated in narration.",
-      "narration": "Intuit and OpenAI introduced an open-source security review system called NightFalcon on December third. The project uses coordinated AI agents to examine complex software workflows, identify possible security weaknesses and challenge their own findings. Modern applications often depend on many connected services. A weakness can emerge from the way those services interact even when an individual component appears secure. NightFalcon is designed to help reviewers reason across those boundaries and produce evidence for human engineers. Making the system open source allows other teams to inspect its approach and adapt it to their own environments. However, AI-assisted security review is not a replacement for experienced security professionals, independent testing or secure software design. The announcement is an example of AI being used to improve defensive engineering.",
+      "narration": "Intuit and OpenAI introduced an open-source security review system called NightFalcon on December third. The project uses coordinated AI agents to examine complex software workflows, identify possible security weaknesses and challenge their own findings. Modern applications often depend on many connected services. A weakness can emerge from the way those services interact even when an individual component appears secure. NightFalcon is designed to help reviewers reason across those boundaries and produce evidence for human engineers. Making the system open source allows other teams to inspect its approach and adapt it to their own environments. However, AI-assisted security review is not a replacement for experienced security professionals, independent testing or secure software design.",
       "impact": "Open defensive review tools may help security teams identify cross-service weaknesses.",
       "visuals": [
         {
@@ -187,7 +187,7 @@
         "https://www.investing.com/news/stock-market-news/meta-starts-selling-299-muse-charm-ai-device-5064930"
       ],
       "freshness_note": "Event or reporting date 2026-12-03; prior-day updates explicitly dated in narration.",
-      "narration": "Meta is taking its personal AI assistant beyond the smartphone. On December third, the company began selling Muse Charm, a pocket-sized device linked to its Muse assistant, priced at two hundred ninety-nine dollars in the United States. The product is intended to provide access to the assistant while a user is away from a phone or computer. Its significance is not simply that it adds another gadget to the market. It tests whether people want dedicated hardware for personal artificial intelligence. Battery life, connectivity, privacy controls and the reliability of everyday interactions will determine how useful it becomes. Dedicated AI devices have to compete with phones that already offer many similar functions. Actual customer experience will be more revealing than the launch presentation alone.",
+      "narration": "Meta is taking its personal AI assistant beyond the smartphone. On December third, the company began selling Muse Charm, a pocket-sized device linked to its Muse assistant, priced at two hundred ninety-nine dollars in the United States. The product is intended to provide access to the assistant while a user is away from a phone or computer. It tests whether people want dedicated hardware for personal artificial intelligence. Battery life, connectivity, privacy controls and the reliability of everyday interactions will determine how useful it becomes. Dedicated AI devices have to compete with phones that already offer many similar functions. Actual customer experience will be more revealing than the launch presentation alone.",
       "impact": "Dedicated AI hardware tests demand for hands-free personal agents.",
       "visuals": [
         {
@@ -307,7 +307,7 @@
         "https://apnews.com/article/33476f10ab30449e6bba85449be33cf1"
       ],
       "freshness_note": "Event or reporting date 2026-12-03; prior-day updates explicitly dated in narration.",
-      "narration": "NASA's Europa Clipper passed Earth on December third, gaining a gravitational assist on its journey toward Jupiter. Instead of using propulsion alone, a spacecraft can use the motion and gravity of a planet to alter its path and conserve fuel. The encounter also gives engineers an opportunity to exercise scientific instruments using a familiar target. Europa Clipper is expected to reach Jupiter in twenty thirty. Its ultimate objective is to investigate whether the icy moon Europa has conditions that could support life, including its suspected subsurface ocean. It is not a mission that has already discovered extraterrestrial organisms. The flyby demonstrates the importance of precise navigation and careful instrument preparation during a mission lasting years. Its most important scientific results will come much later.",
+      "narration": "NASA's Europa Clipper passed Earth on December third, gaining a gravitational assist on its journey toward Jupiter. Instead of using propulsion alone, a spacecraft can use the motion and gravity of a planet to alter its path and conserve fuel. The encounter also gives engineers an opportunity to exercise scientific instruments using a familiar target. Europa Clipper is expected to reach Jupiter in twenty thirty. Its ultimate objective is to investigate whether the icy moon Europa has conditions that could support life, including its suspected subsurface ocean. It is not a mission that has already discovered extraterrestrial organisms. The flyby demonstrates the importance of precise navigation and careful instrument preparation during a mission lasting years.",
       "impact": "Gravity-assist navigation and instrument calibration enable long-duration planetary missions.",
       "visuals": [
         {
@@ -407,43 +407,27 @@
         "https://techxplore.com/news/2026-12-pulsed-method-lithium-metal-batteries.html"
       ],
       "freshness_note": "Event or reporting date 2026-12-03; prior-day updates explicitly dated in narration.",
-      "narration": "At the University of Texas at Austin, researchers reported a new charging approach for next-generation lithium metal batteries on December third. Their laboratory work investigates whether carefully controlled charging can reverse some damage that accumulates during repeated battery use. Battery degradation is often treated as a gradual loss of performance that cannot be recovered. A charging strategy capable of reducing particular degradation mechanisms could therefore change how future battery management systems operate. But the research is not a software update that can repair any existing phone or electric vehicle battery. Different battery chemistries behave differently, and the method needs further evaluation under realistic operating conditions. The eventual goal is longer-lasting energy storage, with safety and durability demonstrated through reproducible testing.",
+      "narration": "At the University of Texas at Austin, researchers reported a new charging approach for next-generation lithium metal batteries on December third. Their laboratory work investigates whether carefully controlled charging can reverse some damage that accumulates during repeated battery use. A charging strategy capable of reducing particular degradation mechanisms could therefore change how future battery management systems operate. But the research is not a software update that can repair any existing phone or electric vehicle battery. Different battery chemistries behave differently, and the method needs further evaluation under realistic operating conditions. The eventual goal is longer-lasting energy storage, with safety and durability demonstrated through reproducible testing.",
       "impact": "Smarter battery management could complement improvements in battery materials.",
       "visuals": [
         {
-          "id": "EU-I-167511",
-          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-167511",
-          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-167511",
+          "id": "EU-I-286028",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
           "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
-          "credit": "European Union Audiovisual Service; Forsee Power smart battery systems, France; contextual battery production footage, not UT Austin research. Rights review pending.",
-          "filmed_at": "2019-01-01T00:00:00Z",
-          "date_basis": "Archive publication year approximation; exact date and shotlist pending.",
+          "credit": "European Union Audiovisual Service; Port of Antwerp hybrid vessels, including lithium-titanium-oxide battery-powered tugboat; contextual footage only, not UT Austin laboratory or the new battery chemistry. Different source window from Dec 3 (start >=150s). Individual rights pending.",
+          "filmed_at": "2026-03-01T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
           "scope": "context",
           "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
           "kind": "real_video",
           "seconds": 80,
-          "start": 0,
-          "source_title": "EIB-financed producer of smart battery systems",
-          "fallbacks": [
-            {
-              "id": "EU-I-286028",
-              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
-              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
-              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
-              "credit": "European Union Audiovisual Service; Port of Antwerp hybrid vessels, including lithium-titanium-oxide battery-powered tugboat; contextual footage only, not UT Austin laboratory or the new battery chemistry. Different source window from Dec 3 (start >=150s). Individual rights pending.",
-              "filmed_at": "2026-03-01T00:00:00Z",
-              "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
-              "scope": "context",
-              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-              "kind": "real_video",
-              "seconds": 80,
-              "start": 150,
-              "source_title": "Port of Antwerp: Port House and hybrid vessels"
-            }
-          ],
+          "start": 150,
+          "source_title": "Port of Antwerp: Port House and hybrid vessels",
           "replaces_unresolved_sources": [
             "EU-I-251767",
-            "EU-I-235783"
+            "EU-I-235783",
+            "EU-I-167511"
           ]
         }
       ]
