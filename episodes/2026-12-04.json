@@ -1,0 +1,475 @@
+{
+  "edition": "2026-12-04",
+  "cutoff": "2026-12-04T03:40:00Z",
+  "status": "PRIVATE_PILOT_RIGHTS_REVIEW_PENDING",
+  "enable_music": true,
+  "intro": {
+    "narration": "Welcome to Tomorrow twenty four H for December fourth. Today, major technology companies urge a security upgrade, Meta brings personal AI to a pocket device, Vietnam hosts its semiconductor exhibition, and a NASA spacecraft swings past Earth. The video illustrations are archival footage, not recordings of the specific events reported.",
+    "visuals": [
+      {
+        "id": "EU-I-264288",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-264288",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-264288",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; AI factories archive; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+        "filmed_at": "2015-04-13T00:00:00Z",
+        "date_basis": "Archive reference date, not verified shot-level filming date.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "AI factories archive"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "ai",
+      "event_id": "2026-12-03-postquantum-warning",
+      "title": "Technology companies urge faster encryption upgrades",
+      "event_stage": "policy",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_precision": "Day only; midnight placeholder, not an asserted clock time.",
+      "source_urls": [
+        "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+        "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+      ],
+      "freshness_note": "Event or reporting date 2026-12-03; prior-day updates explicitly dated in narration.",
+      "narration": "Our first story is a warning about the security of the digital world. On December third, major technology companies and United States security officials called for faster adoption of encryption designed to withstand future advances in computing. Artificial intelligence could accelerate mathematical research and security analysis, adding urgency to preparations already underway for quantum computers. This does not mean that today's internet encryption has suddenly been broken. Organizations face a practical challenge: identifying systems that depend on older cryptography, replacing software and equipment, and testing compatibility without interrupting essential services. A transition of this scale can take years. The important takeaway is that migration planning matters now, even while the timing and capabilities of future threats remain uncertain.",
+      "impact": "Accelerates long-term security migration without implying a present cryptographic collapse.",
+      "visuals": [
+        {
+          "id": "EU-I-297390",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-297390",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-297390",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Cyberattacks and hybrid attacks in the EU; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-11-10T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Cyberattacks and hybrid attacks in the EU",
+          "fallbacks": [
+            {
+              "id": "EU-I-267545",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267545",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267545",
+              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+              "credit": "European Union Audiovisual Service; Mare Nostrum supercomputer, Spain; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+              "filmed_at": "2023-01-01T00:00:00Z",
+              "date_basis": "Archive reference date, not verified shot-level filming date.",
+              "scope": "context",
+              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+              "kind": "real_video",
+              "seconds": 80,
+              "start": 0,
+              "source_title": "Mare Nostrum supercomputer, Spain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-02-grok-build-deal",
+      "title": "OpenAI and SpaceX reach a new coding-tool agreement",
+      "event_stage": "announced",
+      "event_at": "2026-12-02T00:00:00Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_precision": "Day only; midnight placeholder, not an asserted clock time.",
+      "source_urls": [
+        "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+        "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/"
+      ],
+      "freshness_note": "Event or reporting date 2026-12-02; prior-day updates explicitly dated in narration.",
+      "narration": "OpenAI has reversed its earlier plan to end model access for the coding platform formerly known as Cursor. In an update on December second, followed by reporting on December third, OpenAI said a new agreement with SpaceX would keep its models available in Grok Build and extend access to Astra for more developers and businesses. This is a reminder that the AI industry includes both competition and cooperation. Coding platforms can offer developers access to several models rather than relying on a single supplier. For customers, continuity can reduce disruption to established workflows. The financial terms and duration of the agreement have not been disclosed. Developers should evaluate actual availability, pricing and performance instead of assuming every model will be included under identical conditions.",
+      "impact": "Model-provider agreements affect continuity and choice for software teams.",
+      "visuals": [
+        {
+          "id": "EU-I-267643",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267643",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267643",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startups, France and Belgium; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2024-12-11T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startups, France and Belgium"
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-03-nightfalcon",
+      "title": "Intuit and OpenAI open-source NightFalcon",
+      "event_stage": "released",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_precision": "Day only; midnight placeholder, not an asserted clock time.",
+      "source_urls": [
+        "https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/",
+        "https://openai.com/business/customer-stories/intuit/",
+        "https://www.sanctity.ai/signal/intuit-nightfalcon-open-source-e131"
+      ],
+      "freshness_note": "Event or reporting date 2026-12-03; prior-day updates explicitly dated in narration.",
+      "narration": "Intuit and OpenAI introduced an open-source security review system called NightFalcon on December third. The project uses coordinated AI agents to examine complex software workflows, identify possible security weaknesses and challenge their own findings. Modern applications often depend on many connected services. A weakness can emerge from the way those services interact even when an individual component appears secure. NightFalcon is designed to help reviewers reason across those boundaries and produce evidence for human engineers. Making the system open source allows other teams to inspect its approach and adapt it to their own environments. However, AI-assisted security review is not a replacement for experienced security professionals, independent testing or secure software design. The announcement is an example of AI being used to improve defensive engineering.",
+      "impact": "Open defensive review tools may help security teams identify cross-service weaknesses.",
+      "visuals": [
+        {
+          "id": "EU-I-268210",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-268210",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-268210",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startup software research, Spain; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-02-12T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startup software research, Spain"
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-02-molmoweb2",
+      "title": "Ai2 introduces MolmoWeb 2 visual browser agents",
+      "event_stage": "released",
+      "event_at": "2026-12-02T00:00:00Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_precision": "Day only; midnight placeholder, not an asserted clock time.",
+      "source_urls": [
+        "https://allenai.org/blog/molmoweb2",
+        "https://ai.info/daily/2026-12-03"
+      ],
+      "freshness_note": "Event or reporting date 2026-12-02; prior-day updates explicitly dated in narration.",
+      "narration": "The Allen Institute for AI has introduced MolmoWeb Two, an open family of visual browser agents. Announced on December second and covered in technology roundups the following day, the release includes multiple model sizes and supporting research materials. A visual web agent can interpret what appears on a screen and navigate an interface, rather than requiring a custom integration for every website. This could help with tasks involving forms, searches and repetitive online workflows. Ai2 reports improved results after reinforcement learning and more demanding training examples. Yet benchmark scores do not guarantee reliable completion of every real-world task. Websites change, permissions matter, and an agent must know when to stop and ask for help. Open research gives developers a way to examine and improve these systems.",
+      "impact": "Visual web agents could expand automation beyond websites with dedicated APIs.",
+      "visuals": [
+        {
+          "id": "EU-I-267908",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267908",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267908",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startups, Portugal; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-01-30T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startups, Portugal"
+        }
+      ]
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-03-meta-muse-charm",
+      "title": "Meta begins selling its Muse Charm AI device",
+      "event_stage": "released",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_precision": "Day only; midnight placeholder, not an asserted clock time.",
+      "source_urls": [
+        "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+        "https://www.investing.com/news/stock-market-news/meta-starts-selling-299-muse-charm-ai-device-5064930"
+      ],
+      "freshness_note": "Event or reporting date 2026-12-03; prior-day updates explicitly dated in narration.",
+      "narration": "Meta is taking its personal AI assistant beyond the smartphone. On December third, the company began selling Muse Charm, a pocket-sized device linked to its Muse assistant, priced at two hundred ninety-nine dollars in the United States. The product is intended to provide access to the assistant while a user is away from a phone or computer. Its significance is not simply that it adds another gadget to the market. It tests whether people want dedicated hardware for personal artificial intelligence. Battery life, connectivity, privacy controls and the reliability of everyday interactions will determine how useful it becomes. Dedicated AI devices have to compete with phones that already offer many similar functions. Actual customer experience will be more revealing than the launch presentation alone.",
+      "impact": "Dedicated AI hardware tests demand for hands-free personal agents.",
+      "visuals": [
+        {
+          "id": "EU-I-267817",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267817",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267817",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Artificial intelligence exhibition, Belgium; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-01-17T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Artificial intelligence exhibition, Belgium"
+        }
+      ],
+      "showcase_type": "launch"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-03-asus-healthcare-expo",
+      "title": "ASUS showcases coordinated healthcare AI in Taiwan",
+      "event_stage": "demo",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_precision": "Day only; midnight placeholder, not an asserted clock time.",
+      "source_urls": [
+        "https://press.asus.com/news/press-releases/asus-spotlights-physical-ai-agentic-ai-healthcare-expo-taiwan-2026/",
+        "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=75894a45-522b-4881-baa7-f2565234a4b7"
+      ],
+      "freshness_note": "Event or reporting date 2026-12-03; prior-day updates explicitly dated in narration.",
+      "narration": "At Healthcare Plus Expo Taiwan, which opened on December third, ASUS presented technologies for coordinating robots, medical information systems and artificial intelligence agents. Its Maestro platform is intended to connect devices from different manufacturers, while a separate clinical agent platform allows organizations to customize digital workflows. The challenge in a hospital is not merely whether a robot can move through a corridor. It must coordinate with staff and equipment, respect patient privacy, and operate reliably when the environment changes. Simulated demonstrations can help engineers investigate coordination problems before deployment. They do not establish clinical effectiveness or universal safety. The exhibition provides a useful look at how companies are trying to bring physical AI and software automation together in healthcare, while leaving medical decisions under appropriate human oversight.",
+      "impact": "Interoperability may help hospitals coordinate specialized devices and workflows.",
+      "visuals": [
+        {
+          "id": "EU-I-281924",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-281924",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-281924",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; German Research Centre for AI robot demonstrations, Bremen; general robotics context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-12-05T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "German Research Centre for AI robot demonstrations, Bremen; general robotics context",
+          "fallbacks": [
+            {
+              "id": "EU-I-211475",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-211475",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-211475",
+              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+              "credit": "European Union Audiovisual Service; Disinfection robot delivered to European hospital; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+              "filmed_at": "2021-09-01T00:00:00Z",
+              "date_basis": "Archive reference date, not verified shot-level filming date.",
+              "scope": "context",
+              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+              "kind": "real_video",
+              "seconds": 80,
+              "start": 0,
+              "source_title": "Disinfection robot delivered to European hospital"
+            }
+          ]
+        }
+      ],
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-03-semiexpo-vietnam",
+      "title": "Vietnam hosts semiconductor demonstrations at SEMIEXPO 2026",
+      "event_stage": "announced",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_precision": "Day only; midnight placeholder, not an asserted clock time.",
+      "source_urls": [
+        "https://vnchip-inc.com/media-detail.php?slug=vnchip-to-showcase-three-semiconductor-technologies-at-semiexpo-viet-nam-2026",
+        "https://tphcm.chinhphu.vn/thuc-day-phat-trien-he-sinh-thai-ban-dan-tai-khu-vuc-phia-nam-101261203142358923.htm",
+        "https://www.semi.org/en/event/SEMIEXPO-Viet-Nam-2026"
+      ],
+      "freshness_note": "Event or reporting date 2026-12-03; prior-day updates explicitly dated in narration.",
+      "narration": "In Ho Chi Minh City, SEMIEXPO Vietnam is bringing together semiconductor companies, researchers and government organizations on December third and fourth. VNCHIP announced plans to demonstrate technologies involving chip design, edge artificial intelligence and chiplet integration. Edge AI refers to processing information close to the device that collects it, potentially reducing delays and dependence on remote computing. Chiplets allow designers to combine specialized components within a larger system. These approaches can give companies more flexibility when developing hardware for particular applications. The exhibition also highlights Vietnam's efforts to participate in a wider semiconductor supply chain. This report describes the event and its published demonstration plans, not an independently observed live test. Turning promising designs into dependable products requires manufacturing partners, engineering talent and extensive validation.",
+      "impact": "Regional semiconductor design capability can broaden global supply-chain participation.",
+      "visuals": [
+        {
+          "id": "EU-I-290390",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-290390",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-290390",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Chips Act 2.0, European semiconductor manufacturing stockshots; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-07-01T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Chips Act 2.0, European semiconductor manufacturing stockshots"
+        }
+      ],
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-03-europa-flyby",
+      "title": "NASA's Europa Clipper flies past Earth toward Jupiter",
+      "event_stage": "deployed",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_precision": "Day only; midnight placeholder, not an asserted clock time.",
+      "source_urls": [
+        "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+        "https://apnews.com/article/33476f10ab30449e6bba85449be33cf1"
+      ],
+      "freshness_note": "Event or reporting date 2026-12-03; prior-day updates explicitly dated in narration.",
+      "narration": "NASA's Europa Clipper passed Earth on December third, gaining a gravitational assist on its journey toward Jupiter. Instead of using propulsion alone, a spacecraft can use the motion and gravity of a planet to alter its path and conserve fuel. The encounter also gives engineers an opportunity to exercise scientific instruments using a familiar target. Europa Clipper is expected to reach Jupiter in twenty thirty. Its ultimate objective is to investigate whether the icy moon Europa has conditions that could support life, including its suspected subsurface ocean. It is not a mission that has already discovered extraterrestrial organisms. The flyby demonstrates the importance of precise navigation and careful instrument preparation during a mission lasting years. Its most important scientific results will come much later.",
+      "impact": "Gravity-assist navigation and instrument calibration enable long-duration planetary missions.",
+      "visuals": [
+        {
+          "id": "EU-I-294598",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-294598",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-294598",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; EU Access to Space conference; space engineering context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-09-23T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "EU Access to Space conference; space engineering context",
+          "fallbacks": [
+            {
+              "id": "EU-I-282749",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-282749",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-282749",
+              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+              "credit": "European Union Audiovisual Service; Galileo satellite launch event; unrelated mission context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+              "filmed_at": "2025-12-17T00:00:00Z",
+              "date_basis": "Archive reference date, not verified shot-level filming date.",
+              "scope": "context",
+              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+              "kind": "real_video",
+              "seconds": 80,
+              "start": 0,
+              "source_title": "Galileo satellite launch event; unrelated mission context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-03-mistral-crashtral",
+      "title": "Mistral previews AI for vehicle crash simulation",
+      "event_stage": "announced",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_precision": "Day only; midnight placeholder, not an asserted clock time.",
+      "source_urls": [
+        "https://mistral.ai/news/mistral-crash-dynamics/",
+        "https://live.euronext.com/en/financial-news/mistral-unveils-new-ai-model-car-crash-simulation"
+      ],
+      "freshness_note": "Event or reporting date 2026-12-03; prior-day updates explicitly dated in narration.",
+      "narration": "Mistral AI has announced Crashtral, a physics-focused model designed to predict how vehicle structures deform during frontal collisions. Conventional engineering simulations can require substantial computing time. A model that produces useful approximations more quickly could help designers explore more vehicle configurations before selecting candidates for detailed testing. Reuters reports that Stellantis is evaluating the system against its own data. That validation matters because a prediction must remain reliable across different materials, vehicle structures and collision conditions. The technology is an early preview, and its open weights are planned for January rather than already available. Faster simulation may eventually shorten development cycles, but it cannot automatically replace physical crash testing or the formal safety evaluation required for vehicles.",
+      "impact": "AI-based engineering simulation may accelerate design iteration without replacing safety testing.",
+      "visuals": [
+        {
+          "id": "EU-I-268131",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-268131",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-268131",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European automotive manufacturing, vehicle stockshots; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-10-12T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European automotive manufacturing, vehicle stockshots",
+          "fallbacks": [
+            {
+              "id": "EU-I-261217",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-261217",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-261217",
+              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+              "credit": "European Union Audiovisual Service; European automotive industry; comparative context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+              "filmed_at": "2024-10-03T00:00:00Z",
+              "date_basis": "Archive reference date, not verified shot-level filming date.",
+              "scope": "context",
+              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+              "kind": "real_video",
+              "seconds": 80,
+              "start": 0,
+              "source_title": "European automotive industry; comparative context"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-03-ut-battery-charging",
+      "title": "Researchers develop a charging approach to reduce battery degradation",
+      "event_stage": "research",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_precision": "Day only; midnight placeholder, not an asserted clock time.",
+      "source_urls": [
+        "https://news.utexas.edu/2026/12/03/new-charging-method-helps-batteries-heal-themselves-last-longer/",
+        "https://techxplore.com/news/2026-12-pulsed-method-lithium-metal-batteries.html"
+      ],
+      "freshness_note": "Event or reporting date 2026-12-03; prior-day updates explicitly dated in narration.",
+      "narration": "At the University of Texas at Austin, researchers reported a new charging approach for next-generation lithium metal batteries on December third. Their laboratory work investigates whether carefully controlled charging can reverse some damage that accumulates during repeated battery use. Battery degradation is often treated as a gradual loss of performance that cannot be recovered. A charging strategy capable of reducing particular degradation mechanisms could therefore change how future battery management systems operate. But the research is not a software update that can repair any existing phone or electric vehicle battery. Different battery chemistries behave differently, and the method needs further evaluation under realistic operating conditions. The eventual goal is longer-lasting energy storage, with safety and durability demonstrated through reproducible testing.",
+      "impact": "Smarter battery management could complement improvements in battery materials.",
+      "visuals": [
+        {
+          "id": "EU-I-251767",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-251767",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-251767",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Battery energy storage installation, Vilnius; application context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2024-01-14T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Battery energy storage installation, Vilnius; application context",
+          "fallbacks": [
+            {
+              "id": "EU-I-235783",
+              "url": "https://audiovisual.ec.europa.eu/en/media/video/I-235783",
+              "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-235783",
+              "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+              "credit": "European Union Audiovisual Service; Installation of an electric car charger; charging context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+              "filmed_at": "2023-01-13T00:00:00Z",
+              "date_basis": "Archive reference date, not verified shot-level filming date.",
+              "scope": "context",
+              "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+              "kind": "real_video",
+              "seconds": 80,
+              "start": 0,
+              "source_title": "Installation of an electric car charger; charging context"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": "That is your December fourth technology briefing. Thank you for watching Tomorrow twenty four H. We will keep following the evidence as these technologies move from research and demonstrations toward everyday use.",
+    "visuals": [
+      {
+        "id": "EU-I-264115",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-264115",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-264115",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; LUMI supercomputer, Finland; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+        "filmed_at": "2024-06-10T00:00:00Z",
+        "date_basis": "Archive reference date, not verified shot-level filming date.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "LUMI supercomputer, Finland"
+      }
+    ]
+  },
+  "thumbnail_headlines": [
+    "AI Encryption Warning",
+    "Meta Muse Charm",
+    "NASA Europa Flyby"
+  ],
+  "youtube_title": "AI Security Warning, Meta Muse Charm and NASA Europa Flyby - Tomorrow24H December 4",
+  "youtube_description": "December 4, 2026 technology briefing: AI security, coding models, Meta's new device, Taiwan healthcare technology, Vietnam semiconductor exhibition, Europa Clipper, vehicle simulation and battery research. Original analysis. Archival footage illustrates topics and is not the actual footage of the reported events. Exhibition plans and research results are not claims of commercial deployment. Individual source rights and relevance require review before publication."
+}
