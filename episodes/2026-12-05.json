@@ -1,0 +1,410 @@
+{
+  "edition": "2026-12-05",
+  "cutoff": "2026-12-05T04:42:00Z",
+  "status": "PRIVATE_PILOT_RIGHTS_REVIEW_PENDING",
+  "enable_music": true,
+  "intro": {
+    "narration": "Welcome to Tomorrow twenty four H for December fifth. Today we explore a new open AI model, the debate over measuring AI progress, medical software, industrial robotics and a successful radar satellite launch. We also look at battery research and a new optical material. The video illustrations are archival footage, not recordings of the specific events reported.",
+    "visuals": [
+      {
+        "id": "EU-I-298772",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-298772",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-298772",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; Technical briefing on Europe's industrial AI opportunity; edited muted excerpt. Individual reuse and third-party rights pending.",
+        "filmed_at": "2026-11-30T00:00:00Z",
+        "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "Technical briefing on Europe's industrial AI opportunity",
+        "replaces_unresolved_source": "EU-I-202009",
+        "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection and individual rights require review."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "ai",
+      "event_id": "2026-12-03-qwen4-open",
+      "title": "Alibaba opens Qwen4-35B-A3B",
+      "event_stage": "released",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-04T00:00:00Z",
+      "date_precision": "Date-only timestamps are day placeholders, except explicitly timed events.",
+      "source_urls": [
+        "https://huggingface.co/blog/qwen4",
+        "https://rits.shanghai.nyu.edu/ai/qwen4-35b-a3b-open-weights-day-one-support/",
+        "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; no claim of live footage.",
+      "narration": "Alibaba's Qwen team published an open model from the Qwen Four family on December third, with additional coverage on December fourth. Qwen Four thirty five B A three B uses a mixture of experts architecture, meaning that only a subset of its parameters is activated for a particular token. This can reduce the computation required for generating each response compared with activating the entire network. The model supports multiple input types and was released under an Apache Two license. Several inference frameworks offered early support. For developers, open weights make it possible to evaluate the model on their own infrastructure. The practical costs still depend on memory, context length, quantization and workload. Independent tests will determine how useful it is in real applications.",
+      "impact": "Open weights and sparse computation broaden deployment options.",
+      "visuals": [
+        {
+          "id": "EU-I-290784",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-290784",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-290784",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European Commissioner visit to Portugal; data centre and cable infrastructure context; edited muted excerpt. Individual reuse and third-party rights pending.",
+          "filmed_at": "2026-06-01T00:00:00Z",
+          "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European Commissioner visit to Portugal; data centre and cable infrastructure context",
+          "replaces_unresolved_source": "EU-I-206104",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection and individual rights require review."
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-04-anthropic-loss",
+      "title": "Anthropic publishes its pretraining loss trend",
+      "event_stage": "research",
+      "event_at": "2026-12-04T00:00:00Z",
+      "published_at": "2026-12-04T00:00:00Z",
+      "date_precision": "Date-only timestamps are day placeholders, except explicitly timed events.",
+      "source_urls": [
+        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "https://texxr.com/1300729/anthropic-shares-pretraining-loss-curve"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; no claim of live footage.",
+      "narration": "Anthropic published its pretraining loss curve on December fourth, responding to discussions about how the largest AI developers might measure progress. Training loss indicates how well a model predicts its training targets, but a lower value does not automatically establish that the system can safely perform a particular task. Anthropic argues that evaluating capabilities requires additional measures, particularly when later training changes what a model can do. This is relevant to the question of whether developers should coordinate limits on increasingly capable systems. Shared measurements could make comparisons more transparent, but they need to reflect meaningful performance and risks. The publication is a contribution to that debate, not an agreement between companies or proof that a particular safety threshold has been reached.",
+      "impact": "Shared capability measurements may improve the quality of frontier AI oversight.",
+      "visuals": [
+        {
+          "id": "EU-I-292503",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-292503",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-292503",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European Commission cybersecurity and AI action plan press conference; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2026-08-01T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European Commission cybersecurity and AI action plan press conference",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection and individual rights require review."
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-03-medgemma2-technical",
+      "title": "Google details MedGemma 2 for healthcare developers",
+      "event_stage": "released",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-04T00:00:00Z",
+      "date_precision": "Date-only timestamps are day placeholders, except explicitly timed events.",
+      "source_urls": [
+        "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/",
+        "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; no claim of live footage.",
+      "narration": "Google published a technical overview of MedGemma Two on December third, following its earlier announcement. The model is intended for developers building healthcare applications. Its capabilities include processing medical information from several formats and interacting with specialized software tools. Google describes a larger model designed for server deployments and a smaller version for constrained devices. This offers researchers and developers different ways to investigate applications that may need to operate within private infrastructure. Medical information is particularly sensitive, and benchmark improvements are not proof of clinical safety. Any application built with the model must undergo appropriate validation, including checks for incorrect outputs, bias and data protection. MedGemma is a foundation for development, not a replacement for qualified medical professionals.",
+      "impact": "Specialized models could help developers build and evaluate clinical software.",
+      "visuals": [
+        {
+          "id": "EU-I-294331",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-294331",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-294331",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; EU Safe Hearts Plan cardiovascular disease strategy stockshots; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2026-09-14T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "EU Safe Hearts Plan cardiovascular disease strategy stockshots",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection and individual rights require review."
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-02-serve-shared-space",
+      "title": "Serve Robotics introduces shared-space navigation AI",
+      "event_stage": "announced",
+      "event_at": "2026-12-02T12:30:00Z",
+      "published_at": "2026-12-04T21:30:38Z",
+      "date_precision": "Date-only timestamps are day placeholders, except explicitly timed events.",
+      "source_urls": [
+        "https://www.globenewswire.com/news-release/2026/12/02/3413819/0/en/Serve-Robotics-Launches-Shared-Space-Foundation-Model-Bringing-End-to-End-Autonomy-to-Sidewalks.html",
+        "https://www.reuters.com/technology/serve-robotics-launches-ai-model-faster-robots-fewer-human-interventions-2026-12-02/",
+        "https://www.foxnews.com/tech/delivery-robots-learning-sidewalk-manners"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; no claim of live footage.",
+      "narration": "Serve Robotics introduced its Shared Space Foundation Model on December second, with fresh coverage on December fourth. The company uses experiences collected by its delivery robot fleet to train navigation systems for environments shared with people. Sidewalks are difficult because pedestrians change direction, objects appear unexpectedly, and narrow passages require careful decisions. A model that learns from many real journeys could reduce the need for human intervention. The company describes the new system as an important step toward greater autonomy. However, successful navigation must be measured across different weather conditions, street layouts and accessibility needs. Delivery robots also need to operate within local rules and avoid obstructing other sidewalk users. The announcement highlights the importance of evaluating physical AI in real environments.",
+      "impact": "Navigation models may improve delivery reliability if independently validated in public spaces.",
+      "visuals": [
+        {
+          "id": "EU-I-259317",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-259317",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-259317",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Robotics and Artificial Intelligence, Brussels; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2024-09-12T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Robotics and Artificial Intelligence, Brussels",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection and individual rights require review."
+        }
+      ]
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-03-all3-mantis",
+      "title": "All3 previews Mantis construction deployment",
+      "event_stage": "announced",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_precision": "Date-only timestamps are day placeholders, except explicitly timed events.",
+      "source_urls": [
+        "https://ts.core.all3.com/news/new-healthcare-centre-in-simmozheim",
+        "https://www.constructionbriefing.com/news/four-legged-construction-robots-set-for-live-site-debut/8138235.article",
+        "https://roboticsandautomationnews.com/2026/12/03/all3-unveils-mantis-construction-robot-ahead-of-commercial-launch-in-germany/107976/"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; no claim of live footage.",
+      "narration": "All3 announced a German construction contract on December third and presented its Mantis robot as part of its approach to building projects. The four legged machine is designed for on-site assembly, while the wider company combines digital design with automated fabrication of structural components. Construction is difficult to automate because sites change constantly, unlike tightly controlled factory floors. A mobile robot must position itself accurately, handle materials and coordinate safely with other workers. The planned project offers a chance to evaluate how the technology performs beyond a demonstration. It is not evidence that the robot has already completed a building. The real measures of progress will include reliability, installation precision, safety and whether the system reduces overall construction costs.",
+      "impact": "Construction robots could connect factory automation with real building sites.",
+      "visuals": [
+        {
+          "id": "EU-I-285779",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-285779",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-285779",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; University of Technology in Gdansk; engineering training project; edited muted excerpt. Individual reuse and third-party rights pending. General engineering context; not the Osaka exhibition or a claim of a robot demonstration.",
+          "filmed_at": "2026-02-03T00:00:00Z",
+          "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "University of Technology in Gdansk; engineering training project",
+          "replaces_unresolved_source": "EU-I-234237",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection and individual rights require review."
+        }
+      ],
+      "showcase_type": "prototype_demo"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-03-luxonis-oak4lite",
+      "title": "Luxonis launches OAK 4 Lite depth camera",
+      "event_stage": "announced",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-03T00:00:00Z",
+      "date_precision": "Date-only timestamps are day placeholders, except explicitly timed events.",
+      "source_urls": [
+        "https://discuss.luxonis.com/blog/7104-introducing-oak-4-lite-and-oak-4-lite-tof",
+        "https://discourse.openrobotics.org/t/oak-4-lite-on-device-neural-stereo-and-optional-tof-fusion-and-a-question-about-depthai-ros/60540"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; no claim of live footage.",
+      "narration": "Luxonis announced the OAK Four Lite camera family on December third. These compact devices combine imaging with onboard computing to estimate depth and support machine vision. Stereo vision uses differences between images captured from different viewpoints to estimate the distance to objects. Some versions also offer time of flight sensing, which measures the travel of light to help determine distance. Processing data directly on the camera can reduce the amount of information transferred to another computer. This may be valuable for mobile robots and industrial inspection systems. Shipping is scheduled in stages, with some models expected later this month and others next year. Actual performance will depend on lighting, calibration, software support and the environment where a camera is installed.",
+      "impact": "Integrated depth sensing can simplify perception hardware for robotic systems.",
+      "visuals": [
+        {
+          "id": "EU-I-244232",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-244232",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-244232",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Connected smart devices, watches and consumer electronics; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2023-07-18T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Connected smart devices, watches and consumer electronics",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection and individual rights require review."
+        }
+      ],
+      "showcase_type": "launch"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-04-enjoy-ai",
+      "title": "ENJOY AI global finals and technology exhibition",
+      "event_stage": "announced",
+      "event_at": "2026-12-04T00:00:00Z",
+      "published_at": "2026-12-04T00:00:00Z",
+      "date_precision": "Date-only timestamps are day placeholders, except explicitly timed events.",
+      "source_urls": [
+        "https://www.ezhejiang.gov.cn/jinhua/2026-12/04/c_1233334.htm",
+        "https://enjoyai.cc/"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; no claim of live footage.",
+      "narration": "In China's Zhejiang province, the ENJOY AI Global Finals and Hengdian Film and Television AI Technology Festival are scheduled from December fourth through sixth. The published program combines competitions, exhibitions and activities involving artificial intelligence, robotics and audiovisual production. Participants are expected to compete in more than twenty categories, including robotics and programming. Events like this give students opportunities to turn abstract software concepts into practical experiments. Building a robot requires connecting sensors, interpreting data and testing decisions under constraints. Creative technology projects also raise questions about how AI tools fit into existing production workflows. This report describes the published program rather than verified results from the competition floor. The broader significance is how educational events can help develop engineering skills.",
+      "impact": "Robotics competitions and exhibitions can foster practical engineering education.",
+      "visuals": [
+        {
+          "id": "EU-I-262759",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-262759",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-262759",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European industrial AI blueprint handover; AI deployment context; edited muted excerpt. Individual reuse and third-party rights pending.",
+          "filmed_at": "2026-11-30T00:00:00Z",
+          "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European industrial AI blueprint handover; AI deployment context",
+          "replaces_unresolved_source": "EU-I-198303",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection and individual rights require review."
+        }
+      ],
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-04-mda-chorus-launch",
+      "title": "SpaceX launches MDA CHORUS radar satellites",
+      "event_stage": "deployed",
+      "event_at": "2026-12-04T12:55:00Z",
+      "published_at": "2026-12-04T15:29:00Z",
+      "date_precision": "Date-only timestamps are day placeholders, except explicitly timed events.",
+      "source_urls": [
+        "https://mda-en.investorroom.com/2026-12-04-MDA-SPACE-SUCCESSFULLY-LAUNCHES-SATELLITES-FOR-MDA-CHORUS-TM-CONSTELLATION",
+        "https://www.cbsnews.com/news/spacex-launch-satellites-canadian-earth-observation-stations/?intcid=CNR-02-0623",
+        "https://mda.space/chorus/"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; no claim of live footage.",
+      "narration": "SpaceX launched satellites for Canada's MDA CHORUS Earth observation constellation on December fourth. The mission expands access to synthetic aperture radar, a technology that uses reflected radio signals to produce images of the ground. Unlike conventional optical cameras, radar can collect useful observations at night and through many cloud conditions. Combining different radar frequencies and observation modes could support monitoring of forests, infrastructure, maritime activity and natural disasters. The spacecraft will need to undergo commissioning and instrument checks before the full service is available. Reaching orbit is an important milestone, but it does not establish that every planned imaging capability is already operational. The development illustrates why Earth observation increasingly depends on combining multiple types of sensors.",
+      "impact": "All-weather radar observation can improve environmental and infrastructure monitoring.",
+      "visuals": [
+        {
+          "id": "EU-I-280453",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-280453",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-280453",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European Space Operations Centre preparing Copernicus satellite launch; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2025-11-04T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European Space Operations Centre preparing Copernicus satellite launch",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection and individual rights require review."
+        }
+      ]
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-03-hzb-dendrite-chip",
+      "title": "Researchers develop chip-scale battery diagnostics",
+      "event_stage": "research",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-04T00:00:00Z",
+      "date_precision": "Date-only timestamps are day placeholders, except explicitly timed events.",
+      "source_urls": [
+        "https://www.helmholtz-berlin.de/pubbin/news_seite?nid=36146&seitenid=1&sprache=en",
+        "https://www.electrive.com/2026/12/04/hzb-makes-dendrite-formation-in-lithium-batteries-measurable/"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; no claim of live footage.",
+      "narration": "Researchers at Helmholtz Center Berlin described a new way to observe lithium deposits during battery operation on December third, with further reporting on December fourth. They use a miniaturized sensor based on electron paramagnetic resonance to investigate the early stages of dendrite formation. These irregular deposits can impair battery performance and create safety concerns. Measuring what happens at a specific interface is difficult because signals from other parts of a cell can obscure the relevant changes. A localized sensor could help researchers distinguish the processes taking place as lithium is deposited. The study is a diagnostic advance, not the launch of a longer lasting commercial battery. Better measurements may eventually guide changes in materials, charging protocols and cell design.",
+      "impact": "Localized measurement can help researchers investigate battery degradation mechanisms.",
+      "visuals": [
+        {
+          "id": "EU-I-274810",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-274810",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-274810",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Scientists working in European research laboratories, including cancer and immunity; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2025-05-01T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Scientists working in European research laboratories, including cancer and immunity",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection and individual rights require review."
+        }
+      ]
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-04-hkust-optical-upconversion",
+      "title": "HKUST reports progress in infrared light conversion",
+      "event_stage": "research",
+      "event_at": "2026-11-18T00:00:00Z",
+      "published_at": "2026-12-04T00:00:00Z",
+      "date_precision": "Date-only timestamps are day placeholders, except explicitly timed events.",
+      "source_urls": [
+        "https://hkust.edu.hk/news/hkust-researchers-harness-material-vibrations-boost-near-infrared-light-conversion",
+        "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
+        "https://chem.hkust.edu.hk/index.php/news/prof-haipeng-lus-team-harnesses-material-vibrations-efficient-near-infrared-visible-light"
+      ],
+      "freshness_note": "December 4 university news release and coverage of paper published November 18; not a newly completed experiment.",
+      "narration": "The Hong Kong University of Science and Technology highlighted new optical materials research on December fourth, based on a paper published in November. The team developed a lead free system that uses vibrations within nanocrystals to help convert near infrared light into visible light. This process, known as photon upconversion, is challenging because the outgoing light carries more energy per photon than the incoming light. Carefully designed material interactions can make the conversion more efficient. Potential applications include optical sensors and other devices that benefit from detecting wavelengths beyond normal human vision. Laboratory results still need to be evaluated for stability, manufacturing cost and performance in practical systems. This is an update on materials research rather than a new consumer product.",
+      "impact": "More effective upconversion may enable novel optical sensing designs.",
+      "visuals": [
+        {
+          "id": "EU-I-283595",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-283595",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-283595",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Quantum computer, Germany; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2026-01-15T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Quantum computer, Germany",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection and individual rights require review."
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": "That concludes today's Tomorrow twenty four H briefing. From open models and robotics to radar satellites and advanced materials, we will continue to follow the evidence behind tomorrow's technology. Thank you for watching.",
+    "visuals": [
+      {
+        "id": "EU-I-288953",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-288953",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-288953",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; Sweden Solmagasinet energy storage and sustainable technology project; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+        "filmed_at": "2026-05-01T00:00:00Z",
+        "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "Sweden Solmagasinet energy storage and sustainable technology project",
+        "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection and individual rights require review."
+      }
+    ]
+  },
+  "thumbnail_headlines": [
+    "Qwen4 Open AI",
+    "Mantis Construction Robot",
+    "SpaceX Radar Satellites"
+  ],
+  "youtube_title": "Qwen4, Mantis Construction Robot and SpaceX Radar Satellites - Tomorrow24H December 5",
+  "youtube_description": "December 5, 2026 technology briefing. Ten stories covering open AI, frontier AI measurement, healthcare models, delivery robotics, construction robots, depth cameras, the ENJOY AI program, radar satellites, battery diagnostics and optical materials. Original commentary. Archive footage illustrates related topics; it does not show the reported events. Research, announcements and planned exhibitions are distinguished from confirmed deployments. Individual footage rights and relevance require review before publication."
+}
