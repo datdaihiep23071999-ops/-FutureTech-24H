@@ -1,0 +1,414 @@
+{
+  "edition": "2026-12-06",
+  "cutoff": "2026-12-06T05:36:00Z",
+  "status": "PRIVATE_PILOT_RIGHTS_REVIEW_PENDING",
+  "enable_music": true,
+  "intro": {
+    "narration": "Welcome to Tomorrow twenty four H for December sixth. Today we explore Amazon's new robotics model, advances in open and specialized artificial intelligence, technology exhibitions in Asia, quantum computing, rocket testing, and a scientific prize in Vietnam. The video illustrations are archival footage, not recordings of the specific events reported.",
+    "visuals": [
+      {
+        "id": "EU-I-264288",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-264288",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-264288",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; AI factories archive; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+        "filmed_at": "2015-04-13T00:00:00Z",
+        "date_basis": "Archive reference date, not verified shot-level filming date.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "AI factories archive",
+        "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection, visual relevance, actual date and individual commercial reuse rights require review."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "ai",
+      "event_id": "2026-12-04-amazon-far1",
+      "title": "Amazon introduces FAR-1 for robotics",
+      "event_stage": "announced",
+      "event_at": "2026-12-04T00:00:00Z",
+      "published_at": "2026-12-05T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified time of day.",
+      "source_urls": [
+        "https://theaiinsider.tech/2026/12/05/amazon-introduces-far-1-robotics-ai-model-already-running-on-500-robots/",
+        "https://mekawire.com/news/amazon-far-1-62b-robotics-base-model-500-production-robots-sa-co-gold-58-1-beats-sam-3-20261204",
+        "https://roboticsweekly.news/stories/amazon-far-1-62b-omni-model-base-model"
+      ],
+      "freshness_note": "Event date and reporting date distinguished in narration. Published program or company claim is identified as such.",
+      "narration": "Amazon's Frontier AI and Robotics group introduced FAR One on December fourth, with further coverage on December fifth. The company describes it as a foundation model for physical intelligence, combining visual perception and reasoning with capabilities relevant to robotic actions. Amazon says the model is already supporting around five hundred production robots. That deployment figure comes from the company, rather than an independent audit. A common model could reduce the need to train separate systems for every task, but actual robot performance depends on cameras, hardware, control software and operating conditions. The important question is whether shared intelligence can improve reliability while maintaining predictable behavior around workers and equipment. The announcement marks a step in that direction, not proof of universal robot autonomy.",
+      "impact": "A common robotics model could simplify development across different physical tasks.",
+      "visuals": [
+        {
+          "id": "EU-I-281924",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-281924",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-281924",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; German Research Centre for AI robot demonstrations, Bremen; general robotics context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-12-05T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "German Research Centre for AI robot demonstrations, Bremen; general robotics context",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection, visual relevance, actual date and individual commercial reuse rights require review."
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-04-minimax-m4",
+      "title": "MiniMax details its M4 multimodal model",
+      "event_stage": "announced",
+      "event_at": "2026-12-04T00:00:00Z",
+      "published_at": "2026-12-05T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified time of day.",
+      "source_urls": [
+        "https://ir.minimax.io/news-events/new-releases",
+        "https://venturebeat.com/ai/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+        "https://deyronlabs.com/en/news/minimax-m4-2-74-trillion-parameters-weights-promised/"
+      ],
+      "freshness_note": "Event date and reporting date distinguished in narration. Published program or company claim is identified as such.",
+      "narration": "MiniMax has published details of its M Four model, with an official announcement dated December fourth and additional reporting on December fifth. The company describes a mixture of experts network containing two point seven four trillion total parameters, with sixty six billion active for each token. Activating only part of the network can reduce computation during inference, although storing and serving such a large model remains demanding. MiniMax also describes a context window of one million tokens and support for different input types. The technical report is available, but the promised model weights should not be treated as already released. Independent evaluations will be important for assessing accuracy, practical latency and deployment costs beyond the company's own demonstrations.",
+      "impact": "Sparse large models may expand deployment choices, but hardware and validation remain limiting factors.",
+      "visuals": [
+        {
+          "id": "EU-I-267643",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267643",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267643",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startups, France and Belgium; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2024-12-11T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startups, France and Belgium",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection, visual relevance, actual date and individual commercial reuse rights require review."
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-03-ai2-molmo3",
+      "title": "Ai2 releases Molmo 3 spatial vision models",
+      "event_stage": "released",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-04T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified time of day.",
+      "source_urls": [
+        "https://allenai.org/blog/molmo3",
+        "https://congngheaz.com/ai2-phat-hanh-molmo-3/",
+        "https://ai-tldr.dev/models/molmo-3/"
+      ],
+      "freshness_note": "Event date and reporting date distinguished in narration. Published program or company claim is identified as such.",
+      "narration": "The Allen Institute for AI released Molmo Three on December third, with additional reporting the following day. Its open vision and language models are designed to combine ordinary image understanding with spatial reasoning and three dimensional grounding. For a robot or an interactive application, recognizing an object is only part of the problem. The system also needs information about where the object is and how it relates to its surroundings. Ai Two has published model weights, data and code, allowing researchers to examine its approach. Spatial benchmark results are useful for comparison, but they cannot guarantee accurate decisions in every physical environment. This release gives developers more tools for studying how artificial intelligence interprets the three dimensional world.",
+      "impact": "Open spatial models support research into perception and embodied intelligence.",
+      "visuals": [
+        {
+          "id": "EU-I-267908",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267908",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267908",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startups, Portugal; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-01-30T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startups, Portugal",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection, visual relevance, actual date and individual commercial reuse rights require review."
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-03-ms-mai-transcribe25",
+      "title": "Microsoft introduces MAI Transcribe 2.5",
+      "event_stage": "released",
+      "event_at": "2026-12-03T00:00:00Z",
+      "published_at": "2026-12-04T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified time of day.",
+      "source_urls": [
+        "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "https://www.neowin.net/news/microsofts-new-mai-transcribe-25-model-can-transcribe-an-hour-of-audio-in-under-6-seconds/",
+        "https://ai.watch.impress.co.jp/docs/news/2162020.html"
+      ],
+      "freshness_note": "Event date and reporting date distinguished in narration. Published program or company claim is identified as such.",
+      "narration": "Microsoft announced MAI Transcribe Two Point Five on December third, followed by coverage on December fourth. Its speech recognition model supports sixty five languages and is priced at ten cents per hour of audio. Microsoft claims that an hour of recorded speech can be transcribed in less than six seconds under its test conditions. Fast transcription could help organizations process meetings, archives and accessibility captions. However, recognition accuracy depends on language, accents, background noise and specialized vocabulary. Identifying which person is speaking is another challenge. Developers should compare complete workflow costs and evaluate representative recordings before choosing a system. The release illustrates how falling processing costs may make speech recognition more widely accessible.",
+      "impact": "Lower-cost multilingual transcription could improve accessibility and automate recorded-audio workflows.",
+      "visuals": [
+        {
+          "id": "EU-I-267545",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267545",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267545",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Mare Nostrum supercomputer, Spain; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2023-01-01T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Mare Nostrum supercomputer, Spain",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection, visual relevance, actual date and individual commercial reuse rights require review."
+        }
+      ]
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-05-macao-aie",
+      "title": "Macao AIE showcases robotics and smart electronics",
+      "event_stage": "demo",
+      "event_at": "2026-12-05T00:00:00Z",
+      "published_at": "2026-12-05T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified time of day.",
+      "source_urls": [
+        "https://www.aie-expo.com/en",
+        "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
+        "https://www.gcs.gov.mo/news/detail/en/N26LAjLeEx?category=Economy_and_Finance"
+      ],
+      "freshness_note": "Event date and reporting date distinguished in narration. Published program or company claim is identified as such.",
+      "narration": "The Global Intelligent Manufacturing and Electronics Expo concluded its scheduled three day program on December fifth, spanning Macao and the neighboring mainland exhibition area. The organizers reported new product presentations by robotics and consumer electronics companies, alongside interactive demonstrations. The published program included humanoid robot football and commercial service applications. Such exhibitions bring manufacturers, component suppliers and software developers together. They also illustrate the difference between a carefully prepared demonstration and a machine that performs dependably for customers. Buyers need information about maintenance, integration, safety and operating costs. The expo provides a snapshot of the direction of the robotics and smart electronics industries, rather than independent proof that every displayed product is commercially ready.",
+      "impact": "The event connects electronics suppliers with developers of intelligent machines.",
+      "visuals": [
+        {
+          "id": "EU-I-267817",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267817",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267817",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Artificial intelligence exhibition, Belgium; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-01-17T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Artificial intelligence exhibition, Belgium",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection, visual relevance, actual date and individual commercial reuse rights require review."
+        }
+      ],
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-05-shanghai-bci",
+      "title": "Shanghai BCI conference announces national data initiative",
+      "event_stage": "announced",
+      "event_at": "2026-12-05T00:00:00Z",
+      "published_at": "2026-12-05T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified time of day.",
+      "source_urls": [
+        "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261123/171f91d6171f41cca3ac3cca1fad1077.html",
+        "https://neurotechguide.org/news/china-national-bci-data-center-lingang/",
+        "https://www.frostchina.com/en/content/activity/detail/6b0fd68647ae0d5999235096"
+      ],
+      "freshness_note": "Event date and reporting date distinguished in narration. Published program or company claim is identified as such.",
+      "narration": "At the brain computer interface conference in Shanghai, preparatory work on a national neural data initiative was reported on December fifth. Lingang Laboratory is leading the planned platform, which would connect research partners and support the development of data standards. Brain computer interfaces attempt to interpret signals from the nervous system, sometimes to help people control devices. Developing reliable decoding software can require large and carefully documented datasets. Combining information across institutions also creates substantial privacy and consent challenges. Researchers need secure handling practices, meaningful access controls and clear rules for secondary use. The reported project is at a preparatory stage, not a completed national data center or an approved medical treatment. Its significance depends on responsible implementation.",
+      "impact": "Shared research infrastructure may support neural decoding while raising important data governance questions.",
+      "visuals": [
+        {
+          "id": "EU-I-294331",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-294331",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-294331",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; EU Safe Hearts Plan cardiovascular disease strategy stockshots; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2026-09-14T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "EU Safe Hearts Plan cardiovascular disease strategy stockshots",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection, visual relevance, actual date and individual commercial reuse rights require review."
+        }
+      ],
+      "showcase_type": "conference"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-06-neurips-sydney",
+      "title": "NeurIPS opens its scheduled Sydney program",
+      "event_stage": "planned",
+      "event_at": "2026-12-06T00:00:00Z",
+      "published_at": "2026-12-06T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified time of day.",
+      "source_urls": [
+        "https://nips.cc/Conferences/2026",
+        "https://research.google/conferences-and-events/google-at-neurips-2026-sydney/",
+        "https://machinelearning.apple.com/updates/apple-at-neurips-2026"
+      ],
+      "freshness_note": "Event date and reporting date distinguished in narration. Published program or company claim is identified as such.",
+      "narration": "The Sydney program of the NeurIPS machine learning conference is scheduled to begin on December sixth and continue through December twelfth. Google and Apple have published their participation information. The wider conference also includes events in Atlanta and Paris. Research meetings provide an opportunity to compare new methods, discuss limitations and share reproducible experiments. Topics extend beyond larger language models to perception, learning algorithms, responsible artificial intelligence and applications in science. A conference presentation is not necessarily a commercial product launch, and a published result may need replication before its wider significance is understood. This report previews the announced program, not verified results from today's sessions. The coming presentations will offer opportunities to examine the evidence behind emerging methods.",
+      "impact": "Research conferences facilitate comparison and discussion of new machine learning methods.",
+      "visuals": [
+        {
+          "id": "EU-I-290390",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-290390",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-290390",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Chips Act 2.0, European semiconductor manufacturing stockshots; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-07-01T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Chips Act 2.0, European semiconductor manufacturing stockshots",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection, visual relevance, actual date and individual commercial reuse rights require review."
+        }
+      ],
+      "showcase_type": "conference"
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-05-quantinuum-proqure",
+      "title": "Quantinuum selected for UK quantum development testbed",
+      "event_stage": "announced",
+      "event_at": "2026-12-05T00:00:00Z",
+      "published_at": "2026-12-05T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified time of day.",
+      "source_urls": [
+        "https://www.quantinuum.com/press-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
+        "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane/amp/"
+      ],
+      "freshness_note": "Event date and reporting date distinguished in narration. Published program or company claim is identified as such.",
+      "narration": "Quantinuum announced on December fifth that the United Kingdom government had awarded it a quantum development contract. The project brings together Quantinuum, Nu Quantum and Riverlane to develop a test platform based on trapped ions. Quantum computers are sensitive to errors, and useful large scale systems will need methods for detecting and correcting them during calculations. A development platform can help researchers evaluate how hardware and error correction work together. The project forms part of a broader government quantum technology commitment. It is not a claim that a large scale fault tolerant computer has already been delivered. Further milestones will depend on engineering progress, integration and experimental validation. The contract creates a framework for that work.",
+      "impact": "Integrated quantum hardware and error correction experiments may help guide future reliable computing systems.",
+      "visuals": [
+        {
+          "id": "EU-I-268210",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-268210",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-268210",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startup software research, Spain; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-02-12T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startup software research, Spain",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection, visual relevance, actual date and individual commercial reuse rights require review."
+        }
+      ]
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-04-blueorigin-newglenn-hotfire",
+      "title": "Blue Origin reports New Glenn upper-stage engine test",
+      "event_stage": "trial",
+      "event_at": "2026-12-04T00:00:00Z",
+      "published_at": "2026-12-05T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified time of day.",
+      "source_urls": [
+        "https://www.blueorigin.com/news",
+        "https://starlust.org/video/w203-mx9zxe0e/",
+        "https://soon.tech/"
+      ],
+      "freshness_note": "Event date and reporting date distinguished in narration. Published program or company claim is identified as such.",
+      "narration": "Blue Origin reported that the second stage of its New Glenn rocket completed an engine firing acceptance test at NASA's Stennis Space Center on December fourth. A ground test allows engineers to measure the performance of propulsion systems before committing hardware to flight. The upper stage is responsible for continuing the mission after separation from the first stage, so reliability is particularly important. Successful testing helps validate equipment and operating procedures, but it does not establish that every requirement for a future launch has been met. Blue Origin has described this milestone as part of its preparations to return to flight. No new launch date should be inferred from this test alone. Further verification will determine when the vehicle is ready.",
+      "impact": "Ground qualification testing supports safer and more predictable launch operations.",
+      "visuals": [
+        {
+          "id": "EU-I-294598",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-294598",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-294598",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; EU Access to Space conference; space engineering context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-09-23T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "EU Access to Space conference; space engineering context",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection, visual relevance, actual date and individual commercial reuse rights require review."
+        }
+      ]
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-04-vinfuture-battery-award",
+      "title": "VinFuture recognizes fast-charging battery research",
+      "event_stage": "research",
+      "event_at": "2026-12-04T00:00:00Z",
+      "published_at": "2026-12-05T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified time of day.",
+      "source_urls": [
+        "https://vinfutureprize.org/news-insights/vinfuture-2026-vinh-danh-bon-cong-trinh-khoa-hoc-dot-pha-vi-tuong-lai-phon-vinh-cua-nhan-loai/",
+        "https://news.tuoitre.vn/6-scientists-share-3mn-vinfuture-2026-grand-prize-for-ocean-research-103261205131718886.htm",
+        "https://www.thailand-business-news.com/pr-news/vinfuture-2026-honors-four-groundbreaking-scientific-achievements-for-humanitys-prosperous-future"
+      ],
+      "freshness_note": "December 4 award and December 5 reporting; the underlying research spans earlier years.",
+      "narration": "Vietnam's VinFuture awards were announced in Hanoi on December fourth, with international coverage the following day. Among the special prizes, Professor Clare Grey was recognized for research into battery materials and fast charging technologies. Understanding how electrode materials change during operation can help engineers identify the mechanisms that limit charging and durability. The foundation says work in this area has contributed to commercial fast charging materials used in battery products. Possible future applications include warehouse robots, electric vehicles and other systems that need frequent charging. The award recognizes established scientific contributions, not a newly launched battery or a promise of instant charging for every vehicle. It highlights how fundamental research can eventually influence practical engineering.",
+      "impact": "Battery materials research connects fundamental science with more efficient energy storage.",
+      "visuals": [
+        {
+          "id": "EU-I-286028",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Port of Antwerp hybrid vessels, including lithium-titanium-oxide battery-powered tugboat; contextual footage only, not UT Austin laboratory or the new battery chemistry. Different source window from Dec 3 (start >=150s). Individual rights pending.",
+          "filmed_at": "2026-03-01T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Port of Antwerp: Port House and hybrid vessels",
+          "replaces_unresolved_sources": [
+            "EU-I-251767",
+            "EU-I-235783",
+            "EU-I-167511"
+          ],
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection, visual relevance, actual date and individual commercial reuse rights require review."
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": "That concludes our December sixth briefing. We will keep following the evidence as new research, prototypes and engineering projects move toward practical applications. Thank you for watching Tomorrow twenty four H.",
+    "visuals": [
+      {
+        "id": "EU-I-264115",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-264115",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-264115",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; LUMI supercomputer, Finland; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+        "filmed_at": "2024-06-10T00:00:00Z",
+        "date_basis": "Archive reference date, not verified shot-level filming date.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "LUMI supercomputer, Finland",
+        "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot selection, visual relevance, actual date and individual commercial reuse rights require review."
+      }
+    ]
+  },
+  "thumbnail_headlines": [
+    "Amazon FAR-1 Robotics AI",
+    "MiniMax M4",
+    "Quantum Computing and Space"
+  ],
+  "youtube_title": "Amazon FAR-1, MiniMax M4 and Quantum Computing - Tomorrow24H December 6",
+  "youtube_description": "December 6, 2026 technology briefing. Four AI stories, three technology showcases and three future technology updates. Original commentary on Amazon FAR-1, MiniMax M4, Molmo 3, Microsoft speech recognition, Macao AIE, Shanghai BCI, NeurIPS, Quantinuum, New Glenn and VinFuture. Archival footage illustrates topics rather than depicting the reported events. Company claims, scheduled events and research are distinguished from independently verified deployments. Individual footage rights, factual accuracy and relevance require review before public use."
+}
