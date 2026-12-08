@@ -1,0 +1,413 @@
+{
+  "edition": "2026-12-08",
+  "cutoff": "2026-12-08T06:00:00Z",
+  "status": "PRIVATE_PILOT_RIGHTS_REVIEW_PENDING",
+  "enable_music": true,
+  "intro": {
+    "narration": "Welcome to Tomorrow twenty four H for December eighth. Today, longer AI video generation meets new speech recognition tools and a debate about human creativity. We also explore robotics, local AI computers, immersive healthcare technology, precision quantum experiments, space solar power and drone batteries. The video illustrations are archival footage, not recordings of the specific events reported.",
+    "visuals": [
+      {
+        "id": "EU-I-264288",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-264288",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-264288",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; AI factories archive; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+        "filmed_at": "2015-04-13T00:00:00Z",
+        "date_basis": "Archive reference date, not verified shot-level filming date.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "AI factories archive",
+        "archive_reuse_note": "Previously technically tested contextual archive, not footage of the reported event. Confirm shot relevance, dates, and individual commercial reuse rights before publication."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "ai",
+      "event_id": "2026-12-07-happywan-fal",
+      "title": "Alibaba HappyWan arrives on fal",
+      "event_stage": "released",
+      "event_at": "2026-12-07T19:47:00Z",
+      "published_at": "2026-12-07T19:47:00Z",
+      "date_precision": "Calendar-day timestamps use midnight as schema placeholder, not a verified publication or event time. Planned exhibition sessions are not verified demos.",
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html",
+        "https://fal.ai/learn/devs/happywan",
+        "https://tsnmedia.org/happywan-video/"
+      ],
+      "freshness_note": "Earlier announcement and current reporting or exhibition schedule distinguished in narration.",
+      "narration": "Alibaba's HappyWan video generation model became available through fal on December seventh. The platform says it can generate scenes lasting up to forty five seconds with synchronized sound, and supports multiple reference inputs. Longer generation could reduce the need to assemble many separate clips. For creators, the important issue is whether characters, lighting and camera movement remain consistent throughout a scene. Sound synchronization and editing controls also affect how much manual work is necessary. These are advertised capabilities, not results from our own independent testing. Longer clips can also consume more computing resources and cost more to generate. Users should compare output quality, usage rights and the cost of correcting errors before adopting the system for production.",
+      "impact": "Longer generation and reference controls could reduce editing work for AI-assisted video production.",
+      "visuals": [
+        {
+          "id": "EU-I-267643",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267643",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267643",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startups, France and Belgium; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2024-12-11T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startups, France and Belgium",
+          "archive_reuse_note": "Previously technically tested contextual archive, not footage of the reported event. Confirm shot relevance, dates, and individual commercial reuse rights before publication."
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-07-cohere-transcribe2",
+      "title": "Cohere releases Transcribe 2 and Nano",
+      "event_stage": "released",
+      "event_at": "2026-12-07T00:00:00Z",
+      "published_at": "2026-12-07T14:00:00Z",
+      "date_precision": "Calendar-day timestamps use midnight as schema placeholder, not a verified publication or event time. Planned exhibition sessions are not verified demos.",
+      "source_urls": [
+        "https://docs.cohere.com/changelog/transcribe-2",
+        "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+      ],
+      "freshness_note": "Earlier announcement and current reporting or exhibition schedule distinguished in narration.",
+      "narration": "Cohere released two new speech recognition models on December seventh. Transcribe Two is a two billion parameter model supporting fourteen languages, while the smaller Nano version targets applications with more limited computing resources. Open weights give developers the option of evaluating and running models within their own infrastructure. This is especially relevant for recordings that contain confidential information. The company reports improvements in transcription across challenging audio conditions. However, background noise, unfamiliar accents and specialized vocabulary can still lead to mistakes. Smaller models may be easier to deploy but can involve accuracy tradeoffs. Organizations should evaluate representative recordings and review important transcripts rather than relying on leaderboard rankings alone.",
+      "impact": "Smaller open speech models could make local transcription practical on more devices.",
+      "visuals": [
+        {
+          "id": "EU-I-267908",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267908",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267908",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startups, Portugal; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-01-30T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startups, Portugal",
+          "archive_reuse_note": "Previously technically tested contextual archive, not footage of the reported event. Confirm shot relevance, dates, and individual commercial reuse rights before publication."
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-07-suno-authorship",
+      "title": "Suno announces planned human-authorship labels",
+      "event_stage": "announced",
+      "event_at": "2026-12-07T00:00:00Z",
+      "published_at": "2026-12-07T20:00:00Z",
+      "date_precision": "Calendar-day timestamps use midnight as schema placeholder, not a verified publication or event time. Planned exhibition sessions are not verified demos.",
+      "source_urls": [
+        "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+        "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+        "https://www.digitaltrends.com/home-theater/ai-music-platform-suno-will-let-creators-show-badges-to-flaunt-the-human-input/"
+      ],
+      "freshness_note": "Earlier announcement and current reporting or exhibition schedule distinguished in narration.",
+      "narration": "Music generation platform Suno announced plans to distinguish human creative contributions from largely automated song generation. Its December seventh announcement describes optional private liner notes and a future badge for songs that meet a verifiable minimum of human creativity. This could help artists communicate the work they performed, including writing, recording and arranging music. But the company has not yet established all the practical verification criteria in public. The planned badge is not proof that a song contains no AI, and it does not guarantee that another platform will approve monetization. Copyright permissions and distribution policies remain separate issues. The announcement reflects a broader effort to make creative provenance more transparent as AI tools become common.",
+      "impact": "Authorship documentation may help explain creative contributions without automatically resolving copyright or monetization.",
+      "visuals": [
+        {
+          "id": "EU-I-267817",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267817",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267817",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Artificial intelligence exhibition, Belgium; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-01-17T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Artificial intelligence exhibition, Belgium",
+          "archive_reuse_note": "Previously technically tested contextual archive, not footage of the reported event. Confirm shot relevance, dates, and individual commercial reuse rights before publication."
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-07-datology-training-data",
+      "title": "DatologyAI raises $100 million for training data technology",
+      "event_stage": "announced",
+      "event_at": "2026-12-07T00:00:00Z",
+      "published_at": "2026-12-07T00:00:00Z",
+      "date_precision": "Calendar-day timestamps use midnight as schema placeholder, not a verified publication or event time. Planned exhibition sessions are not verified demos.",
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+        "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"
+      ],
+      "freshness_note": "Earlier announcement and current reporting or exhibition schedule distinguished in narration.",
+      "narration": "DatologyAI announced a one hundred million dollar funding round on December seventh, at a reported valuation of one billion dollars. The startup develops technology for selecting and preparing data used to train artificial intelligence models. Training data matters because a larger dataset is not necessarily a better one. Duplicates, irrelevant examples and poor quality information can consume computing resources without producing useful improvements. Data selection could help businesses train specialized models more efficiently. Reuters reports that the investment reflects interest in companies building models using their own information. Funding is not evidence that every customer will achieve the company's advertised savings. Results will depend on the task, dataset, evaluation method and existing infrastructure.",
+      "impact": "Training-data selection may help enterprises reduce wasted computing and improve specialized AI development.",
+      "visuals": [
+        {
+          "id": "EU-I-267545",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267545",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267545",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Mare Nostrum supercomputer, Spain; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2023-01-01T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Mare Nostrum supercomputer, Spain",
+          "archive_reuse_note": "Previously technically tested contextual archive, not footage of the reported event. Confirm shot relevance, dates, and individual commercial reuse rights before publication."
+        }
+      ]
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-08-gitex-robotix-orca",
+      "title": "GITEX World RobotiX opens its scheduled showcase of physical AI",
+      "event_stage": "planned",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-07T00:00:00Z",
+      "date_precision": "Calendar-day timestamps use midnight as schema placeholder, not a verified publication or event time. Planned exhibition sessions are not verified demos.",
+      "source_urls": [
+        "https://www.gitex.com/robotix",
+        "https://www.gitex.com//News/gitex-world-robotix-2026-brings-humanoid-debuts-and-nextgen-embodied-ai-to-dubai",
+        "https://arabdrones.com/en/news/gitex-world-robotix-2026-robots-products-exhibitors/"
+      ],
+      "freshness_note": "Earlier announcement and current reporting or exhibition schedule distinguished in narration.",
+      "narration": "The GITEX World RobotiX exhibition is scheduled to open today in Dubai. Unlike yesterday's general summit, this dedicated showcase focuses on technologies for machines that operate in physical environments. The announced participants include humanoid and four legged robot developers. Songying Technology also plans to demonstrate its ORCA software environment, which connects simulation, training data, model development and deployment. Simulation can help engineers explore situations that would be expensive or difficult to reproduce with real robots. The challenge is transferring useful behavior from virtual environments into actual machines. The exhibition program describes planned demonstrations, not independently verified performance from today's floor. Industrial customers will need evidence of safety, reliability and maintenance requirements before deploying these systems.",
+      "impact": "Integrated simulation and training tools may accelerate robotics development and testing.",
+      "visuals": [
+        {
+          "id": "EU-I-281924",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-281924",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-281924",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; German Research Centre for AI robot demonstrations, Bremen; general robotics context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-12-05T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "German Research Centre for AI robot demonstrations, Bremen; general robotics context",
+          "archive_reuse_note": "Previously technically tested contextual archive, not footage of the reported event. Confirm shot relevance, dates, and individual commercial reuse rights before publication."
+        }
+      ],
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-08-gmktec-gulf-showcase",
+      "title": "GMKtec showcases a 192GB local AI workstation in Dubai",
+      "event_stage": "planned",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-07T00:00:00Z",
+      "date_precision": "Calendar-day timestamps use midnight as schema placeholder, not a verified publication or event time. Planned exhibition sessions are not verified demos.",
+      "source_urls": [
+        "https://www.gmktec.com/blogs/news/meet-gmktec-at-gitex-global-2026-bringing-320b-ai-to-every-desk-in-the-gulf",
+        "https://gulfnews.com/amp/story/gn-focus%2Fglobal-innovators-unveil-next-gen-intelligent-devices-at-gitex-global-2026-1.500772983",
+        "https://www.gmktec.com/blogs/news/gmktec-evo-x5-pro-officially-launched-192gb-of-memory-amd-ryzen%E2%84%A2-ai-max-pro-495-and-offline-320b-ai"
+      ],
+      "freshness_note": "Earlier announcement and current reporting or exhibition schedule distinguished in narration.",
+      "narration": "Another scheduled Dubai demonstration concerns local AI computing. GMKtec is bringing its EVO X Five Pro workstation to GITEX, following the product's original launch in September. Its configuration offers up to one hundred ninety two gigabytes of unified memory. The manufacturer says the system can run certain models with hundreds of billions of parameters locally. Such claims depend heavily on quantization, which reduces the numerical precision used to store model weights, and on the desired context length. Being able to load a model does not guarantee fast responses. Local processing may appeal to organizations that need offline operation or tighter control over sensitive data. The exhibition offers an opportunity to assess the hardware, not a new global product launch or independent speed benchmark.",
+      "impact": "Large unified memory can make local AI inference accessible beyond conventional discrete GPU configurations.",
+      "visuals": [
+        {
+          "id": "EU-I-290390",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-290390",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-290390",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Chips Act 2.0, European semiconductor manufacturing stockshots; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-07-01T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Chips Act 2.0, European semiconductor manufacturing stockshots",
+          "archive_reuse_note": "Previously technically tested contextual archive, not footage of the reported event. Confirm shot relevance, dates, and individual commercial reuse rights before publication."
+        }
+      ],
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-07-openhmd-alpha-v2",
+      "title": "OpenHMD debuts Alpha V2 concept headset at UnitedXR",
+      "event_stage": "demo",
+      "event_at": "2026-12-07T00:00:00Z",
+      "published_at": "2026-12-07T00:00:00Z",
+      "date_precision": "Calendar-day timestamps use midnight as schema placeholder, not a verified publication or event time. Planned exhibition sessions are not verified demos.",
+      "source_urls": [
+        "https://www.einpresswire.com/article/960754484/openhmd-debuts-native-ai-headset-for-healthcare-and-deep-tech-at-unitedxr-brussels-opens-100-unit-beta-program",
+        "https://www.consumerproductsworld.com/agp-article/961088369-openhmd-launches-ai-headset-beta-program-for-healthcare",
+        "https://unitedxr.eu/schedule-at-a-glance"
+      ],
+      "freshness_note": "December 7 company debut announcement; secondary reporting relies on company information; no independent hands-on verification.",
+      "narration": "At United XR Europe in Brussels, Open H M D announced the public debut of its Alpha V Two concept headset on December seventh. The company describes a standalone extended reality device with local AI processing and an open operating system. The intended users include researchers and healthcare organizations that need control over software and information. A headset can combine digital instructions with a simulated environment to support training or other specialized workflows. Local processing may reduce the need to transfer sensitive information externally, but does not automatically ensure privacy or regulatory compliance. The company announced a limited beta program of one hundred units, with initial deliveries planned for February. This remains an early product, not evidence of clinical approval or widespread deployment.",
+      "impact": "Open immersive computing platforms could give institutions more control over specialized applications.",
+      "visuals": [
+        {
+          "id": "EU-I-294331",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-294331",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-294331",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; EU Safe Hearts Plan cardiovascular disease strategy stockshots; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2026-09-14T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "EU Safe Hearts Plan cardiovascular disease strategy stockshots",
+          "archive_reuse_note": "Previously technically tested contextual archive, not footage of the reported event. Confirm shot relevance, dates, and individual commercial reuse rights before publication."
+        }
+      ],
+      "showcase_type": "prototype_demo"
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-07-mit-quantum-squeezing",
+      "title": "MIT brings a mechanical oscillator closer to the quantum regime",
+      "event_stage": "research",
+      "event_at": "2026-12-07T00:00:00Z",
+      "published_at": "2026-12-07T00:00:00Z",
+      "date_precision": "Calendar-day timestamps use midnight as schema placeholder, not a verified publication or event time. Planned exhibition sessions are not verified demos.",
+      "source_urls": [
+        "https://www.nature.com/articles/s41567-026-03537-4",
+        "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+        "https://www.sciencedaily.com/releases/2026/12/261207182454.htm"
+      ],
+      "freshness_note": "Earlier announcement and current reporting or exhibition schedule distinguished in narration.",
+      "narration": "MIT researchers reported an experiment on December seventh involving a tiny mechanical beam that normally behaves according to classical physics. By carefully measuring its motion and processing those measurements, they reduced uncertainty in one component of its vibration. This approach is related to a technique called squeezing. The research paper in Nature Physics explicitly states that the experiment did not fully enter the quantum squeezed regime. That distinction matters because approaching quantum behavior is not the same as demonstrating a completely quantum state. More precise measurements of comparatively large objects could help researchers investigate how quantum mechanics relates to gravity. The experiment is a research milestone, not a commercial quantum computer or a completed test of quantum gravity.",
+      "impact": "Measurement-based control may enable future experiments probing the boundary between classical and quantum behavior.",
+      "visuals": [
+        {
+          "id": "EU-I-268210",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-268210",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-268210",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startup software research, Spain; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-02-12T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startup software research, Spain",
+          "archive_reuse_note": "Previously technically tested contextual archive, not footage of the reported event. Confirm shot relevance, dates, and individual commercial reuse rights before publication."
+        }
+      ]
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-02-space-perovskite-testing",
+      "title": "Chinese solar manufacturers begin orbital technology tests",
+      "event_stage": "trial",
+      "event_at": "2026-12-02T00:00:00Z",
+      "published_at": "2026-12-07T00:00:00Z",
+      "date_precision": "Calendar-day timestamps use midnight as schema placeholder, not a verified publication or event time. Planned exhibition sessions are not verified demos.",
+      "source_urls": [
+        "https://www.pv-magazine.com/2026/12/07/five-chinese-solar-companies-launch-perovskite-pv-products-into-orbit-for-long-term-testing/",
+        "https://www.pv-tech.org/ja-gcl-perovskite-launch-solar-pv-modules-space/?jet_blog_ajax=1&nocache=1796662955"
+      ],
+      "freshness_note": "December 7 reporting on December 2 launches; orbital experiment results are not yet available.",
+      "narration": "New reporting on December seventh describes solar cell experiments launched into orbit on December second. Several Chinese solar technology companies are testing materials including perovskites and combinations of perovskite and silicon. Spacecraft need lightweight power systems that can survive radiation, temperature changes and extended operation. Perovskites have attracted attention because they may enable efficient solar cells with comparatively low material weight. However, stability remains a major engineering challenge. Testing in orbit can reveal degradation mechanisms that are difficult to reproduce completely in laboratory experiments. The first performance measurements are expected after commissioning, so the launches do not establish long term reliability. The results may eventually help engineers decide whether these materials are suitable for future spacecraft power systems.",
+      "impact": "Orbital testing can establish whether emerging photovoltaic materials meet demanding space reliability requirements.",
+      "visuals": [
+        {
+          "id": "EU-I-294598",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-294598",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-294598",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; EU Access to Space conference; space engineering context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-09-23T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "EU Access to Space conference; space engineering context",
+          "archive_reuse_note": "Previously technically tested contextual archive, not footage of the reported event. Confirm shot relevance, dates, and individual commercial reuse rights before publication."
+        }
+      ]
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-07-acsl-domestic-drone-battery",
+      "title": "Japan's ACSL begins domestic drone battery development",
+      "event_stage": "research",
+      "event_at": "2026-12-07T00:00:00Z",
+      "published_at": "2026-12-08T01:56:00Z",
+      "date_precision": "Calendar-day timestamps use midnight as schema placeholder, not a verified publication or event time. Planned exhibition sessions are not verified demos.",
+      "source_urls": [
+        "https://www.acsl.co.jp/en/news-release/press-release/4992/",
+        "https://xenospectrum.com/en/acsl-domestic-drone-battery-cells/",
+        "https://shikiho.toyokeizai.net/news/0/966993"
+      ],
+      "freshness_note": "Earlier announcement and current reporting or exhibition schedule distinguished in narration.",
+      "narration": "Japanese drone developer ACSL announced on December seventh that it is beginning a battery development project focused on domestic design, manufacturing and inspection. The announcement received further coverage today. Batteries determine how long a drone can remain airborne and how much useful equipment it can carry. A battery designed for flight must balance energy capacity with weight, power delivery and safety. Establishing a local manufacturing base could also help reduce dependence on international supply chains. The company intends to collaborate with Japanese partners to develop technology suited to drone applications. The project is at the development stage, not a finished commercial battery. Future testing will need to demonstrate flight performance, durability, manufacturing consistency and cost.",
+      "impact": "Domestic drone battery development may improve supply resilience and enable application-specific engineering.",
+      "visuals": [
+        {
+          "id": "EU-I-286028",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Port of Antwerp hybrid vessels, including lithium-titanium-oxide battery-powered tugboat; contextual footage only, not UT Austin laboratory or the new battery chemistry. Different source window from Dec 3 (start >=150s). Individual rights pending.",
+          "filmed_at": "2026-03-01T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Port of Antwerp: Port House and hybrid vessels",
+          "replaces_unresolved_sources": [
+            "EU-I-251767",
+            "EU-I-235783",
+            "EU-I-167511"
+          ],
+          "archive_reuse_note": "Previously technically tested contextual archive, not footage of the reported event. Confirm shot relevance, dates, and individual commercial reuse rights before publication."
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": "That concludes our December eighth briefing. We will continue following the evidence as these technologies move from announcements and experiments toward practical use. Thank you for watching Tomorrow twenty four H.",
+    "visuals": [
+      {
+        "id": "EU-I-264115",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-264115",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-264115",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; LUMI supercomputer, Finland; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+        "filmed_at": "2024-06-10T00:00:00Z",
+        "date_basis": "Archive reference date, not verified shot-level filming date.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "LUMI supercomputer, Finland",
+        "archive_reuse_note": "Previously technically tested contextual archive, not footage of the reported event. Confirm shot relevance, dates, and individual commercial reuse rights before publication."
+      }
+    ]
+  },
+  "thumbnail_headlines": [
+    "HappyWan AI Video",
+    "Robots and Local AI PCs",
+    "Quantum and Space Solar"
+  ],
+  "youtube_title": "Top 10 Tech News - December 8, 2026 - HappyWan, Suno, GITEX Robots and Quantum Research",
+  "youtube_description": "December 8, 2026 technology briefing: HappyWan, Cohere Transcribe 2, Suno's planned authorship labels, DatologyAI, GITEX World RobotiX, GMKtec, OpenHMD, MIT quantum research, orbital solar tests and ACSL drone batteries. Original US-English commentary. Archival footage illustrates topics rather than the reported events. Announced demos, early concepts and research are distinguished from confirmed results. Individual footage rights, relevance and accuracy require review before publication."
+}
