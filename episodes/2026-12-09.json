@@ -1,0 +1,409 @@
+{
+  "edition": "2026-12-09",
+  "cutoff": "2026-12-09T04:43:00Z",
+  "status": "PRIVATE_PILOT_RIGHTS_REVIEW_PENDING",
+  "enable_music": true,
+  "intro": {
+    "narration": "Welcome to Tomorrow twenty four H for December ninth. Today, Google introduces a new image model, Meta updates its coding assistant technology, and international companies showcase robots, portable storage and home energy systems. We also explore lunar habitats, a new space telescope and solar fibers. The video illustrations are archival footage, not recordings of the specific events reported.",
+    "visuals": [
+      {
+        "id": "EU-I-298772",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-298772",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-298772",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; Technical briefing on Europe's industrial AI opportunity; edited muted excerpt. Individual reuse and third-party rights pending.",
+        "filmed_at": "2026-11-30T00:00:00Z",
+        "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "Technical briefing on Europe's industrial AI opportunity",
+        "replaces_unresolved_source": "EU-I-202009",
+        "archive_reuse_note": "Previously technically tested archival contextual footage; not actual recordings of these events. Individual rights and visual relevance pending."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "ai",
+      "event_id": "2026-12-08-google-nano-banana3",
+      "title": "Google releases Nano Banana 3 with layer editing",
+      "event_stage": "released",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-08T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; planned projects and manufacturer claims qualified.",
+      "narration": "Google introduced Nano Banana Three on December eighth, adding features intended to make AI image editing more controllable. The model can separate a visual into reusable layers, allowing creators to adjust individual objects rather than regenerate an entire composition. It supports transparent backgrounds, masked edits, and high resolution upscaling to eight K. Developers can also work with layered vector outputs through the API. These capabilities could be particularly useful for designers adapting a consistent visual identity across many formats. The important test is whether a change actually preserves the details that should remain untouched. Text accuracy, color consistency and the fidelity of repeated edits still require evaluation. Google is rolling out the model across several products, with availability and access limits varying by service.",
+      "impact": "Editable layers may reduce the effort needed to revise recurring visual designs.",
+      "visuals": [
+        {
+          "id": "EU-I-262759",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-262759",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-262759",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European industrial AI blueprint handover; AI deployment context; edited muted excerpt. Individual reuse and third-party rights pending.",
+          "filmed_at": "2026-11-30T00:00:00Z",
+          "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European industrial AI blueprint handover; AI deployment context",
+          "replaces_unresolved_source": "EU-I-198303",
+          "archive_reuse_note": "Previously technically tested archival contextual footage; not actual recordings of these events. Individual rights and visual relevance pending."
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-08-meta-ember11",
+      "title": "Meta releases Muse Ember 1.1 for coding and agents",
+      "event_stage": "released",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-08T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://research.meta.ai/blog/muse-ember-1-1",
+        "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/",
+        "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; planned projects and manufacturer claims qualified.",
+      "narration": "Meta released Muse Ember One Point One on December eighth. This model targets everyday programming and the repeated tasks that software agents perform during longer sessions. Meta says the update improves the balance between intelligence and operating cost compared with its previous version. The model is available through Muse Code, the Meta Model API and several partner services. A temporary free access offer runs through December fifteenth on participating services, subject to their terms and capacity. For developers, lower cost per successful task may matter more than the price of an individual token. A model that needs many retries can become expensive even when its published price looks attractive. Teams should test representative workflows and review generated code before putting it into production.",
+      "impact": "Efficient execution models may lower costs for routine coding and agent tasks.",
+      "visuals": [
+        {
+          "id": "EU-I-290784",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-290784",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-290784",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European Commissioner visit to Portugal; data centre and cable infrastructure context; edited muted excerpt. Individual reuse and third-party rights pending.",
+          "filmed_at": "2026-06-01T00:00:00Z",
+          "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European Commissioner visit to Portugal; data centre and cable infrastructure context",
+          "replaces_unresolved_source": "EU-I-206104",
+          "archive_reuse_note": "Previously technically tested archival contextual footage; not actual recordings of these events. Individual rights and visual relevance pending."
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-07-portable-agent-context",
+      "title": "Technology companies support interoperable AI agent context",
+      "event_stage": "announced",
+      "event_at": "2026-12-07T00:00:00Z",
+      "published_at": "2026-12-08T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+        "https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports-5071503",
+        "https://www.aa.com.tr/en/science-technology/openai-nvidia-microsoft-notion-back-initiative-to-connect-ai-agents-across-platforms/4151222"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; planned projects and manufacturer claims qualified.",
+      "narration": "OpenAI, Microsoft, NVIDIA and Notion are supporting an initiative to make information more portable between AI agents, according to reports on December seventh and eighth. An agent often needs instructions, files and knowledge about a project before it can perform useful work. When that context is locked inside one platform, moving to another tool can involve rebuilding the same information. Common standards could reduce that friction and help specialized agents work together. Existing protocols already address parts of the problem, including tool connections and shared instructions. This initiative does not mean every conversation or account can now be transferred between competing products. Interoperability also requires clear permission boundaries, so that sharing information with one agent does not automatically expose it to others.",
+      "impact": "Portable context may reduce repeated setup work and platform dependence.",
+      "visuals": [
+        {
+          "id": "EU-I-244232",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-244232",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-244232",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Connected smart devices, watches and consumer electronics; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2023-07-18T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Connected smart devices, watches and consumer electronics",
+          "archive_reuse_note": "Previously technically tested archival contextual footage; not actual recordings of these events. Individual rights and visual relevance pending."
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-08-microsoft-ai-safety",
+      "title": "Microsoft calls for mandatory frontier AI safety evaluations",
+      "event_stage": "policy",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-08T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+        "https://www.reuters.com/legal/government/microsoft-renew-call-us-cloud-providers-vet-ai-customers-flag-misuse-2026-12-08/"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; planned projects and manufacturer claims qualified.",
+      "narration": "Microsoft published an artificial intelligence safety proposal on December eighth, calling for United States lawmakers to act in the first half of twenty twenty seven. Its proposals include mandatory testing of the most capable models and stronger oversight of dangerous capabilities. The company argues that voluntary disclosures are not enough as systems become more autonomous. A central challenge is designing evaluations that can reveal meaningful risks before a system is released, without treating every ordinary software application as equally hazardous. Effective rules would also need clear definitions, accountability and mechanisms for reviewing evidence. This is a corporate policy proposal, not a new law that has already taken effect. The eventual scope of regulation depends on legislative decisions and public debate.",
+      "impact": "The proposal highlights the need for measurable safety evidence and accountable oversight.",
+      "visuals": [
+        {
+          "id": "EU-I-292503",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-292503",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-292503",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European Commission cybersecurity and AI action plan press conference; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2026-08-01T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European Commission cybersecurity and AI action plan press conference",
+          "archive_reuse_note": "Previously technically tested archival contextual footage; not actual recordings of these events. Individual rights and visual relevance pending."
+        }
+      ]
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-08-pudu-d9-smart-mall",
+      "title": "Pudu showcases upgraded D9 and Smart Mall at GITEX",
+      "event_stage": "demo",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-08T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.issa.com/articles/innovations-trends-technology/pudu-robotics-debuts-upgraded-pudu-d9-humanoid/",
+        "https://autonomoussystemsreview.com/articles/pudu-robotics-lays-out-its-service-robots-at-gitex",
+        "https://robottoday.com/industry-briefing/pudu-robotics-unveils-upgraded-pudu-d9-humanoid-at-gitex-global-2026/19989"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; planned projects and manufacturer claims qualified.",
+      "narration": "At GITEX Global in Dubai on December eighth, Pudu Robotics presented its upgraded full size D Nine humanoid to international audiences. The company's Smart Mall showcase also brings together several specialized robot types, illustrating how different machines might cooperate in commercial spaces. A humanoid form can be useful where environments were originally designed for people, but it is not necessarily the best choice for every job. Wheeled delivery robots and dedicated cleaning machines can offer simpler and more efficient solutions for particular tasks. Coordinating a mixed fleet requires reliable communication, scheduling and safe interaction with customers. The exhibition demonstrates a technology direction; it does not independently establish long term reliability or commercial operating costs.",
+      "impact": "Mixed robot fleets could combine flexible manipulation with specialized automation.",
+      "visuals": [
+        {
+          "id": "EU-I-259317",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-259317",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-259317",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Robotics and Artificial Intelligence, Brussels; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2024-09-12T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Robotics and Artificial Intelligence, Brussels",
+          "archive_reuse_note": "Previously technically tested archival contextual footage; not actual recordings of these events. Individual rights and visual relevance pending."
+        }
+      ],
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-08-lexar-muse-ssd",
+      "title": "Lexar showcases magnetic Muse portable SSD",
+      "event_stage": "demo",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-08T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://tbreak.com/lexar-muse-ssd-gitex-dubai-2026/",
+        "https://www.tradearabia.com/News/491015/World%E2%80%99s-thinnest-portable-SSD-%E2%80%98Lexar-Muse%E2%80%99-at-GITEX-Global-2026"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; planned projects and manufacturer claims qualified.",
+      "narration": "Lexar is displaying its slim Muse portable solid state drive at GITEX Global this week. The device is designed to attach magnetically to compatible phones and is offered in five hundred twelve gigabyte and one terabyte capacities. According to the published product information, compatible iPhones can record four K ProRes video directly to the drive. That can help creators avoid filling their phone's internal storage during long recording sessions. Practical performance will depend on sustained write speed, temperature, cable compatibility and the recording settings used. A small physical footprint is convenient, but reliable storage and backups are essential for valuable footage. Local pricing and a confirmed United Arab Emirates sale date have not been announced in the reports we reviewed.",
+      "impact": "Compact external storage may simplify mobile production workflows.",
+      "visuals": [
+        {
+          "id": "EU-I-285779",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-285779",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-285779",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; University of Technology in Gdansk; engineering training project; edited muted excerpt. Individual reuse and third-party rights pending. General engineering context; not the Osaka exhibition or a claim of a robot demonstration.",
+          "filmed_at": "2026-02-03T00:00:00Z",
+          "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "University of Technology in Gdansk; engineering training project",
+          "replaces_unresolved_source": "EU-I-234237",
+          "archive_reuse_note": "Previously technically tested archival contextual footage; not actual recordings of these events. Individual rights and visual relevance pending."
+        }
+      ],
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-08-anker-solix-gitex",
+      "title": "Anker SOLIX showcases home energy storage at GITEX",
+      "event_stage": "demo",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-08T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://aetoswire.com/en/news/ankr12082026",
+        "https://tbreak.com/anker-solix-gitex-2026-debut/"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; planned projects and manufacturer claims qualified.",
+      "narration": "Anker SOLIX is appearing at GITEX Global in Dubai for the first time, presenting home energy storage and portable power products. A battery system can store electricity when it is available and provide power when demand increases or the grid is interrupted. Combined with solar generation, storage may help households use more of the electricity produced during daylight hours. However, actual savings depend on local electricity prices, installation costs, battery capacity and the amount of energy used. Consumers also need to consider safety certifications, warranty coverage and compatibility with their electrical systems. Anker has not confirmed local pricing or sale dates for the products discussed in the exhibition coverage. The showcase illustrates expanding interest in residential energy resilience.",
+      "impact": "Home storage can improve energy flexibility when correctly sized and installed.",
+      "visuals": [
+        {
+          "id": "EU-I-288953",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-288953",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-288953",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Sweden Solmagasinet energy storage and sustainable technology project; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2026-05-01T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Sweden Solmagasinet energy storage and sustainable technology project",
+          "archive_reuse_note": "Previously technically tested archival contextual footage; not actual recordings of these events. Individual rights and visual relevance pending."
+        }
+      ],
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-08-nasa-asi-habitat",
+      "title": "NASA and Italy sign lunar habitat partnership",
+      "event_stage": "announced",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-08T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+        "https://www.wesh.com/article/nasa-italy-lunar-habitation-module-agreement/74642625"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; planned projects and manufacturer claims qualified.",
+      "narration": "NASA and the Italian Space Agency signed an agreement on December eighth to develop a habitation module for the lunar surface. Under the partnership, Italy will design and develop the habitat, while NASA will handle integration, launch and delivery to the Moon. The planned pressurized facility is intended to support astronaut stays of up to thirty days. A lunar habitat must provide reliable life support while coping with extreme temperatures, radiation, abrasive dust and limited opportunities for repair. Building such infrastructure would allow crews to conduct longer scientific investigations than short visits alone. The agreement is a development commitment, not evidence that the habitat has been built or delivered. Further engineering milestones and mission schedules remain ahead.",
+      "impact": "Longer lunar stays require dependable infrastructure and international engineering coordination.",
+      "visuals": [
+        {
+          "id": "EU-I-280453",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-280453",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-280453",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European Space Operations Centre preparing Copernicus satellite launch; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2025-11-04T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European Space Operations Centre preparing Copernicus satellite launch",
+          "archive_reuse_note": "Previously technically tested archival contextual footage; not actual recordings of these events. Individual rights and visual relevance pending."
+        }
+      ]
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-07-roman-first-light",
+      "title": "NASA's Roman telescope reveals its first images",
+      "event_stage": "deployed",
+      "event_at": "2026-12-07T00:00:00Z",
+      "published_at": "2026-12-08T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+        "https://time.com/article/2026/12/08/nasa-nancy-grace-roman-space-telescope-images/",
+        "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+      ],
+      "freshness_note": "Event and reporting dates distinguished in narration; planned projects and manufacturer claims qualified.",
+      "narration": "NASA released the first images from its Nancy Grace Roman Space Telescope on December seventh, with further coverage on December eighth. The initial observations include enormous fields of stars, galaxies and regions where stars are forming. Roman's wide field imaging system is designed to survey large areas of the sky in detail, helping scientists study dark matter, dark energy and planets outside our solar system. Its first images provide evidence that the observatory can collect scientifically valuable data. They do not by themselves resolve the major mysteries the mission was built to investigate. Researchers will need systematic observations, calibration and careful analysis over time. The telescope represents an important investment in the tools available for future astronomical discovery.",
+      "impact": "Wide field surveys could provide new statistical evidence about the structure and evolution of the universe.",
+      "visuals": [
+        {
+          "id": "EU-I-283595",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-283595",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-283595",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Quantum computer, Germany; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2026-01-15T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Quantum computer, Germany",
+          "archive_reuse_note": "Previously technically tested archival contextual footage; not actual recordings of these events. Individual rights and visual relevance pending."
+        }
+      ]
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-08-solar-fiber-dye",
+      "title": "Research accelerates a manufacturing step for solar fibers",
+      "event_stage": "research",
+      "event_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-08T00:00:00Z",
+      "date_precision": "Calendar dates only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://phys.org/news/2026-12-method-dye-adsorption-solar-fibers.html",
+        "https://www.sciencedirect.com/science/article/pii/S1385894726102538"
+      ],
+      "freshness_note": "December 8 reporting on the research published December 1; the experiment is not a new commercial launch.",
+      "narration": "Research highlighted on December eighth describes a faster way to prepare fiber shaped dye sensitized solar cells. The researchers use an electric field to assist dye assembly, reducing a sensitization step from sixteen hours to thirty minutes in their experiments. The paper reports that photovoltaic performance was maintained under the tested conditions. Fiber shaped cells may be useful for flexible devices and surfaces that are difficult to cover with conventional rigid panels. The team also investigated combining power generation with gas sensing. A faster laboratory process is encouraging, but it is not proof that complete factory production will become ninety seven percent faster. Durability, efficiency, materials costs and manufacturing scale remain important challenges. The work addresses one specific step in developing flexible energy technologies.",
+      "impact": "Faster sensitization could reduce a manufacturing bottleneck for flexible photovoltaic devices.",
+      "visuals": [
+        {
+          "id": "EU-I-274810",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-274810",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-274810",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Scientists working in European research laboratories, including cancer and immunity; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2025-05-01T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Scientists working in European research laboratories, including cancer and immunity",
+          "archive_reuse_note": "Previously technically tested archival contextual footage; not actual recordings of these events. Individual rights and visual relevance pending."
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "narration": "That concludes our December ninth briefing. From creative software and robotics to energy research and space exploration, we will continue to follow the evidence as these technologies develop. Thank you for watching Tomorrow twenty four H.",
+    "visuals": [
+      {
+        "id": "EU-I-292556",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-292556",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-292556",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; European economy and competitiveness stockshots, technology and industrial manufacturing excerpts only; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+        "filmed_at": "2026-09-07T00:00:00Z",
+        "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "European economy and competitiveness stockshots, technology and industrial manufacturing excerpts only",
+        "archive_reuse_note": "Previously technically tested archival contextual footage; not actual recordings of these events. Individual rights and visual relevance pending."
+      }
+    ]
+  },
+  "thumbnail_headlines": [
+    "Nano Banana 3",
+    "PUDU D9 Smart Mall",
+    "NASA Moon Base and Roman"
+  ],
+  "youtube_title": "Top 10 Tech News - December 9, 2026 - Nano Banana 3, PUDU D9 and NASA Moon Base",
+  "youtube_description": "December 9, 2026 technology briefing: Nano Banana 3, Muse Ember 1.1, interoperable agents, AI safety proposals, PUDU D9, Lexar Muse, Anker SOLIX, NASA lunar habitat agreement, Roman first images and solar fiber research. Original commentary. Archive footage illustrates the topics, not the reported events. Announced plans and research are not claims of commercial availability. Individual footage rights and visual relevance require review before publication."
+}
