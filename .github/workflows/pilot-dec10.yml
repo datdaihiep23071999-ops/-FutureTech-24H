@@ -1,0 +1,52 @@
+name: Tomorrow24H Dec10 daily private review
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'episodes/2026-12-10.json'
+      - '.github/workflows/pilot-dec10.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng libsndfile1 fonts-dejavu-core
+          pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-model-files-v1.1-f32
+      - run: |
+          python -m py_compile render.py music.py motion.py logo_positions.py validate.py resolve_pilot.py
+          python -m unittest discover -s tests -v
+      - name: Test distinct Kokoro voice and original music
+        run: python render.py --smoke
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-and-music-test-not-for-publication
+          path: output/
+      - name: Preflight genuine footage links and HD availability
+        run: python resolve_pilot.py episodes/2026-12-10.json
+      - name: Save footage preflight report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: footage-preflight-rights-pending
+          path: footage-preflight.json
+          if-no-files-found: warn
+      - name: Render private pilot, rights review pending
+        run: python render.py episodes/2026-12-10.json
+      - name: Draft release for review only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "tomorrow24h-2026-12-10-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" --draft --target "$GITHUB_SHA" --title "Tomorrow24H December 10 2026 - PRIVATE REVIEW" --notes "All visual clips are contextual archives, not exact event footage. Individual rights, dates, relevance and motion require review before any public use. No automatic Rumble upload." output/*

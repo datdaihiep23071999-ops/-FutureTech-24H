@@ -1,0 +1,414 @@
+{
+  "edition": "2026-12-10",
+  "cutoff": "2026-12-10T04:26:00Z",
+  "status": "PRIVATE_PILOT_RIGHTS_REVIEW_PENDING",
+  "enable_music": true,
+  "intro": {
+    "narration": "Welcome to Tomorrow twenty four H for December tenth. Today we explore Google's new workplace agents, AI security research, creative software, robotic hands, electric transportation, quantum computing and discoveries at the edge of our solar system. The video illustrations are archival footage, not recordings of the specific events reported.",
+    "visuals": [
+      {
+        "id": "EU-I-264288",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-264288",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-264288",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; AI factories archive; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+        "filmed_at": "2015-04-13T00:00:00Z",
+        "date_basis": "Archive reference date, not verified shot-level filming date.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "AI factories archive",
+        "archive_reuse_note": "Previously technically tested contextual archive, not actual event footage. Individual rights, shot dates and relevance pending review."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "ai",
+      "event_id": "2026-12-09-gemini-agent-minis",
+      "title": "Google expands Gemini Agent and previews Minis",
+      "event_stage": "released",
+      "event_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-09T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+        "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+        "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic"
+      ],
+      "narration": "Google began expanding access to its Gemini agent for businesses on December ninth. The system is intended to perform assignments across workplace applications, and the company introduced specialized agents called minis in preview. Teams could use these to coordinate recurring activities, such as preparing reports or onboarding employees. Google is also expanding model choice, with selected Anthropic models available through its cloud platform and OpenAI models planned for preview in the agent next week. The rollout is gradual, so features will not appear in every account immediately. Businesses should assess permissions, data handling, accuracy and the cost of repeated execution before delegating important work. The announcement illustrates how AI competition is moving from individual responses toward completing entire workflows.",
+      "impact": "Workplace agents could reduce repeated coordination and administrative effort.",
+      "visuals": [
+        {
+          "id": "EU-I-267643",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267643",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267643",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startups, France and Belgium; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2024-12-11T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startups, France and Belgium",
+          "archive_reuse_note": "Previously technically tested contextual archive, not actual event footage. Individual rights, shot dates and relevance pending review."
+        }
+      ],
+      "freshness_note": "Dates refer to announcements or reported updates, distinguished from later deployment and underlying research."
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-09-aisi-kimi-evaluation",
+      "title": "UK evaluates open-weight Kimi against restricted AI",
+      "event_stage": "research",
+      "event_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-09T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+        "https://therecord.media/china-anthropic-mythos-kimi"
+      ],
+      "narration": "Britain's AI Security Institute published a new comparison of Moonshot AI's Kimi K Three Point One Pro and Anthropic's Claude Mythos Five on December ninth. The institute reported comparable performance in selected simulated cybersecurity environments. Kimi's weights were made available earlier this year, so the news is the evaluation, not the launch of the model. The findings suggest that access restrictions on a single commercial system may not prevent similar capabilities from becoming more widely available. They do not establish that the models are equally capable in every situation. Organizations should focus on defensive measures, including timely software updates, appropriate access controls and monitoring unusual activity. The research highlights the value of independent safety evaluations.",
+      "impact": "Independent testing can inform defensive planning as advanced AI capabilities spread.",
+      "visuals": [
+        {
+          "id": "EU-I-297390",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-297390",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-297390",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Cyberattacks and hybrid attacks in the EU; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-11-10T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Cyberattacks and hybrid attacks in the EU",
+          "archive_reuse_note": "Previously technically tested contextual archive, not actual event footage. Individual rights, shot dates and relevance pending review."
+        }
+      ],
+      "freshness_note": "Dates refer to announcements or reported updates, distinguished from later deployment and underlying research."
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-09-world-mechanics-launch",
+      "title": "World Mechanics launches physical AI interpretability research",
+      "event_stage": "announced",
+      "event_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-09T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html",
+        "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "https://a16z.com/announcement/investing-in-world-mechanics/"
+      ],
+      "narration": "World Mechanics announced its launch on December ninth with thirty million dollars in initial funding. The research organization aims to understand how artificial intelligence systems represent physical objects, movement and the surrounding world. Unlike a text assistant, a robot can turn an incorrect prediction into an unexpected physical action. Understanding the reasoning inside a model may help engineers identify problems that ordinary performance tests overlook. The organization plans to develop tools in collaboration with companies building physical AI systems. Its funding is a commitment to research, not proof that the resulting tools can already explain every robotic decision. Interpretability will need to complement testing, safe mechanical design and human oversight rather than replace them.",
+      "impact": "Interpretability could help engineers identify failure modes in physical AI.",
+      "visuals": [
+        {
+          "id": "EU-I-281924",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-281924",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-281924",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; German Research Centre for AI robot demonstrations, Bremen; general robotics context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-12-05T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "German Research Centre for AI robot demonstrations, Bremen; general robotics context",
+          "archive_reuse_note": "Previously technically tested contextual archive, not actual event footage. Individual rights, shot dates and relevance pending review."
+        }
+      ],
+      "freshness_note": "Dates refer to announcements or reported updates, distinguished from later deployment and underlying research."
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-08-canva-cora-launch",
+      "title": "Canva introduces Cora creative AI agent",
+      "event_stage": "released",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-09T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+        "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "https://www.expresscomputer.in/news/canva-launches-cora-its-next-generation-creative-ai/142227/"
+      ],
+      "narration": "Canva announced Cora on December eighth, with further reporting on its rollout on December ninth. The assistant is designed to work across different design formats and help users build complete creative projects inside the editor. Rather than generating a single picture that is difficult to revise, it can work with the components of editable designs. This could be useful when a team needs several related promotional materials that share the same visual identity. The company is expanding access in stages. Creators should still check factual accuracy, typography, image permissions and whether the finished materials follow their brand guidelines. The useful measure of an AI design assistant is how much reliable work it saves after necessary human revisions.",
+      "impact": "Editable multi-format outputs may improve recurring design workflows.",
+      "visuals": [
+        {
+          "id": "EU-I-267908",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267908",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267908",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startups, Portugal; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-01-30T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startups, Portugal",
+          "archive_reuse_note": "Previously technically tested contextual archive, not actual event footage. Individual rights, shot dates and relevance pending review."
+        }
+      ],
+      "freshness_note": "Dates refer to announcements or reported updates, distinguished from later deployment and underlying research."
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-09-hyperhands-f1",
+      "title": "Hyperhands showcases F1 dexterous robot hand",
+      "event_stage": "demo",
+      "event_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-09T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.prnewswire.com/ae/news-releases/hyperhands-debuts-world-first-pin-free-tendon-driven-f1-dexterous-hand-at-gitex-global-2026-bringing-commercial-orders-and-global-ambitions-to-dubai-302962140.html",
+        "https://roboticsandautomationnews.com/2026/12/09/hyperhands-unveils-worlds-first-pin-free-bionic-dexterous-robotic-hand/107744/"
+      ],
+      "narration": "At GITEX Global in Dubai on December ninth, Hyperhands presented its F One tendon driven robotic hand. The manufacturer describes a flexible joint architecture and thirty seven degrees of freedom, nineteen of which are actively controlled. Robotic manipulation requires more than identifying an object. A machine must adjust its grip to different shapes and materials while avoiding excessive force. Sensors in the hand can provide information about contact, allowing a controller to respond to changing conditions. Hyperhands also emphasizes maintainability and the ability to replace components. These are manufacturer specifications and exhibition claims, not an independent endurance assessment. Industrial buyers will need evidence of reliability, repair costs and consistent performance across their actual tasks.",
+      "impact": "Improved manipulation hardware may broaden the range of useful robot tasks.",
+      "visuals": [
+        {
+          "id": "EU-I-267817",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267817",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267817",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Artificial intelligence exhibition, Belgium; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-01-17T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Artificial intelligence exhibition, Belgium",
+          "archive_reuse_note": "Previously technically tested contextual archive, not actual event footage. Individual rights, shot dates and relevance pending review."
+        }
+      ],
+      "freshness_note": "Dates refer to announcements or reported updates, distinguished from later deployment and underlying research.",
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-09-rivian-point-to-point",
+      "title": "Rivian previews Point to Point assisted driving",
+      "event_stage": "announced",
+      "event_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-09T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+        "https://www.investing.com/news/stock-market-news/rivian-starts-limited-rollout-of-point-to-point-assisted-driving-tech-5077169",
+        "https://driveteslacanada.ca/news/rivian-point-to-point-autonomy-ai-day/"
+      ],
+      "narration": "Rivian announced new driver assistance features at its Autonomy and AI Day on December ninth. Point to Point is intended to assist eligible vehicles along routes that include city streets and highways. Early access is planned for selected customers next week, with broader availability expected in the middle of twenty twenty seven. Importantly, this is supervised driving assistance, not permission for a driver to stop paying attention. Rivian also discussed its own computing hardware and future vehicle software. Developing reliable driving systems requires extensive validation under varied road and weather conditions. A successful demonstration is only one part of that process. The upcoming rollout will give the company additional opportunities to assess real world performance.",
+      "impact": "Expanded supervised driver assistance illustrates the evolution of vehicle software.",
+      "visuals": [
+        {
+          "id": "EU-I-268131",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-268131",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-268131",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European automotive manufacturing, vehicle stockshots; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-10-12T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European automotive manufacturing, vehicle stockshots",
+          "archive_reuse_note": "Previously technically tested contextual archive, not actual event footage. Individual rights, shot dates and relevance pending review."
+        }
+      ],
+      "freshness_note": "Dates refer to announcements or reported updates, distinguished from later deployment and underlying research.",
+      "showcase_type": "conference"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-08-joby-gitex-air-taxi",
+      "title": "Joby displays electric air taxi in Dubai",
+      "event_stage": "demo",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-09T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.gitex.com/media/ahmed-bin-mohammed-opens-46th-edition-of-gitex-global-2026",
+        "https://autonomoussystemsreview.com/articles/jobys-dubai-air-taxi-draws-crowds-outside-gitex",
+        "https://biz.chosun.com/en/en-it/2026/12/09/PTRYO5TMN5EFTMUKLHYCHP7YXA/"
+      ],
+      "narration": "Joby Aviation's electric air taxi is on display at the Mobility and Robotics Park at GITEX Global in Dubai. The aircraft was shown on December eighth and featured in reporting the following day. Electric vertical takeoff and landing vehicles are intended to connect locations without requiring conventional airport runways for every journey. Their practical use depends on battery performance, noise, maintenance, landing infrastructure and operating permissions. Dubai is preparing for air taxi services, but the aircraft display is not evidence that regular passenger operations have begun. Transport planners will also need to consider how passengers reach the landing facilities and how much the complete journey costs. The exhibition provides a look at the technology rather than a guarantee of commercial success.",
+      "impact": "Electric air mobility requires coordinated vehicle and transport infrastructure development.",
+      "visuals": [
+        {
+          "id": "EU-I-286028",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Port of Antwerp hybrid vessels, including lithium-titanium-oxide battery-powered tugboat; contextual footage only, not UT Austin laboratory or the new battery chemistry. Different source window from Dec 3 (start >=150s). Individual rights pending.",
+          "filmed_at": "2026-03-01T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Port of Antwerp: Port House and hybrid vessels",
+          "replaces_unresolved_sources": [
+            "EU-I-251767",
+            "EU-I-235783",
+            "EU-I-167511"
+          ],
+          "archive_reuse_note": "Previously technically tested contextual archive, not actual event footage. Individual rights, shot dates and relevance pending review."
+        }
+      ],
+      "freshness_note": "Dates refer to announcements or reported updates, distinguished from later deployment and underlying research.",
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-09-google-mit-quantum",
+      "title": "Google and MIT agree on campus quantum computer",
+      "event_stage": "announced",
+      "event_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-09T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+        "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+        "https://www.reuters.com/technology/google-install-quantum-computer-mit-first-on-premises-deployment-2026-12-09/"
+      ],
+      "narration": "Google and MIT announced a quantum computing agreement on December ninth. It is Google's first commercial agreement to install one of its quantum computers at a customer's own site. The system is intended for MIT's new Quantum Systems Laboratory, with installation work planned to begin in twenty twenty seven. Local access could help scientists conduct experiments and investigate ways to improve quantum hardware. Quantum devices remain highly sensitive to noise, and reliable large scale computation will require substantial progress in error correction. The agreement does not mean that a general purpose fault tolerant quantum computer is already operating on campus. Its value will be measured by the research that becomes possible and the engineering improvements that follow.",
+      "impact": "Dedicated research access may accelerate quantum computing experiments.",
+      "visuals": [
+        {
+          "id": "EU-I-268210",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-268210",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-268210",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startup software research, Spain; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-02-12T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startup software research, Spain",
+          "archive_reuse_note": "Previously technically tested contextual archive, not actual event footage. Individual rights, shot dates and relevance pending review."
+        }
+      ],
+      "freshness_note": "Dates refer to announcements or reported updates, distinguished from later deployment and underlying research."
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-09-graphene-transfer",
+      "title": "Swedish researchers report wafer-scale graphene transfer",
+      "event_stage": "research",
+      "event_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-09T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.gu.se/en/news/new-method-for-producing-large-graphene-crystals",
+        "https://news.cision.com/chalmers/r/new-approach-overcomes-a-major-challenge-in-graphene-production%2Cc4432936",
+        "https://www.sflorg.com/2026/12/phy12092601.html"
+      ],
+      "narration": "Researchers from Chalmers University of Technology and the University of Gothenburg reported a graphene manufacturing advance on December ninth. Graphene is a very thin carbon material with unusual electronic properties. One challenge is moving high quality graphene from the surface where it is grown to the substrate where it will be used, without damaging its structure. The researchers describe a method for producing and transferring crystals up to about ten centimeters across, while preserving important electronic behavior. That scale is relevant to the manufacturing of electronic devices. Nevertheless, transferring material in a research setting is not the same as mass producing commercial graphene circuits. Manufacturing consistency, device integration and cost remain important questions.",
+      "impact": "Wafer-scale material transfer may help bridge research and device fabrication.",
+      "visuals": [
+        {
+          "id": "EU-I-290390",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-290390",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-290390",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Chips Act 2.0, European semiconductor manufacturing stockshots; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-07-01T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Chips Act 2.0, European semiconductor manufacturing stockshots",
+          "archive_reuse_note": "Previously technically tested contextual archive, not actual event footage. Individual rights, shot dates and relevance pending review."
+        }
+      ],
+      "freshness_note": "Dates refer to announcements or reported updates, distinguished from later deployment and underlying research."
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-08-nasa-imap-filament",
+      "title": "NASA IMAP maps new features of the heliosphere",
+      "event_stage": "research",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-09T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+        "https://www.sciencealert.com/a-nasa-probe-has-detected-a-mysterious-structure-at-the-edge-of-the-solar-system",
+        "https://svs.gsfc.nasa.gov/15125"
+      ],
+      "narration": "NASA presented early results from its Interstellar Mapping and Acceleration Probe on December eighth, with further coverage on December ninth. Measurements from the first six months of the mission reveal a narrow structure near the boundary of the heliosphere, the vast region influenced by the solar wind. Scientists suggest that the feature may be associated with a large circulating flow near that boundary. More observations are needed to test this explanation and understand how the structure changes with time. The spacecraft is studying this region remotely from a location closer to Earth, rather than physically traveling to the solar system's outer edge. Its measurements may help researchers better understand how the Sun interacts with the surrounding interstellar environment.",
+      "impact": "Remote observations improve understanding of the changing heliosphere.",
+      "visuals": [
+        {
+          "id": "EU-I-294598",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-294598",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-294598",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; EU Access to Space conference; space engineering context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-09-23T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "EU Access to Space conference; space engineering context",
+          "archive_reuse_note": "Previously technically tested contextual archive, not actual event footage. Individual rights, shot dates and relevance pending review."
+        }
+      ],
+      "freshness_note": "Dates refer to announcements or reported updates, distinguished from later deployment and underlying research."
+    }
+  ],
+  "outro": {
+    "narration": "That concludes our December tenth briefing. From workplace AI and practical robotics to new computing materials and space research, we will keep following the evidence behind tomorrow's technology. Thank you for watching Tomorrow twenty four H.",
+    "visuals": [
+      {
+        "id": "EU-I-264115",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-264115",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-264115",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; LUMI supercomputer, Finland; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+        "filmed_at": "2024-06-10T00:00:00Z",
+        "date_basis": "Archive reference date, not verified shot-level filming date.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "LUMI supercomputer, Finland",
+        "archive_reuse_note": "Previously technically tested contextual archive, not actual event footage. Individual rights, shot dates and relevance pending review."
+      }
+    ]
+  },
+  "thumbnail_headlines": [
+    "Google Gemini Minis",
+    "Hyperhands F1 and Rivian",
+    "Google MIT Quantum"
+  ],
+  "youtube_title": "Top 10 Tech News - December 10, 2026 - Gemini Minis, Hyperhands F1 and Google Quantum at MIT",
+  "youtube_description": "December 10, 2026 technology briefing: Gemini Agent and Minis, Kimi security evaluations, World Mechanics, Canva Cora, Hyperhands F1, Rivian Point to Point, Joby air taxi, Google quantum computing at MIT, graphene transfer and NASA IMAP. Original US-English commentary. Archive footage illustrates topics, not the specific events. Announced projects and research require further validation. Individual footage rights and relevance require review before public use."
+}
