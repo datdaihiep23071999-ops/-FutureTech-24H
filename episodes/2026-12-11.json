@@ -1,0 +1,412 @@
+{
+  "edition": "2026-12-11",
+  "cutoff": "2026-12-11T04:58:00Z",
+  "status": "PRIVATE_PILOT_RIGHTS_REVIEW_PENDING",
+  "enable_music": true,
+  "intro": {
+    "narration": "Welcome to Tomorrow twenty four H for December eleventh. Today we examine proactive AI assistants, locally runnable image models, interactive video, robotics in Dubai, quantum sensors and new scientific infrastructure. We also look at NASA's plans for space weather observations. The video illustrations are archival footage, not recordings of the specific events reported.",
+    "visuals": [
+      {
+        "id": "EU-I-298772",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-298772",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-298772",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; Technical briefing on Europe's industrial AI opportunity; edited muted excerpt. Individual reuse and third-party rights pending.",
+        "filmed_at": "2026-11-30T00:00:00Z",
+        "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "Technical briefing on Europe's industrial AI opportunity",
+        "replaces_unresolved_source": "EU-I-202009",
+        "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance and individual commercial reuse rights require review."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "ai",
+      "event_id": "2026-12-10-claude-duet-ga",
+      "title": "Anthropic expands Claude Duet beyond research preview",
+      "event_stage": "released",
+      "event_at": "2026-12-10T00:00:00Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not verified clock time.",
+      "source_urls": [
+        "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+        "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/?extended-comments=1",
+        "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security?li_fat_id=0d7836fe-0ca0-4994-8ff2-ed0ad6a2b76b"
+      ],
+      "narration": "Anthropic moved Claude Duet beyond its research preview on December tenth. The company says eligible Pro, Max, Ultra and Team subscribers in more than one hundred fifty countries can now access it without a waiting list. The assistant is designed to work proactively using connected information and a cloud computing environment, rather than relying entirely on individual chat requests. This could help professionals organize recurring assignments and prepare for upcoming commitments. But persistent access to email, calendars and other information makes permissions especially important. Users need to understand what the assistant can read, what actions require approval and how to stop ongoing tasks. Availability still depends on region and subscription. Wider access is an opportunity to evaluate usefulness, not proof of reliable automation for every job.",
+      "impact": "Proactive assistants may reduce routine coordination work while increasing the need for permission controls.",
+      "visuals": [
+        {
+          "id": "EU-I-290784",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-290784",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-290784",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European Commissioner visit to Portugal; data centre and cable infrastructure context; edited muted excerpt. Individual reuse and third-party rights pending.",
+          "filmed_at": "2026-06-01T00:00:00Z",
+          "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European Commissioner visit to Portugal; data centre and cable infrastructure context",
+          "replaces_unresolved_source": "EU-I-206104",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event and newer reporting dates distinguished in narration. Manufacturer specifications and research claims qualified."
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-09-ideogram46dev",
+      "title": "Ideogram releases 4.6 Dev image model weights",
+      "event_stage": "released",
+      "event_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not verified clock time.",
+      "source_urls": [
+        "https://ideogram.ai/models/4.6-dev/",
+        "https://gigazine.net/gsc_news/en/20261210-ideogram-4-6-dev/",
+        "https://pc.watch.impress.co.jp/docs/news/2163564.html"
+      ],
+      "narration": "Ideogram published the downloadable weights for its Four Point Six Dev image model on December ninth, with further coverage on Thursday. The nine point three billion parameter model supports image generation and instruction based editing at resolutions up to four thousand ninety six pixels in each dimension. The developer offers compressed versions that it says can fit on a graphics card with twenty four gigabytes of memory. Local processing gives creators more control over their inputs and allows experimentation with fine tuning. However, results from the downloadable model can differ from the hosted service. The weights also have commercial use conditions, including a revenue threshold. Users should check the license, hardware requirements and output quality before adopting it for recurring production.",
+      "impact": "Downloadable editing models could improve local creative workflows, subject to license and hardware constraints.",
+      "visuals": [
+        {
+          "id": "EU-I-244232",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-244232",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-244232",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Connected smart devices, watches and consumer electronics; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2023-07-18T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Connected smart devices, watches and consumer electronics",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event and newer reporting dates distinguished in narration. Manufacturer specifications and research claims qualified."
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-07-vidu-s3-weights",
+      "title": "Vidu S3 brings interactive video models to developers",
+      "event_stage": "released",
+      "event_at": "2026-12-07T00:00:00Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not verified clock time.",
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/genspi-release-vidu-s3-for-ai-characters-that-take-direction-in-real-time-302963161.html",
+        "https://rits.shanghai.nyu.edu/ai/shengshu-opens-vidu-s3-while-its-q4-flagship-stays-closed/",
+        "https://huggingface.co/GensPI/Vidu-S3/blob/main/LICENSE"
+      ],
+      "narration": "On December tenth, GensPI provided additional details about Vidu S Three, whose model weights were released on December seventh. The Avatar model generates an interactive character that can respond to speech and visual references. The Editing model is intended to modify elements of an incoming video while maintaining continuity of movement. The developers report real time full HD output on systems using multiple consumer graphics processors. That does not establish equivalent performance on a single ordinary computer. Maintaining consistent character identity and natural motion during repeated changes remains a central challenge. The models are distributed under a community model agreement, which is not the same as an unrestricted open source license. Creators should evaluate actual speed, visual quality, consent and permitted uses.",
+      "impact": "Interactive video editing may reduce production effort when temporal consistency and computing cost are acceptable.",
+      "visuals": [
+        {
+          "id": "EU-I-262759",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-262759",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-262759",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European industrial AI blueprint handover; AI deployment context; edited muted excerpt. Individual reuse and third-party rights pending.",
+          "filmed_at": "2026-11-30T00:00:00Z",
+          "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European industrial AI blueprint handover; AI deployment context",
+          "replaces_unresolved_source": "EU-I-198303",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event and newer reporting dates distinguished in narration. Manufacturer specifications and research claims qualified."
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-10-meta-muse-gulf",
+      "title": "Meta launches Muse personal assistant in Gulf countries",
+      "event_stage": "released",
+      "event_at": "2026-12-10T00:00:00Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not verified clock time.",
+      "source_urls": [
+        "https://www.arabnews.com/media/exclusive-meta-rolls-out-muse-in-the-region-as-personal-ai-agents-gain-traction-3015876",
+        "https://www.thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae/",
+        "https://www.khaleejtimes.com/business/tech/meta-muse-ai-assistant-rolled-out-gulf-countries"
+      ],
+      "narration": "Meta expanded its Muse personal assistant to six Gulf countries on December tenth, including the United Arab Emirates and Saudi Arabia. The rollout brings support for Arabic and integrations with regional businesses. In the United Arab Emirates, the company is working with local partners to help users carry out activities such as ordering groceries or arranging transportation. A useful personal agent must do more than provide a conversational answer. It needs to understand local services, check relevant details and respect the user's choices before committing to an action. Supported services and features can differ across countries. Customers should verify prices, delivery details and permissions before confirming transactions. The expansion demonstrates the importance of local partnerships in making AI assistants useful beyond general conversation.",
+      "impact": "Regional service integration can make personal AI assistants more relevant to everyday tasks.",
+      "visuals": [
+        {
+          "id": "EU-I-259317",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-259317",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-259317",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Robotics and Artificial Intelligence, Brussels; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2024-09-12T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Robotics and Artificial Intelligence, Brussels",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event and newer reporting dates distinguished in narration. Manufacturer specifications and research claims qualified."
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-08-huawei-agentic-infra",
+      "title": "Huawei presents infrastructure for agentic AI at GITEX",
+      "event_stage": "demo",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not verified clock time.",
+      "source_urls": [
+        "https://www.huawei.com/en/news/2026/12/gitex",
+        "https://www.wam.ae/en/article/17kgdnz-huawei-showcases-latest-innovations-gitex-global",
+        "https://gulfbusiness.com/en/2026/tech/gitex-global-2026-huawei-unveils-new-ai-infrastructure-to-accelerate-enterprise-adoption-of-ai-agents/"
+      ],
+      "narration": "Huawei's GITEX exhibition introduced its approach to infrastructure for AI agents on December eighth, with further reporting on Thursday. The company is presenting technologies intended to support computing, connectivity and resilience across industries. An agent that works across applications can generate many requests to different services, so reliable networking and access to data become important parts of its performance. Infrastructure also needs to handle changes in demand without interrupting critical operations. Huawei is targeting applications in sectors including finance, utilities and transportation. These exhibition announcements describe the company's strategy and offerings, rather than independent evidence of improvements at every customer site. Organizations will need to evaluate integration requirements, security, operating cost and reliability under their own workloads.",
+      "impact": "Agent workloads create demand for reliable computing, networking and data infrastructure.",
+      "visuals": [
+        {
+          "id": "EU-I-292503",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-292503",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-292503",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European Commission cybersecurity and AI action plan press conference; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2026-08-01T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European Commission cybersecurity and AI action plan press conference",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event and newer reporting dates distinguished in narration. Manufacturer specifications and research claims qualified.",
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-10-honor-robots-gitex",
+      "title": "HONOR showcases intelligent robots at GITEX",
+      "event_stage": "demo",
+      "event_at": "2026-12-10T00:00:00Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not verified clock time.",
+      "source_urls": [
+        "https://www.zawya.com/en/press-release/events-conferences/etisalat-uae-and-honor-showcase-next-generation-ai-robots-and-upcoming-honor-magic9-pro-max-at-gitex-global-2026-2908497",
+        "https://tbreak.com/honor-robots-gitex-2026-etisalat/"
+      ],
+      "narration": "HONOR and etisalat UAE highlighted a new robotics showcase at GITEX on December tenth. Visitors can see demonstrations of intelligent machines alongside the company's upcoming smartphone technology. This reflects a broader attempt by consumer electronics manufacturers to connect their experience in cameras, computing and artificial intelligence with physical devices. Robots operating around people need dependable perception and control, as well as appropriate mechanical safeguards. Demonstrations can show how a machine responds in a prepared environment, but do not establish its ability to work reliably throughout an ordinary day. The reported showcase does not include confirmed prices or commercial availability dates for the robots. The next important evidence will come from actual deployments and documented performance.",
+      "impact": "Consumer electronics companies are exploring physical AI applications beyond conventional smartphones.",
+      "visuals": [
+        {
+          "id": "EU-I-285779",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-285779",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-285779",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; University of Technology in Gdansk; engineering training project; edited muted excerpt. Individual reuse and third-party rights pending. General engineering context; not the Osaka exhibition or a claim of a robot demonstration.",
+          "filmed_at": "2026-02-03T00:00:00Z",
+          "date_basis": "Source publication date; exact filming date subject to shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "University of Technology in Gdansk; engineering training project",
+          "replaces_unresolved_source": "EU-I-234237",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event and newer reporting dates distinguished in narration. Manufacturer specifications and research claims qualified.",
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-08-iflytek-translation-glasses",
+      "title": "iFLYTEK presents real-time translation glasses",
+      "event_stage": "demo",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not verified clock time.",
+      "source_urls": [
+        "https://www.zawya.com/en/press-release/events-conferences/iflytek-to-showcase-ainote-2-and-ai-powered-office-solutions-at-gitex-global-2026-2884770",
+        "https://www.gulf-times.com/article/739785/business/iflytek-showcases-ai-applications-for-real-world-impact-at-gitex-global-2026",
+        "https://www.youtube.com/watch?v=JXPxi559zJo"
+      ],
+      "narration": "Another GITEX technology showcase concerns wearable translation. During this week's exhibition, iFLYTEK is presenting glasses that display translated captions in the wearer's field of view. The company describes a lightweight device supporting one hundred twenty two languages and dialects, alongside other tools for multilingual communication. Displaying translated text near the user's line of sight could make some conversations easier to follow without constantly looking at a phone. However, the quality of translation depends on speech recognition, context, accents and background noise. People using such devices must also consider the privacy of anyone whose speech is processed. The announced language count is a manufacturer specification, not an independently verified accuracy result for every language.",
+      "impact": "Wearable captions may make multilingual communication more convenient in suitable settings.",
+      "visuals": [
+        {
+          "id": "EU-I-292556",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-292556",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-292556",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European economy and competitiveness stockshots, technology and industrial manufacturing excerpts only; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2026-09-07T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European economy and competitiveness stockshots, technology and industrial manufacturing excerpts only",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event and newer reporting dates distinguished in narration. Manufacturer specifications and research claims qualified.",
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-09-surface-molecular-qubit",
+      "title": "Researchers demonstrate a surface molecular qubit",
+      "event_stage": "research",
+      "event_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not verified clock time.",
+      "source_urls": [
+        "https://www.nature.com/articles/s41565-026-02324-9",
+        "https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html"
+      ],
+      "narration": "Researchers at the University of Chicago and Northwestern University reported a molecular qubit positioned directly on a material surface. Their paper appeared on December ninth, followed by university coverage on Thursday. The device uses an organic molecule attached to a thin boron nitride layer. Locating a quantum sensor near the object being measured can improve its ability to detect small signals. The researchers report that their device maintains quantum information for a duration comparable to leading near surface alternatives. This could help future studies of molecular structures and magnetic materials. It is a laboratory demonstration rather than a commercial sensor or a universal quantum computer. Further work will be needed to establish repeatability and practical sensing performance.",
+      "impact": "Surface-based qubits could open new approaches to highly localized quantum measurements.",
+      "visuals": [
+        {
+          "id": "EU-I-283595",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-283595",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-283595",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Quantum computer, Germany; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2026-01-15T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Quantum computer, Germany",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event and newer reporting dates distinguished in narration. Manufacturer specifications and research claims qualified."
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-09-china-hiaf-operation",
+      "title": "China begins operation of heavy-ion accelerator HIAF",
+      "event_stage": "deployed",
+      "event_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not verified clock time.",
+      "source_urls": [
+        "https://english.cas.cn/newsroom/headlines/202612/t20261208_1235526.shtml",
+        "https://english.cas.cn/newsroom/cas-in-media/202612/t20261210_1237016.shtml",
+        "https://www.reutersconnect.com/item/china-chinas-high-intensity-heavy-ion-accelerator-facility-enters-operation/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTUxMzk"
+      ],
+      "narration": "China's High Intensity Heavy Ion Accelerator Facility in Huizhou completed its national acceptance review on Wednesday, according to the Chinese Academy of Sciences. Further reporting on December tenth confirmed the beginning of formal operations. Accelerators allow researchers to study matter by producing controlled beams of particles and observing their interactions with materials. High intensity ion beams can support investigations into nuclear structure and the behavior of materials under demanding conditions. The institute says the facility has set new performance records for certain pulsed beams. Those specifications should be distinguished from the scientific discoveries that researchers may make using the equipment in the future. The opening is a major infrastructure milestone, not a completed scientific breakthrough.",
+      "impact": "New accelerator infrastructure expands opportunities for fundamental physics and materials experiments.",
+      "visuals": [
+        {
+          "id": "EU-I-274810",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-274810",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-274810",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Scientists working in European research laboratories, including cancer and immunity; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2025-05-01T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Scientists working in European research laboratories, including cancer and immunity",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event and newer reporting dates distinguished in narration. Manufacturer specifications and research claims qualified."
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-08-nasa-gdc-contracts",
+      "title": "NASA selects vendors for space weather constellation",
+      "event_stage": "announced",
+      "event_at": "2026-12-08T00:00:00Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "date_precision": "Calendar day only; midnight is a schema placeholder, not verified clock time.",
+      "source_urls": [
+        "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+        "https://rocketlabcorp.com/updates/nasa-selects-rocket-lab-to-build-launch-and-operate-gdc-spacecraft-first-step-toward-pioneering-heliophysics-constellation/",
+        "https://thegist.space/space-news-for-thursday-december-10-2026.html"
+      ],
+      "narration": "NASA announced on December eighth that Rocket Lab and Impulse Space will support its revised Geospace Dynamics Constellation mission, with the development covered again on Thursday. The project is intended to improve observations of the environment surrounding Earth. Solar activity can alter the upper atmosphere, affecting satellite drag and communications. More detailed measurements could help scientists understand these changes and improve forecasts. NASA has awarded contracts for spacecraft and related mission services as part of the development program. The contracts do not mean that the complete satellite network is already in orbit. Building the spacecraft, verifying their instruments and conducting initial missions remain essential steps. Better observations could eventually improve planning for satellite operators and other users of space infrastructure.",
+      "impact": "Space weather observations may improve understanding of satellite operating conditions.",
+      "visuals": [
+        {
+          "id": "EU-I-280453",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-280453",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-280453",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European Space Operations Centre preparing Copernicus satellite launch; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+          "filmed_at": "2025-11-04T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European Space Operations Centre preparing Copernicus satellite launch",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event and newer reporting dates distinguished in narration. Manufacturer specifications and research claims qualified."
+    }
+  ],
+  "outro": {
+    "narration": "That concludes our December eleventh technology briefing. We will continue to distinguish new products, experimental results and future plans as technology develops. Thank you for watching Tomorrow twenty four H.",
+    "visuals": [
+      {
+        "id": "EU-I-288953",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-288953",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-288953",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; Sweden Solmagasinet energy storage and sustainable technology project; edited, muted excerpt. Individual rights and third-party restrictions pending review.",
+        "filmed_at": "2026-05-01T00:00:00Z",
+        "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "Sweden Solmagasinet energy storage and sustainable technology project",
+        "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance and individual commercial reuse rights require review."
+      }
+    ]
+  },
+  "thumbnail_headlines": [
+    "Claude Duet and Vidu S3",
+    "HONOR Robots and AI Glasses",
+    "Quantum Sensors and Space Weather"
+  ],
+  "youtube_title": "Top 10 Tech News - December 11, 2026 - Claude Duet, Vidu S3 and HONOR Robots",
+  "youtube_description": "December 11, 2026 technology briefing. Claude Duet, Ideogram 4.6 Dev, Vidu S3, Meta Muse, Huawei infrastructure, HONOR robots, iFLYTEK translation glasses, surface molecular qubits, HIAF and NASA space weather plans. Original US-English commentary. Archive footage illustrates topics, not the reported events. Manufacturer claims, experiments and future projects require appropriate validation. Individual footage rights and relevance must be reviewed before publication."
+}
