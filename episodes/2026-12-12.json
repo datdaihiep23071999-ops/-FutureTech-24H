@@ -1,0 +1,411 @@
+{
+  "edition": "2026-12-12",
+  "cutoff": "2026-12-12T04:09:00Z",
+  "status": "PRIVATE_PILOT_RIGHTS_REVIEW_PENDING",
+  "enable_music": true,
+  "intro": {
+    "narration": "Welcome to Tomorrow twenty four H for December twelfth. Today we focus on technology developments with consequences for the global economy, from frontier artificial intelligence and chip financing to robotics, batteries and satellite broadband. We examine both opportunities and risks. The video illustrations are archival footage, not recordings of the specific events reported.",
+    "visuals": [
+      {
+        "id": "EU-I-264288",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-264288",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-264288",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; AI factories archive; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+        "filmed_at": "2015-04-13T00:00:00Z",
+        "date_basis": "Archive reference date, not verified shot-level filming date.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "AI factories archive",
+        "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance, actual filming dates and individual commercial reuse rights require review."
+      }
+    ]
+  },
+  "stories": [
+    {
+      "category": "ai",
+      "event_id": "2026-12-11-gpt63-astra",
+      "title": "OpenAI releases GPT-6.3 Astra",
+      "event_stage": "released",
+      "event_at": "2026-12-11T00:00:00Z",
+      "published_at": "2026-12-11T19:00:53Z",
+      "date_precision": "Day-only dates use midnight as a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+        "https://help.openai.com/en/articles/9624314-model-release-notes",
+        "https://deploymentsafety.openai.com/gpt-6-3-astra"
+      ],
+      "narration": "OpenAI introduced GPT Six Point Three Astra on December eleventh. The new flagship model is available through its programming interface for complex coding, visual design and research. The release intensifies competition to build assistants that can work on longer assignments with less direct supervision. For businesses, the opportunity is to reduce the labor and coordination required for certain knowledge work. The relevant measure is not simply how long a model can operate, but whether it produces correct results at an acceptable cost. OpenAI's safety documentation also identifies significant cybersecurity capabilities. Organizations deploying powerful systems need appropriate access restrictions, review procedures and monitoring. Productivity gains remain dependent on reliable implementation rather than model announcements alone.",
+      "impact": "More capable AI may change enterprise software spending and knowledge-work productivity, while creating new oversight costs.",
+      "visuals": [
+        {
+          "id": "EU-I-267643",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267643",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267643",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startups, France and Belgium; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2024-12-11T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startups, France and Belgium",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance, actual filming dates and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event date distinguished from updated reporting; plans, forecasts and claims qualified."
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-11-openai-china-supply",
+      "title": "OpenAI's first mainland China subsidiary revealed",
+      "event_stage": "announced",
+      "event_at": "2026-10-12T00:00:00Z",
+      "published_at": "2026-12-11T09:26:57Z",
+      "date_precision": "Day-only dates use midnight as a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/",
+        "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains"
+      ],
+      "narration": "Reporting on December eleventh revealed that OpenAI has established its first subsidiary in mainland China. Corporate registration information dates the establishment to October twelfth. The company told Reuters that the operation supports its supply chain activities. This is relevant because consumer electronics rely on networks of component manufacturers, assembly specialists and logistics providers, many located in Asia. Developing a new device requires more than designing its software. Manufacturers must secure components, test production quality and manage costs at scale. The subsidiary does not represent a confirmed launch of ChatGPT in mainland China or a finished consumer device. It illustrates the continuing importance of established manufacturing ecosystems, even as technology companies navigate complex international trade rules.",
+      "impact": "Hardware diversification could increase demand for electronics suppliers while exposing firms to supply-chain and regulatory risks.",
+      "visuals": [
+        {
+          "id": "EU-I-267908",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267908",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267908",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startups, Portugal; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-01-30T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startups, Portugal",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance, actual filming dates and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "New December 11 reporting on an October 12 registration; not a new incorporation on December 11."
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-10-nvidia-rental",
+      "title": "NVIDIA outlines a chip rental shift for regional clouds",
+      "event_stage": "announced",
+      "event_at": "2026-12-10T00:00:00Z",
+      "published_at": "2026-12-11T20:05:32Z",
+      "date_precision": "Day-only dates use midnight as a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
+        "https://www.theinformation.com/articles/nvidia-shift-renting-chips-ease-neoclouds-credit-crisis"
+      ],
+      "narration": "NVIDIA's chief executive outlined a change in how the company intends to supply certain regional cloud providers on December tenth. Reuters examined the implications on Friday. Retaining ownership of computing equipment rather than selling it outright could help the company exercise greater control over where its advanced systems are used. Economically, the change would replace some upfront sales with recurring rental income. It could also shift financing and depreciation risks toward NVIDIA, because expensive computing hardware can become outdated relatively quickly. Smaller cloud operators may face different capital requirements under such arrangements. The details and scale of implementation remain uncertain. This is not an announcement that every NVIDIA customer will switch to rentals.",
+      "impact": "Changing ownership of AI hardware may reshape financing, revenue timing and export compliance across cloud supply chains.",
+      "visuals": [
+        {
+          "id": "EU-I-267545",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-267545",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-267545",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union audiovisual service, Mare Nostrum supercomputer, Spain; edited excerpt, source audio muted. General CC BY 4.0 policy subject to individual exceptions; individual rights and image permissions pending.",
+          "filmed_at": "2023-01-01T00:00:00Z",
+          "date_basis": "Source page date or earliest archive date; exact filming dates pending shotlist review.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Mare Nostrum supercomputer, Spain",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance, actual filming dates and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event date distinguished from updated reporting; plans, forecasts and claims qualified."
+    },
+    {
+      "category": "ai",
+      "event_id": "2026-12-10-fitch-ai-growth",
+      "title": "Fitch raises global growth forecasts amid AI investment boom",
+      "event_stage": "research",
+      "event_at": "2026-12-10T00:00:00Z",
+      "published_at": "2026-12-11T06:10:00Z",
+      "date_precision": "Day-only dates use midnight as a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.fitchratings.com/research/sovereigns/world-growth-revised-up-on-ai-boom-monetary-tightening-gathers-pace-10-12-2026",
+        "https://www.wsj.com/economy/fitch-lifts-global-growth-outlook-on-ai-boom-2dabcee6",
+        "https://www.anadoluajansi.gov.tr/en/economy/global-growth-forecast-raised-to-28-on-ai-boom-fitch/4155281"
+      ],
+      "narration": "Fitch Ratings revised its economic outlook on December tenth, with further coverage on Friday. The agency now expects global growth of two point eight percent in twenty twenty six and two point seven percent next year. Both projections are two tenths of a percentage point higher than before. The agency attributes much of the improvement to investment in artificial intelligence, stronger demand for technology equipment and related trade flows. Asian semiconductor exporters are among the businesses affected by rising demand. However, the outlook also emphasizes tightening monetary conditions. Strong investment does not eliminate inflation, borrowing costs or the possibility that projects disappoint. These figures are forecasts, not confirmed future growth. They show how increasingly important technology investment has become to the broader economic outlook.",
+      "impact": "AI capital spending is influencing global growth forecasts and international demand for capital goods.",
+      "visuals": [
+        {
+          "id": "EU-I-297390",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-297390",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-297390",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Cyberattacks and hybrid attacks in the EU; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-11-10T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Cyberattacks and hybrid attacks in the EU",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance, actual filming dates and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event date distinguished from updated reporting; plans, forecasts and claims qualified."
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-10-gitex-robotix-2027",
+      "title": "Dubai announces standalone robotics and mobility exhibition for 2027",
+      "event_stage": "announced",
+      "event_at": "2026-12-10T00:00:00Z",
+      "published_at": "2026-12-11T00:00:00Z",
+      "date_precision": "Day-only dates use midnight as a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.gitex.com//media/gitex-global-ramps-up-us421-billion-robotics-and-mobility-economy-with-launch-of-gitex-world-robotix",
+        "https://www.caixinglobal.com/2026-12-11/gitex-global-ramps-up-us421-billion-robotics-and-mobility-economy-with-launch-of-gitex-world-robotix-102514336.html",
+        "https://gulfnews.com/business/dubai-expands-gitex-with-robotics-space-exhibitions-in-2027-1.500780417"
+      ],
+      "narration": "Dubai announced plans for a dedicated GITEX World RobotiX exhibition in September twenty twenty seven, building on this week's technology event. The announced launch partners include robotics manufacturers, distributors and regional deployment specialists. This is a new exhibition plan rather than a repeat of the earlier showcase program. Robotics businesses need access to customers, installation partners and maintenance networks to move beyond prototypes. A specialized marketplace could help manufacturers find these partners across logistics, industrial production and mobility. Organizers describe substantial commercial opportunities, but forecasts for an entire industry should not be confused with confirmed sales. The economic significance will depend on actual contracts, the productivity of deployed machines and their total cost of ownership.",
+      "impact": "Dedicated commercial networks may support wider industrial robotics adoption and competition.",
+      "visuals": [
+        {
+          "id": "EU-I-281924",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-281924",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-281924",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; German Research Centre for AI robot demonstrations, Bremen; general robotics context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-12-05T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "German Research Centre for AI robot demonstrations, Bremen; general robotics context",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance, actual filming dates and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event date distinguished from updated reporting; plans, forecasts and claims qualified.",
+      "showcase_type": "exhibition"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-10-synopsys-sentaurus2",
+      "title": "Synopsys announces Sentaurus II chip simulation platform",
+      "event_stage": "announced",
+      "event_at": "2026-12-10T00:00:00Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "date_precision": "Day-only dates use midnight as a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://investor.synopsys.com/news/news-details/2026/Synopsys-Announces-Next-Generation-TCAD-Platform-to-Advance-Semiconductor-RD-and-Manufacturing/default.aspx",
+        "https://embeddedcomputing.com/technology/software-and-os/simulation-modeling-tools/synopsys-announces-next-generation-tcad-platform-to-advance-semiconductor-rd-and-manufacturing"
+      ],
+      "narration": "Synopsys announced Sentaurus Two on December tenth, a platform designed to integrate semiconductor process and device simulation with broader physical modeling. The company describes tools for studying the behavior of components and packages before committing to costly manufacturing experiments. Simulations are particularly valuable when engineers must account for heat, electrical behavior and material interactions together. Faster design iterations could reduce development expense, especially for advanced computing chips. But an accurate simulation depends on good physical models, experimental data and careful validation. The new software is an engineering tool, not a guarantee that a new chip will reach production sooner. Its economic value will depend on how effectively manufacturers integrate it into their development processes.",
+      "impact": "Better simulation may reduce expensive chip-development iterations and help manufacturers improve yields.",
+      "visuals": [
+        {
+          "id": "EU-I-290390",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-290390",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-290390",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Chips Act 2.0, European semiconductor manufacturing stockshots; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-07-01T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Chips Act 2.0, European semiconductor manufacturing stockshots",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance, actual filming dates and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event date distinguished from updated reporting; plans, forecasts and claims qualified.",
+      "showcase_type": "launch"
+    },
+    {
+      "category": "showcase",
+      "event_id": "2026-12-10-qair-catl-poland",
+      "title": "Qair signs major Polish battery storage contracts at Energaia",
+      "event_stage": "announced",
+      "event_at": "2026-12-10T00:00:00Z",
+      "published_at": "2026-12-11T00:00:00Z",
+      "date_precision": "Day-only dates use midnight as a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.qair.energy/qair-signs-for-200-mw-800-mwh-of-battery-storage-in-poland-and-scales-its-european-storage-portfolio/",
+        "https://finance.yahoo.com/news/qair-catl-sign-contracts-200mw-082051584.html"
+      ],
+      "narration": "At the Energaia renewable energy trade fair, Qair announced battery supply agreements with CATL on December tenth. The planned Polish storage projects have a combined power rating of two hundred megawatts and approximately eight hundred megawatt hours of energy capacity. This distinction matters because power describes the rate of delivery, while energy capacity describes how much electricity can be stored. Grid batteries can help balance variable renewable production and provide electricity when demand rises. Their commercial performance depends on market prices, grid connections, operating rules and battery durability. These are supply contracts for planned projects, not confirmation that the installations are already generating revenue. The agreements demonstrate the growing role of storage equipment in European power investment.",
+      "impact": "Grid storage can support renewable integration and influence electricity-system investment.",
+      "visuals": [
+        {
+          "id": "EU-I-286028",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-286028",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; Port of Antwerp hybrid vessels, including lithium-titanium-oxide battery-powered tugboat; contextual footage only, not UT Austin laboratory or the new battery chemistry. Different source window from Dec 3 (start >=150s). Individual rights pending.",
+          "filmed_at": "2026-03-01T00:00:00Z",
+          "date_basis": "Archive reference date or year placeholder, not a verified individual filming timestamp; check shotlist.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "Port of Antwerp: Port House and hybrid vessels",
+          "replaces_unresolved_sources": [
+            "EU-I-251767",
+            "EU-I-235783",
+            "EU-I-167511"
+          ],
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance, actual filming dates and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event date distinguished from updated reporting; plans, forecasts and claims qualified.",
+      "showcase_type": "conference"
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-09-catl-indonesia-cell-plant",
+      "title": "Indonesia opens CATL-backed battery cell plant",
+      "event_stage": "deployed",
+      "event_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-11T00:00:00Z",
+      "date_precision": "Day-only dates use midnight as a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.reuters.com/business/energy/indonesias-prabowo-launches-battery-cell-plant-backed-by-catl-consortium-2026-12-09/",
+        "https://www.ess-news.com/2026/12/11/catl-inaugurates-6-9-gwh-battery-plant-in-indonesia-confirms-lfp-cell-production-for-ess/",
+        "https://www.scmp.com/economy/china-economy/article/3377549/china-indonesia-consortium-opens-us670-million-ev-battery-factory-west-java"
+      ],
+      "narration": "Indonesia inaugurated a battery cell manufacturing facility backed by CATL and Indonesian partners on December ninth, with further industry reporting on Friday. The initial annual capacity is reported at six point nine gigawatt hours. Indonesia has been seeking to capture more value from its mineral resources by developing domestic processing and manufacturing rather than relying solely on raw material exports. Battery production could support electric vehicles and stationary storage, while creating demand for trained workers and industrial services. Actual output will depend on demand, production yields, materials and operating costs. Environmental management is also important throughout the supply chain. The opening marks a production milestone, not evidence that every part of the broader planned industrial program is already complete.",
+      "impact": "Southeast Asian battery manufacturing can diversify global supply chains and shift industrial value creation.",
+      "visuals": [
+        {
+          "id": "EU-I-268131",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-268131",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-268131",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European automotive manufacturing, vehicle stockshots; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-10-12T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European automotive manufacturing, vehicle stockshots",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance, actual filming dates and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event date distinguished from updated reporting; plans, forecasts and claims qualified."
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-10-amazon-leo-relativity",
+      "title": "Amazon Leo commits to 28 Relativity Space launches",
+      "event_stage": "announced",
+      "event_at": "2026-12-10T00:00:00Z",
+      "published_at": "2026-12-11T07:11:00Z",
+      "date_precision": "Day-only dates use midnight as a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches?hideHeaderFooter=true&iframe=true",
+        "https://www.reuters.com/legal/transactional/amazon-books-least-28-rocket-launches-with-relativity-space-2026-12-10/",
+        "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/"
+      ],
+      "narration": "Amazon announced an expanded launch agreement with Relativity Space on December tenth. The contract includes twenty eight firm Terran R launches, with at least seventy launch opportunities available in total. The missions are intended to help deploy Amazon's Leo broadband satellite network beginning in twenty twenty eight. Additional launch capacity could help satellite operators reduce dependence on individual rocket suppliers. It could also support competition in internet services for locations where conventional infrastructure is difficult to build. However, Terran R has not yet flown, and its schedule depends on successful development and testing. The contract value was not disclosed. The announcement represents a commitment to future capacity, not completed satellite deployments or guaranteed broadband coverage.",
+      "impact": "Additional commercial launch capacity may affect competition and investment in satellite connectivity.",
+      "visuals": [
+        {
+          "id": "EU-I-294598",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-294598",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-294598",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; EU Access to Space conference; space engineering context; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2026-09-23T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "EU Access to Space conference; space engineering context",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance, actual filming dates and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event date distinguished from updated reporting; plans, forecasts and claims qualified."
+    },
+    {
+      "category": "future",
+      "event_id": "2026-12-11-nscale-dell-financing-update",
+      "title": "AI data center pause highlights infrastructure funding risks",
+      "event_stage": "announced",
+      "event_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-11T16:33:41Z",
+      "date_precision": "Day-only dates use midnight as a schema placeholder, not a verified clock time.",
+      "source_urls": [
+        "https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/",
+        "https://www.axios.com/2026/12/11/nvidia-financing-nscale-ai",
+        "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
+      ],
+      "narration": "Our final story examines the risks behind the global artificial intelligence construction boom. Nscale announced on December ninth that it would temporarily slow work at a West Virginia data center while arranging financing. On Friday, Reuters reported renewed concerns about the exposure of equipment supplier Dell, alongside broader strains in corporate credit markets. Data centers require substantial spending before they produce income, including servers, power connections and cooling infrastructure. Higher borrowing costs can delay projects even when potential customers want computing capacity. Delays can affect equipment orders, contractors and energy investment. This does not mean that the entire artificial intelligence industry is facing a collapse. It demonstrates why the economics of financing and completing individual projects matter as much as headline demand for computing.",
+      "impact": "Financing constraints may transmit project delays to suppliers, construction firms and wider corporate credit markets.",
+      "visuals": [
+        {
+          "id": "EU-I-268210",
+          "url": "https://audiovisual.ec.europa.eu/en/media/video/I-268210",
+          "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-268210",
+          "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+          "credit": "European Union Audiovisual Service; European AI startup software research, Spain; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+          "filmed_at": "2025-02-12T00:00:00Z",
+          "date_basis": "Archive reference date, not verified shot-level filming date.",
+          "scope": "context",
+          "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+          "kind": "real_video",
+          "seconds": 80,
+          "start": 0,
+          "source_title": "European AI startup software research, Spain",
+          "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance, actual filming dates and individual commercial reuse rights require review."
+        }
+      ],
+      "freshness_note": "Original event date distinguished from updated reporting; plans, forecasts and claims qualified."
+    }
+  ],
+  "outro": {
+    "narration": "That concludes our December twelfth briefing. Technology investment is opening new markets while creating difficult questions about financing, reliability and supply chains. Thank you for watching Tomorrow twenty four H. We will continue to follow the evidence behind these developments.",
+    "visuals": [
+      {
+        "id": "EU-I-264115",
+        "url": "https://audiovisual.ec.europa.eu/en/media/video/I-264115",
+        "source_page": "https://audiovisual.ec.europa.eu/en/media/video/I-264115",
+        "license_url": "https://audiovisual.ec.europa.eu/en/conditions-of-use",
+        "credit": "European Union Audiovisual Service; LUMI supercomputer, Finland; muted contextual excerpt, not event footage; individual reuse and third-party rights pending.",
+        "filmed_at": "2024-06-10T00:00:00Z",
+        "date_basis": "Archive reference date, not verified shot-level filming date.",
+        "scope": "context",
+        "rights_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+        "kind": "real_video",
+        "seconds": 45,
+        "start": 0,
+        "source_title": "LUMI supercomputer, Finland",
+        "archive_reuse_note": "Previously technically tested archive; not footage of the reported event. Shot relevance, actual filming dates and individual commercial reuse rights require review."
+      }
+    ]
+  },
+  "thumbnail_headlines": [
+    "GPT-6.3 Astra",
+    "NVIDIA Chip Rental and AI Growth",
+    "Battery Factories and Satellite Internet"
+  ],
+  "youtube_title": "Top 10 Tech News - December 12, 2026 - GPT-6.3 Astra, NVIDIA and the Global AI Economy",
+  "youtube_description": "December 12, 2026 technology and global economy briefing. GPT-6.3 Astra, OpenAI hardware supply chains, NVIDIA chip rentals, Fitch growth forecasts, GITEX robotics expansion, Synopsys Sentaurus II, Qair storage, Indonesia battery manufacturing, Amazon Leo launches and AI infrastructure financing. Original US-English commentary and original synthesized electronic background music. Archive footage illustrates topics, not actual events. Forecasts, announced plans and company claims require validation. Individual footage rights and relevance must be reviewed before public use."
+}
